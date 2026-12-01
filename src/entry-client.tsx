@@ -32,8 +32,9 @@ async function start() {
   );
 
   // Production pages are prerendered to HTML (scripts/prerender.mjs), so hydrate
-  // them; the dev server serves an empty shell, so render from scratch.
-  if (container.hasChildNodes()) hydrateRoot(container, app);
+  // them; the dev server serves an empty shell (just the <!--app-html-->
+  // placeholder), so render from scratch.
+  if (container.firstElementChild) hydrateRoot(container, app);
   else createRoot(container).render(app);
 }
 

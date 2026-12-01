@@ -1,4 +1,3 @@
-import YAML from 'yaml';
 import i18n from './i18n.json';
 import type { Member, NewsItem, Page, SiteSettings, TranslationStatus } from './types';
 
@@ -8,23 +7,25 @@ import type { Member, NewsItem, Page, SiteSettings, TranslationStatus } from './
 // Translations sit beside the English file (home.md, home.fr.md, home.es.md…)
 // and are loaded separately, per language: see registerTranslations below.
 // English file names never contain a dot, so `!**/*.*.md` skips translations.
-const pageFiles = import.meta.glob<string>(['/content/pages/*.md', '!**/*.*.md'], {
-  query: '?raw',
+// `?data` files arrive parsed (the contentData plugin in vite.config.ts): a
+// Markdown file's front matter, or a YAML file, so the browser needs no parser.
+const pageFiles = import.meta.glob<Record<string, unknown>>(['/content/pages/*.md', '!**/*.*.md'], {
+  query: '?data',
   import: 'default',
   eager: true,
 });
-const memberFiles = import.meta.glob<string>(['/content/members/*.md', '!**/*.*.md'], {
-  query: '?raw',
+const memberFiles = import.meta.glob<Record<string, unknown>>(['/content/members/*.md', '!**/*.*.md'], {
+  query: '?data',
   import: 'default',
   eager: true,
 });
-const newsFiles = import.meta.glob<string>(['/content/news/*.md', '!**/*.*.md'], {
-  query: '?raw',
+const newsFiles = import.meta.glob<Record<string, unknown>>(['/content/news/*.md', '!**/*.*.md'], {
+  query: '?data',
   import: 'default',
   eager: true,
 });
-const settingsFiles = import.meta.glob<string>('/content/settings/{site,ui}.yml', {
-  query: '?raw',
+const settingsFiles = import.meta.glob<Record<string, unknown>>('/content/settings/{site,ui}.yml', {
+  query: '?data',
   import: 'default',
   eager: true,
 });
@@ -35,13 +36,6 @@ export const LOCALES = i18n.locales as { code: Locale; name: string; dir: 'ltr' 
 
 /** Interface text from content/settings/ui.yml: nested groups of strings. */
 export type UiStrings = { [key: string]: string | UiStrings };
-
-const FRONT_MATTER = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/;
-
-function parseMarkdown(raw: string): Record<string, unknown> {
-  const match = FRONT_MATTER.exec(raw);
-  return match ? ((YAML.parse(match[1]) as Record<string, unknown>) ?? {}) : {};
-}
 
 const slugOf = (path: string) => path.split('/').pop()!.replace(/\.md$/, '');
 
@@ -101,30 +95,29 @@ function localise(en: Json, loc: Json, key: string, all: boolean, inList = false
   return en;
 }
 
-/** Raw translation files per locale, keyed by their English file's path. */
-const translations: Partial<Record<Locale, Record<string, string>>> = {};
+/** Parsed translation files per locale, keyed by their English file's path. */
+const translations: Partial<Record<Locale, Record<string, Record<string, unknown>>>> = {};
 
 /**
  * Makes a language's translations available. The prerenderer registers every
  * language up front; the browser loads just the visitor's language before the
  * page hydrates (entry-client.tsx).
  */
-export function registerTranslations(locale: Locale, files: Record<string, string>) {
+export function registerTranslations(locale: Locale, files: Record<string, Record<string, unknown>>) {
   translations[locale] = Object.fromEntries(
-    Object.entries(files).map(([path, raw]) => [path.replace(LOCALE_SUFFIX, '.$2'), raw]),
+    Object.entries(files).map(([path, data]) => [path.replace(LOCALE_SUFFIX, '.$2'), data]),
   );
   cache.delete(locale);
 }
 
-function load<T>(files: Record<string, string>, locale: Locale): T[] {
-  return Object.entries(files).map(([path, raw]) => {
-    let data = parseMarkdown(raw);
+function load<T>(files: Record<string, Record<string, unknown>>, locale: Locale): T[] {
+  return Object.entries(files).map(([path, source]) => {
+    let data = source;
     let translation: TranslationStatus = 'source';
     if (locale !== DEFAULT_LOCALE) {
       translation = 'missing';
-      const localRaw = translations[locale]?.[path];
-      if (localRaw) {
-        const loc = parseMarkdown(localRaw);
+      const loc = translations[locale]?.[path];
+      if (loc) {
         const meta = (loc.translation ?? {}) as { status?: TranslationStatus };
         data = localise(data, loc, '', false) as Record<string, unknown>;
         translation = meta.status ?? 'machine';
@@ -136,11 +129,11 @@ function load<T>(files: Record<string, string>, locale: Locale): T[] {
 
 function loadSettings<T>(name: 'site' | 'ui', locale: Locale): T {
   const path = `/content/settings/${name}.yml`;
-  const en = (YAML.parse(settingsFiles[path] ?? '') ?? {}) as Json;
-  const localRaw = translations[locale]?.[path];
-  if (locale === DEFAULT_LOCALE || !localRaw) return en as T;
+  const en = (settingsFiles[path] ?? {}) as Json;
+  const loc = translations[locale]?.[path];
+  if (locale === DEFAULT_LOCALE || !loc) return en as T;
   // Every string in ui.yml is interface text; site.yml follows the usual rules.
-  return localise(en, YAML.parse(localRaw), '', name === 'ui') as T;
+  return localise(en, loc, '', name === 'ui') as T;
 }
 
 // ---------------------------------------------------------------------------
