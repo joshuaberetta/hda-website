@@ -8,7 +8,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
-const { render, allRoutes, metaForPath, locales, defaultLocale } = await import(
+const { render, allRoutes, metaForPath, locales, defaultLocale, siteName } = await import(
   pathToFileURL(path.join(root, 'dist-ssr', 'entry-server.js')).href
 );
 const siteUrl = (process.env.SITE_URL ?? 'https://hda.kobolabs.dev').replace(/\/$/, '');
@@ -62,6 +62,14 @@ for (const route of [...routes, '/404']) {
       `<meta property="og:description" content="${escape(meta.description)}" />`,
       `<meta property="og:type" content="website" />`,
       `<meta property="og:locale" content="${locale.code}" />`,
+      `<meta property="og:site_name" content="${escape(siteName)}" />`,
+      route !== '/404' && `<meta property="og:url" content="${siteUrl}${url}" />`,
+      // The sharing card: public/og-image.png, 1200×630.
+      `<meta property="og:image" content="${siteUrl}/og-image.png" />`,
+      '<meta property="og:image:width" content="1200" />',
+      '<meta property="og:image:height" content="630" />',
+      `<meta property="og:image:alt" content="${escape(siteName)}: connecting data, maps and expertise for humanitarian action." />`,
+      '<meta name="twitter:card" content="summary_large_image" />',
       ...fontPreloads,
       chunkFor(locale.code) && `<link rel="modulepreload" href="/${chunkFor(locale.code)}" />`,
       route !== '/404' && `<link rel="canonical" href="${siteUrl}${canonical}" />`,

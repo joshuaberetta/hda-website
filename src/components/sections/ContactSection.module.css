@@ -44,3 +44,16 @@
     border-color: var(--mantine-color-blue-3);
   }
 }
+
+/* The honeypot: off-screen for people, still in the form for bots. */
+.trap {
+  position: absolute;
+  inset-inline-start: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.status {
+  color: var(--mantine-color-white);
+}

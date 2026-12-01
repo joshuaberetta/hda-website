@@ -1,0 +1,6 @@
+{
+  "name": "hda-contact-submit",
+  "private": true,
+  "type": "commonjs",
+  "main": "index.js"
+}

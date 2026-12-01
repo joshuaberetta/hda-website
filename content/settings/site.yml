@@ -4,6 +4,8 @@ description: "iMMAP, CartONG, the Humanitarian OpenStreetMap Team and Kobo: conn
 # Where "Work with us" messages go.
 email: contact@humanitarian-data-alliance.org
 emailConfirmed: true
+# The contact-form function (contact-form/README.md). Empty: the form opens an email instead.
+formEndpoint: ""
 nav:
   - { label: About, href: "/#about" }
   - { label: Members, href: /members }

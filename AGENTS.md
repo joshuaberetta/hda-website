@@ -22,6 +22,7 @@ The Humanitarian Data Alliance website (hda.kobolabs.dev). It uses React 19, Man
 - **Code must be SSR-safe**, because `scripts/prerender.mjs` renders every route with `renderToString`. Don't touch `window`/`document` outside effects. Graphics in `src/lib/graphics.ts` must stay deterministic (seeded).
 - **Icons:** content refers to icons by name through `src/lib/icons.tsx`. Register new ones there, and add them to the `&icon` options in `public/admin/config.yml`.
 - **Don't edit `public/designs/`** for website work: it's the record of the design review. Old review links (`/themes/…` etc.) are forwarded by the 404 page (`scripts/prerender.mjs`) and `NotFound` (`src/pages/pages.tsx`).
+- **Contact form:** with `formEndpoint` set in `site.yml`, "Work with us" messages go through a DigitalOcean Function (`contact-form/`) into a KoboToolbox form, whose REST services email them on. See `contact-form/README.md`; run `npm run test:contact` after changing it.
 - **Deploys:** every push to `main` deploys. Work on a branch. Changing `.do/app.yaml` does nothing until it's applied with `doctl`, and applying it replaces the live spec.
 - **Before finishing:** run `npm run lint:content` and `npm run build`.
 - **Mantine 9 API notes:** `Grid` uses `gap`, not `gutter`. Polymorphic `component` props are spread via `linkProps()` from `SmartLink.tsx`.

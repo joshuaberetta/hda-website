@@ -210,6 +210,11 @@ export interface SiteSettings {
   email: string;
   /** False until the shared address is agreed; the contact section flags it. */
   emailConfirmed?: boolean;
+  /**
+   * The contact-form function's URL (contact-form/README.md). With one, the
+   * contact form sends messages there; without, it opens an email.
+   */
+  formEndpoint?: string;
   /** An entry with `items` opens a dropdown of those links instead of linking itself. */
   nav: NavItem[];
   cta: LinkItem;

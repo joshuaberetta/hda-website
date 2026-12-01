@@ -1,4 +1,4 @@
-import { SimpleGrid, Text } from '@mantine/core';
+import { SimpleGrid, Text, VisuallyHidden } from '@mantine/core';
 import { useContent, useT } from '../../lib/i18n';
 import type { ExamplesData } from '../../lib/types';
 import { asset } from '../../lib/url';
@@ -35,7 +35,10 @@ export function ExamplesSection({ section }: { section: ExamplesData }) {
                 {item.placeholder && <Tbc>{t('placeholder.placeholder')}</Tbc>}
                 {item.href && (
                   <div className={classes.link}>
-                    <ArrowLink href={item.href}>{t('readMore')}</ArrowLink>
+                    <ArrowLink href={item.href}>
+                      {t('readMore')}
+                      <VisuallyHidden>: {item.title}</VisuallyHidden>
+                    </ArrowLink>
                   </div>
                 )}
               </div>

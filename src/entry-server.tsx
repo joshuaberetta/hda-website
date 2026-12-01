@@ -2,7 +2,7 @@ import { StrictMode } from 'react';
 import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router';
 import { App } from './App';
-import { DEFAULT_LOCALE, LOCALES, allRoutes, metaForPath, registerTranslations, type Locale } from './lib/content';
+import { DEFAULT_LOCALE, LOCALES, allRoutes, metaForPath, registerTranslations, site, type Locale } from './lib/content';
 import { localeInfo, localePrefix } from './lib/i18n';
 import es from './lib/translations/es';
 import fr from './lib/translations/fr';
@@ -14,6 +14,7 @@ registerTranslations('es', es);
 export { allRoutes, metaForPath };
 export const locales = LOCALES.map((l) => ({ code: l.code, dir: l.dir, prefix: localePrefix(l.code) }));
 export const defaultLocale = DEFAULT_LOCALE;
+export const siteName = site.name;
 
 /** Used by scripts/prerender.mjs to write one HTML file per route and language. */
 export function render(route: string, locale: Locale = DEFAULT_LOCALE) {

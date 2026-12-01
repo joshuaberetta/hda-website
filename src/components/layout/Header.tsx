@@ -36,7 +36,7 @@ function LanguageMenu() {
   return (
     <Menu position="bottom-end" radius="md" shadow="md">
       <Menu.Target>
-        <UnstyledButton className={classes.language} aria-label={`${t('header.language')}: ${current.name}`}>
+        <UnstyledButton className={classes.language} aria-label={`${current.code.toUpperCase()}: ${t('header.language')}, ${current.name}`}>
           <IconLanguage size={18} stroke={1.75} aria-hidden />
           <span lang={current.code}>{current.code.toUpperCase()}</span>
           <IconChevronDown size={14} stroke={2.5} aria-hidden />

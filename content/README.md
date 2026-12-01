@@ -73,7 +73,7 @@ Every section can have these fields:
 | `services` | `groups` [`title`, `icon`, `body`, `services` [`name`, `body`, `members` [slugs], `phases?`]], `placeholder?` | The service catalogue |
 | `text` | `body` (Markdown) | Long text at a readable width |
 | `cta` | `items` [`title`, `body`, `links`] | Two next steps side by side, to close a page |
-| `contact` | `title`, `body` | The "Work with us" form. Sending opens the visitor's email app, addressed to `email` in `site.yml` |
+| `contact` | `title`, `body` | The "Work with us" form. With `formEndpoint` set in `site.yml`, messages are stored in KoboToolbox and emailed on (`contact-form/README.md`). Without it, or if sending fails, it opens the visitor's email app, addressed to `email` |
 
 Icons are referred to by name: `alert-triangle`, `bulb`, `chart`, `compass`, `eye`, `form`, `heart-handshake`, `link`, `map`, `pin`, `people`, `puzzle`, `scale`, `school`, `shield`, `sprout`, `stack`, `target`, `tool`, `world`. To add one, register it in `src/lib/icons.tsx`.
 

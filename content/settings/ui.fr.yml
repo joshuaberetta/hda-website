@@ -1,6 +1,6 @@
 translation:
   status: machine
-  source: 3b1d4045c846
+  source: 729e2d9409ae
   model: claude-opus-5-5
   updated: 2026-11-03
 skipToContent: Aller au contenu
@@ -47,6 +47,10 @@ contact:
   message: Comment pouvons-nous vous aider ?
   send: Envoyer le message
   sendNote: Votre application de messagerie s’ouvrira avec votre message prêt à être envoyé.
+  storedNote: Votre message est enregistré de manière sécurisée dans KoboToolbox et lu par les membres de l’Alliance.
+  sent: "Merci. Votre message a bien été transmis à l’Alliance : nous reviendrons vers vous rapidement."
+  failed: Nous n’avons pas pu envoyer votre message.
+  failedEmail: L’envoyer par e-mail
   orEmail: Ou écrivez à
   addressTbc: Adresse à confirmer
   subject: "Travailler avec nous : {from}"

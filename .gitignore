@@ -11,3 +11,5 @@ dist-ssr/
 .env.*
 cms-auth/.deployed
 review/
+tmp/
+contact-form/.deployed

@@ -1,0 +1,18 @@
+{
+  "form_id": "hda_website_messages",
+  "questions": {
+    "name": null,
+    "organisation": null,
+    "email": null,
+    "message": null,
+    "page": null,
+    "language": "language"
+  },
+  "choices": {
+    "language": [
+      "en",
+      "fr",
+      "es"
+    ]
+  }
+}

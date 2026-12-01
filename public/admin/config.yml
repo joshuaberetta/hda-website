@@ -452,6 +452,8 @@ collections:
           - { name: email, label: "Contact address (where “Work with us” messages go)", widget: string, i18n: duplicate }
           - { name: emailConfirmed, label: "The contact address is confirmed", widget: boolean, required: false,
               hint: "Until it's ticked, the contact form says the address is still to be confirmed", i18n: duplicate }
+          - { name: formEndpoint, label: "Contact form endpoint (developers only)", widget: string, required: false,
+              hint: "The contact-form function's URL (contact-form/README.md). Empty: the form opens the visitor's email app instead", i18n: duplicate }
           - name: nav
             i18n: true
             label: Main menu
@@ -606,7 +608,11 @@ collections:
               - { name: email, label: Email field, widget: string, i18n: true }
               - { name: message, label: Message field, widget: string, i18n: true }
               - { name: send, label: Send button, widget: string, i18n: true }
-              - { name: sendNote, label: Note under the button, widget: string, i18n: true }
+              - { name: sendNote, label: "Note under the button (when the form opens an email)", widget: string, i18n: true }
+              - { name: storedNote, label: "Note under the button (when the form sends the message)", widget: string, i18n: true }
+              - { name: sent, label: Message sent, widget: string, i18n: true }
+              - { name: failed, label: Sending failed, widget: string, i18n: true }
+              - { name: failedEmail, label: "Link to send it by email instead", widget: string, i18n: true }
               - { name: orEmail, label: "“Or email” line", widget: string, i18n: true }
               - { name: addressTbc, label: Address not confirmed, widget: string, i18n: true }
               - { name: subject, label: Email subject, widget: string, i18n: true }

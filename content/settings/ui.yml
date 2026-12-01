@@ -45,6 +45,10 @@ contact:
   message: How can we help?
   send: Send message
   sendNote: This opens your email app with your message ready to send.
+  storedNote: Your message is stored securely in KoboToolbox and read by the Alliance members.
+  sent: Thank you. Your message has reached the Alliance, and we’ll be in touch soon.
+  failed: We couldn’t send your message.
+  failedEmail: Send it by email instead
   orEmail: Or email
   addressTbc: Address TBC
   subject: "Work with us: {from}"
