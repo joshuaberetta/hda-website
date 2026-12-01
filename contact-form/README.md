@@ -8,17 +8,18 @@ browser ──POST JSON──▶ contact/submit (DO Function) ──OpenRosa, an
 
 If `formEndpoint` in `content/settings/site.yml` is empty, the form opens an email to `email` (also in `site.yml`) instead. It also does that if sending fails, and without JavaScript.
 
-## What's set up
+## What's set up (1 Dec 2026)
 
 | | |
 |---|---|
-| Kobo project | *Not created yet.* `HDA_website_messages.xlsx`, owned by `joshuaberetta` on the EU server (eu.kobotoolbox.org) |
-| Anonymous submissions | To turn on: AnonymousUser gets **Add submissions** only. Nobody can view the data without an account |
+| Kobo project | [HDA website messages](https://eu.kobotoolbox.org/#/forms/auyuCDWPsunbNUhLw8KkVQ), `auyuCDWPsunbNUhLw8KkVQ`, owned by `joshuaberetta` on the EU server (eu.kobotoolbox.org) |
+| Anonymous submissions | On: AnonymousUser has **Add submissions** only. Nobody can view the data without an account |
 | Submission URL | `https://kc-eu.kobotoolbox.org/joshuaberetta/submission` |
-| Email notification | *To set up:* a REST service that emails every new message to the team |
-| Function | *Not deployed yet.* Namespace `hda-website-forms` (fra1). Its URL goes in `formEndpoint` |
+| Email notification | REST service `hHv6u7Mo42HyLsSxwXxW9q`: every new message goes to joshua@kobotoolbox.org. The subject is "HDA website: message from <name>"; the body has every answer and a link to the data table. Replies go to joshua@kobotoolbox.org (hit Reply, then write to the sender's address, which is in the body). It's sent by kobo-mcp's email relay; delivery logs are under the project's REST services. There's no receipt email to the sender |
+| Test messages | Three, all marked *Not Approved*: `842207843` (the function run locally), `842208526` (the deployed function), `842208887` (the French home page form, through `vite preview`) |
+| Function | Deployed to the DigitalOcean Functions namespace `hda-website-forms` (fra1, `fn-f6fb5b77-cf68-4fe3-9add-5e8d2cb74163`). Its URL is `formEndpoint` in `content/settings/site.yml`: `https://faas-fra1-afec6ce7.doserverless.co/api/v1/web/fn-f6fb5b77-cf68-4fe3-9add-5e8d2cb74163/contact/submit` |
 
-Move the project to an Alliance organisation account when there is one.
+All of this was set up with kobo-mcp, signed in as `joshuaberetta`. To send messages to more people (for example the four focal points, or the shared inbox once it receives mail), change the notification's recipients in kobo-mcp (`update_email_notification`) or in the project's REST services. Move the project to an Alliance organisation account when there is one.
 
 ## Files
 

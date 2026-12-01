@@ -13,3 +13,4 @@ cms-auth/.deployed
 review/
 tmp/
 contact-form/.deployed
+contact-form/packages/*/*/__deployer__.zip
