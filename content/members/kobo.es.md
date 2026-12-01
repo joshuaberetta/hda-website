@@ -20,5 +20,5 @@ skills:
 focalPoint:
   name: Joshua Beretta
   role: Responsable de programas humanitarios
-  photo: /images/people/joshua-beretta.jpg
+  photo: /images/people/joshua-beretta.webp
 ---

@@ -253,6 +253,7 @@ x-sections: &sections
         - *eyebrow
         - *title
         - { name: body, label: Text, widget: markdown, i18n: true }
+        - { name: fold, label: "Show only the first paragraph, with a Read more button", widget: boolean, required: false, i18n: duplicate }
         - { name: image, label: Photo, widget: image, required: false, hint: "Only photos with consent", i18n: duplicate }
         - { name: imageAlt, label: "Photo description (for screen readers)", widget: string, required: false, i18n: true }
         - { name: graphic, label: Graphic (when there's no photo), widget: select, required: false,
@@ -510,6 +511,7 @@ collections:
           - { name: skipToContent, label: Skip link (keyboard users), widget: string, i18n: true }
           - { name: opensAnotherSite, label: Said after links to other sites (screen readers), widget: string, i18n: true }
           - { name: readMore, label: Read more, widget: string, i18n: true }
+          - { name: showLess, label: "Show less (closes a Read more)", widget: string, i18n: true }
           - name: header
             i18n: true
             label: Header
@@ -567,6 +569,14 @@ collections:
               - { name: brings, label: Skills title, widget: string, i18n: true }
               - { name: focalPoint, label: Focal point, widget: string, i18n: true }
               - { name: draft, label: Draft marker, widget: string, i18n: true }
+          - name: commitments
+            i18n: true
+            label: Commitments
+            widget: object
+            collapsed: true
+            fields:
+              - { name: showFull, label: Button that opens the full text, widget: string, i18n: true }
+              - { name: hideFull, label: Button that closes it again, widget: string, i18n: true }
           - name: services
             i18n: true
             label: Service catalogue

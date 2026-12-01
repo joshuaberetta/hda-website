@@ -6,7 +6,8 @@
   height: auto;
 
   & [data-dots] {
-    fill: var(--map-dot, #c9c8bf);
+    fill: none;
+    stroke: var(--map-dot, #c9c8bf);
   }
 
   & [data-arcs] path {

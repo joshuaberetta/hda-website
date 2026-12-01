@@ -68,7 +68,7 @@ Every section can have these fields:
 | `commitments` | `variant`: `grid` or `detail`, `items` [`title`, `body`, `icon`, `detail?`] | `detail` is Markdown, shown on the `detail` variant |
 | `quote` | `quote`, `body` | On contour paper, with the logo mark |
 | `stats` | `items` [`member`, `value`, `label`], `note`, `tbc` | Any number of figures per member. They're shown side by side and never added up |
-| `split` | `body` (Markdown), `image?`, `imageAlt?`, `graphic?` (`contours`, `worldmap`, `stack`), `imagePosition` (`left`, `right`) | |
+| `split` | `body` (Markdown), `fold?` (show only the first paragraph, with *Read more*), `image?`, `imageAlt?`, `graphic?` (`contours`, `worldmap`, `stack`), `imagePosition` (`left`, `right`) | |
 | `news` | `limit` | Reads `content/news/` |
 | `services` | `groups` [`title`, `icon`, `body`, `services` [`name`, `body`, `members` [slugs], `phases?`]], `placeholder?` | The service catalogue |
 | `text` | `body` (Markdown) | Long text at a readable width |
@@ -87,7 +87,7 @@ colour: teal                   # red, teal, ochre or blue: tints the member's ti
 focus: Mapping & data          # short label on the tile
 url: https://www.cartong.org
 summary: …                     # one sentence for the home page tile
-intro: |                       # Markdown, for the members page
+intro: |                       # Markdown, for the members page. After the first paragraph, the rest folds behind "Read more"
   …
 skills: [ …, … ]
 focalPoint: { name: …, role: …, photo: /images/people/….jpg, placeholder: true }

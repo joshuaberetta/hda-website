@@ -84,7 +84,8 @@ export function worldMap({ step = 2.4, arcs = true }: WorldMapOptions = {}) {
       const offset = ((row % 2) * step) / 2;
       for (let lon = -180 + offset; lon < 180; lon += step) {
         if (LAND.some((p) => inside([lon, lat], p))) {
-          dots += `<circle cx="${X(lon).toFixed(2)}" cy="${Y(lat).toFixed(2)}" r="${r.toFixed(2)}"/>`;
+          // A zero-length line with round caps draws a dot in a fraction of the markup of a <circle>.
+          dots += `M${X(lon).toFixed(2)} ${Y(lat).toFixed(2)}h0`;
         }
       }
     }
@@ -106,7 +107,7 @@ export function worldMap({ step = 2.4, arcs = true }: WorldMapOptions = {}) {
     const h = 84 - latMin + step;
     return {
       viewBox: `-2 -1 364 ${h.toFixed(1)}`,
-      markup: `<g data-dots>${dots}</g><g data-arcs fill="none">${lines}</g><g>${hubs}</g>`,
+      markup: `<path data-dots d="${dots}" stroke-width="${(r * 2).toFixed(2)}" stroke-linecap="round"/><g data-arcs fill="none">${lines}</g><g>${hubs}</g>`,
     };
   });
 }
@@ -166,7 +167,7 @@ function trace({ grid, min, max, cols, rows, W, H }: ReturnType<typeof sample>, 
   for (let l = 1; l <= levels; l++) {
     const t = min + ((max - min) * l) / (levels + 1);
     const lerp = (a: number, b: number) => (t - a) / (b - a);
-    let d = '';
+    const segments: [Pt, Pt][] = [];
     for (let j = 0; j < rows; j++) {
       for (let i = 0; i < cols; i++) {
         const v0 = grid[j][i], v1 = grid[j][i + 1], v2 = grid[j + 1][i + 1], v3 = grid[j + 1][i];
@@ -181,15 +182,49 @@ function trace({ grid, min, max, cols, rows, W, H }: ReturnType<typeof sample>, 
           [x, y + ch * lerp(v0, v3)],
         ];
         const seg = SEGMENTS[idx];
-        for (let k = 0; k < seg.length; k += 2) {
-          const [a, b] = [edges[seg[k]], edges[seg[k + 1]]];
-          d += `M${a[0].toFixed(2)} ${a[1].toFixed(2)}L${b[0].toFixed(2)} ${b[1].toFixed(2)}`;
-        }
+        for (let k = 0; k < seg.length; k += 2) segments.push([edges[seg[k]], edges[seg[k + 1]]]);
       }
     }
-    paths.push({ level: l, d });
+    paths.push({ level: l, d: join(segments) });
   }
   return paths;
+}
+
+const fmt = (p: Pt) => `${p[0].toFixed(1)} ${p[1].toFixed(1)}`;
+
+/**
+ * Marching squares gives one short segment per cell. Neighbouring cells share
+ * endpoints exactly, so chain them into polylines: the same drawing in about a
+ * third of the markup (it's inlined in every prerendered page).
+ */
+function join(segments: [Pt, Pt][]): string {
+  const key = (p: Pt) => `${p[0].toFixed(3)},${p[1].toFixed(3)}`;
+  const ends = new Map<string, number[]>();
+  segments.forEach(([a, b], i) => {
+    for (const k of [key(a), key(b)]) ends.set(k, [...(ends.get(k) ?? []), i]);
+  });
+  const used = new Uint8Array(segments.length);
+  // The unused segment touching `p`, oriented to start there.
+  const next = (p: Pt): Pt | undefined => {
+    for (const i of ends.get(key(p)) ?? []) {
+      if (used[i]) continue;
+      used[i] = 1;
+      const [a, b] = segments[i];
+      return key(a) === key(p) ? b : a;
+    }
+  };
+  let d = '';
+  segments.forEach(([a, b], i) => {
+    if (used[i]) return;
+    used[i] = 1;
+    const line: Pt[] = [a, b];
+    for (let p = next(b); p; p = next(p)) line.push(p);
+    for (let p = next(a); p; p = next(p)) line.unshift(p);
+    let prev = '';
+    const pts = line.map(fmt).filter((s) => s !== prev && (prev = s));
+    if (pts.length > 1) d += `M${pts[0]}L${pts.slice(1).join(' ')}`;
+  });
+  return d;
 }
 
 /** Topographic contour lines filling a 160×90 box (sliced to cover). */

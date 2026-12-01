@@ -20,5 +20,5 @@ skills:
 focalPoint:
   name: Martin Noblecourt
   role: Responsable de desarrollo y alianzas
-  photo: /images/people/martin-noblecourt.jpg
+  photo: /images/people/martin-noblecourt.webp
 ---

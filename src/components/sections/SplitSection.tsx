@@ -23,7 +23,9 @@ export function SplitSection({ section }: { section: SplitData }) {
               {section.title}
             </Title>
           )}
-          <Markdown onDark={onDark}>{section.body}</Markdown>
+          <Markdown onDark={onDark} fold={section.fold}>
+            {section.body}
+          </Markdown>
           <LinkGroup links={section.links} onDark={onDark} />
         </div>
         <div className={classes.media} data-graphic={section.image ? undefined : (section.graphic ?? 'contours')}>

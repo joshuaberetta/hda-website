@@ -1,9 +1,9 @@
 # Site-wide settings: menus, footer and contact address.
 name: Humanitarian Data Alliance
 description: "iMMAP, CartONG, the Humanitarian OpenStreetMap Team and Kobo: connecting data, maps and expertise for humanitarian action."
-# Where "Work with us" messages go. Shared address still to be agreed.
-email: contact@example.org
-emailConfirmed: false
+# Where "Work with us" messages go.
+email: contact@humanitarian-data-alliance.org
+emailConfirmed: true
 nav:
   - { label: About, href: "/#about" }
   - { label: Members, href: /members }
@@ -29,7 +29,7 @@ footer:
     - title: Members
       links:
         - { label: iMMAP, href: "https://immap.org" }
-        - { label: CartONG, href: "https://www.cartong.org" }
+        - { label: CartONG, href: "https://www.cartong.org/en/" }
         - { label: HOT, href: "https://www.hotosm.org" }
         - { label: Kobo, href: "https://kobo.ngo" }
   base: Draft site · not yet launched

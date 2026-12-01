@@ -22,7 +22,7 @@ The page structure (bands, panels, cards, headings, link behaviour) follows kobo
 | Scale | Key shades | Use |
 |---|---|---|
 | `navy` | `8` #0E2A47 Alliance Navy, `9` #0A2038, `0` #EAF2FA Mist | Headings, dark bands, footer (`9`), mist bands (`0`) |
-| `red` | `6` #C8363B Response Red, `7` #A92C31, `8` #9E2A2E, `1` #F8E4E1 | Buttons and arrow links (`6`, hover `7`). Text on the red tint (`8`). iMMAP's tint (`1`) |
+| `red` | `6` #C8363B Response Red, `7` #A92C31, `8` #9E2A2E, `1` #F8E4E1 | Buttons and arrow links (`6`, hover `7`; on a member tint `7`, hover `8`). Text on the red tint (`8`). iMMAP's tint (`1`) |
 | `blue` | `7` #186CB6 Data Blue, `5` #2B8FE0, `3` #6CB6F5, `8` #1A4F86, `1` #E3ECF5 | Eyebrows, links, focus (`7`). On dark bands (`3`). Logo pin (`5`). Kobo's tint (`1`) |
 | `teal` | `7` #22857A, `5` #2A9D8F, `8` #17665D, `1` #E0EFEC | Data points (`7`). Logo pin (`5`). CartONG's tint (`1`) |
 | `ochre` | `7` #B97D16, `8` #8A5C0E, `1` #F6EBD6 | Decorative only at `7`. Text and the TBC marker at `8`. HOT's tint (`1`) |
@@ -51,6 +51,7 @@ Two bands of the same colour in a row merge: the second loses its top padding.
 | Navy headings on paper | 14.1 |
 | White on red.6 button / red.7 hover | 5.2 / 6.8 |
 | red.6 arrow link on paper / stone / mist | 5.0 / 4.6 / 4.6 |
+| red.7 arrow link on the red / teal / ochre / blue tint | 5.6 / 5.7 / 5.8 / 5.7 |
 | blue.7 eyebrow on paper / stone / mist / blue tint | 5.3 / 4.8 / 4.8 / 4.6 |
 | blue.3 and #C3D0DF on navy.8 | 6.7 / 9.3 |
 | #C3D0DF footer text on navy.9 | 10.5 |

@@ -40,8 +40,11 @@
   color: var(--mantine-color-blue-7);
 }
 
-.detail {
-  margin-top: 12px;
+/* The full MoU text, under its summary. */
+.full {
+  margin-top: 10px;
+  padding-inline-start: 14px;
+  border-inline-start: 2px solid var(--hda-line);
 
   & :global(.mantine-Typography-root) {
     font-size: var(--mantine-font-size-sm);

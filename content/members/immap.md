@@ -16,7 +16,7 @@ skills:
   - GIS, remote sensing and geoinformatics
   - Dashboards and information products
   - Capacity strengthening for partners
-focalPoint: { name: Cansu Celik, role: Business Development and Partnerships Officer, photo: /images/people/cansu-celik.jpg }
+focalPoint: { name: Cansu Celik, role: Business Development and Partnerships Officer, photo: /images/people/cansu-celik.webp }
 socials:
   - { network: linkedin, href: "https://www.linkedin.com/company/immap/" }
 ---

@@ -1,9 +1,10 @@
 # Interface text: labels, buttons and messages built into the site's layout.
 # Words in {braces} are filled in by the site; keep them as they are.
-# Translations live beside this file (ui.fr.yml, ui.es.yml, ui.ar.yml).
+# Translations live beside this file (ui.fr.yml, ui.es.yml).
 skipToContent: Skip to content
 opensAnotherSite: (opens another site)
 readMore: Read more
+showLess: Show less
 header:
   home: "{name}, home"
   mainMenu: Main
@@ -26,6 +27,9 @@ members:
   brings: "What {name} brings"
   focalPoint: Focal point
   draft: Draft
+commitments:
+  showFull: Read the full text
+  hideFull: Hide the full text
 services:
   providedBy: Provided by
   illustrative: Illustrative

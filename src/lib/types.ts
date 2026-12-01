@@ -96,6 +96,8 @@ export interface SplitData extends SectionBase {
   type: 'split';
   /** Markdown. */
   body: string;
+  /** Show only the first paragraph, with the rest behind "Read more". */
+  fold?: boolean;
   image?: string;
   imageAlt?: string;
   /** Used when there's no photo yet. */

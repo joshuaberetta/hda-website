@@ -21,5 +21,5 @@ skills:
 focalPoint:
   name: Cansu Celik
   role: Oficial de desarrollo institucional y alianzas
-  photo: /images/people/cansu-celik.jpg
+  photo: /images/people/cansu-celik.webp
 ---

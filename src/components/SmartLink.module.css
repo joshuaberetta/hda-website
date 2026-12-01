@@ -13,6 +13,15 @@
     --arrow-color: var(--mantine-color-red-7);
   }
 
+  /* On a member's tint, red.6 falls just short of AA (4.2–4.4:1), so go a shade darker. */
+  [data-colour] &:not([data-light]) {
+    --arrow-color: var(--mantine-color-red-7);
+
+    &:hover {
+      --arrow-color: var(--mantine-color-red-8);
+    }
+  }
+
   &[data-light] {
     --arrow-color: var(--mantine-color-white);
   }

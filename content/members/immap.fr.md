@@ -21,5 +21,5 @@ skills:
 focalPoint:
   name: Cansu Celik
   role: Chargée du développement et des partenariats
-  photo: /images/people/cansu-celik.jpg
+  photo: /images/people/cansu-celik.webp
 ---

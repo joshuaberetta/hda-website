@@ -72,7 +72,7 @@ function MemberPanel({ member: m, index }: { member: Member; index: number }) {
             </>
           )}
         </Text>
-        <Markdown>{m.intro}</Markdown>
+        <Markdown fold>{m.intro}</Markdown>
         <Group gap="lg" mt="lg">
           <ArrowLink href={m.url}>{host(m.url)}</ArrowLink>
           <Group gap={4}>

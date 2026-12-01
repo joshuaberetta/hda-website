@@ -1,7 +1,7 @@
 ---
 translation:
   status: machine
-  source: 0dc76113ac35
+  source: 954d5041e19f
   model: claude-opus-5-5
   updated: 2026-12-01
 title: Inicio
@@ -43,13 +43,13 @@ sections:
         place: Líbano · 2026
         title: Visibilizar la labor de las organizaciones locales en la respuesta
         body: En colaboración con el Lebanon Humanitarian and Development Forum y los socios del consorcio H2H, iMMAP apoyó la evaluación de las prácticas de gestión de la información, el mapeo de los mecanismos de coordinación y la elaboración de productos sobre quién hace qué y dónde (3W). Este trabajo dio mayor visibilidad a las actividades de las organizaciones locales y ayudó a definir las prioridades de apoyo técnico durante la respuesta de emergencia.
-        image: /images/uploads/immap-lebanon-3w-2026.jpg
+        image: /images/uploads/immap-lebanon-3w-2026.webp
         href: https://immap.org/country-programs/lebanon
       - member: cartong
         place: RDC · 2025
         title: Reforzar la localización de la respuesta humanitaria mediante el uso de datos
         body: CartONG y el Consejo Nacional de Foros de ONG Humanitarias y de Desarrollo (CONAFOHD) de la República Democrática del Congo desarrollaron KOLData, una plataforma digital que muestra las actividades humanitarias de los actores locales. El proyecto y la plataforma refuerzan la capacidad de estas organizaciones para utilizar datos y apoyan su labor de incidencia en favor de la localización de la respuesta humanitaria.
-        image: /images/uploads/cartong-koldata-drc.jpg
+        image: /images/uploads/cartong-koldata-drc.webp
         href: https://www.cartong.org/en/2025/05/06/cartong-h2h-network-strengthen-response-drc/
       - member: hot
         place: País · año
@@ -60,8 +60,7 @@ sections:
         place: Jamaica · 2025
         title: Apoyo a las organizaciones de primera línea tras el huracán Melissa
         body: Tras esta tormenta de categoría 5, Kobo se desplegó en Kingston y Montego Bay y trabajó con el Gobierno de Jamaica, el equipo UNDAC, la OCHA, la OIM, MapAction y Atlas Logistique. Formularios a medida, tableros de control y un servidor de campo sin conexión permitieron a más de 20 organizaciones compartir los datos en los que se basaba la distribución de la ayuda.
-        image: /images/uploads/kobo-hurricane-melissa-jamaica.jpg
-        href: https://kobo.ngo/humanitarian/responses/hurricane-melissa-2025
+        image: /images/uploads/kobo-hurricane-melissa-jamaica.webp
   - type: layers
     id: services
     eyebrow: Qué hacemos
@@ -170,6 +169,7 @@ sections:
     eyebrow: Una colaboración de la Alianza
     title: "HILA: medir los ecosistemas de información humanitaria"
     background: mist
+    fold: true
     graphic: worldmap
     imagePosition: left
     body: |
@@ -179,11 +179,8 @@ sections:
 
       Está dirigida a responsables de gestión de la información de los clústeres, analistas, coordinadores, gerentes de programas y personas que toman decisiones, en agencias de las Naciones Unidas, ONG internacionales y locales y el Movimiento de la Cruz Roja y la Media Luna Roja. Los primeros resultados ya están disponibles en hila-survey.org.
     links:
-      - label: Responder la encuesta
-        href: https://ee-eu.kobotoolbox.org/x/OUSUPDMY
       - label: Visitar hila-survey.org
         href: https://hila-survey.org
-        variant: arrow
   - type: news
     id: news
     eyebrow: Noticias y eventos

@@ -32,13 +32,13 @@ sections:
         place: Lebanon · 2026
         title: Making local response efforts visible
         body: Working with the Lebanon Humanitarian and Development Forum and H2H consortium partners, iMMAP supported information management assessments, coordination mapping, and “Who does What, Where” products. This work helped make local organizations’ activities more visible and identify priorities for technical support during the emergency response.
-        image: /images/uploads/immap-lebanon-3w-2026.jpg
+        image: /images/uploads/immap-lebanon-3w-2026.webp
         href: https://immap.org/country-programs/lebanon
       - member: cartong
         place: DRC · 2025
         title: Strengthening the localization of humanitarian response through data
         body: "CartONG has developed KOLData with CONAFOHD, the forum of DRC national NGOs: a digital hub displaying information on local actors’ humanitarian activities. The platform and project support their data capacity strengthening, and their advocacy for localization."
-        image: /images/uploads/cartong-koldata-drc.jpg
+        image: /images/uploads/cartong-koldata-drc.webp
         href: https://www.cartong.org/en/2025/05/06/cartong-h2h-network-strengthen-response-drc/
       - member: hot
         place: Country · year
@@ -49,8 +49,7 @@ sections:
         place: Jamaica · 2025
         title: Supporting frontline organisations after Hurricane Melissa
         body: After the Category 5 storm, Kobo deployed to Kingston and Montego Bay and worked with the Government of Jamaica, UNDAC, OCHA, IOM, MapAction and Atlas Logistique. Custom forms, dashboards and an offline field server helped more than 20 organisations share the data behind their aid distribution.
-        image: /images/uploads/kobo-hurricane-melissa-jamaica.jpg
-        href: https://kobo.ngo/humanitarian/responses/hurricane-melissa-2025
+        image: /images/uploads/kobo-hurricane-melissa-jamaica.webp
 
   - type: layers
     id: services
@@ -130,6 +129,7 @@ sections:
     eyebrow: An Alliance collaboration
     title: "HILA: measuring humanitarian information ecosystems"
     background: mist
+    fold: true
     graphic: worldmap
     imagePosition: left
     body: |
@@ -139,8 +139,8 @@ sections:
 
       Open to cluster information managers, analysts, coordinators, programme managers and decision-makers, at UN agencies, international and local NGOs and the Red Cross and Red Crescent. The first results are now available at hila-survey.org.
     links:
-      - { label: Take the survey, href: "https://ee-eu.kobotoolbox.org/x/OUSUPDMY" }
-      - { label: Visit hila-survey.org, href: "https://hila-survey.org", variant: arrow }
+      # The survey form is closed between rounds; link it again when the next round opens.
+      - { label: Visit hila-survey.org, href: "https://hila-survey.org" }
 
   - type: news
     id: news

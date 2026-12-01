@@ -37,6 +37,10 @@ function write(route, html) {
 // lets the browser fetch it alongside the main script instead of after it.
 const manifest = JSON.parse(fs.readFileSync(path.join(dist, '.vite/manifest.json'), 'utf8'));
 const chunkFor = (code) => manifest[`src/lib/translations/${code}.ts`]?.file;
+// The Latin text fonts, preloaded so the first paint doesn't wait for the CSS
+// to ask for them (and the hero doesn't jump when they arrive).
+const fontFiles = fs.readdirSync(path.join(dist, 'assets')).filter((f) => /^(inter|plus-jakarta-sans)-latin-wght-normal-.*\.woff2$/.test(f));
+const fontPreloads = fontFiles.map((f) => `<link rel="preload" href="/assets/${f}" as="font" type="font/woff2" crossorigin />`);
 const localised = (prefix, route) => (prefix && route === '/' ? prefix : `${prefix}${route}`);
 const translatedIn = (route) =>
   locales.filter((l) => l.code === defaultLocale || metaForPath(route, l.code).translation !== 'missing');
@@ -58,6 +62,7 @@ for (const route of [...routes, '/404']) {
       `<meta property="og:description" content="${escape(meta.description)}" />`,
       `<meta property="og:type" content="website" />`,
       `<meta property="og:locale" content="${locale.code}" />`,
+      ...fontPreloads,
       chunkFor(locale.code) && `<link rel="modulepreload" href="/${chunkFor(locale.code)}" />`,
       route !== '/404' && `<link rel="canonical" href="${siteUrl}${canonical}" />`,
       ...alternates.map(

@@ -1,0 +1,61 @@
+.root {
+  margin-top: 14px;
+  --fold-color: var(--mantine-color-red-6);
+  --fold-hover: var(--mantine-color-red-7);
+
+  /* On a member's tint, red.6 falls short of AA, as for ArrowLink. */
+  [data-colour] & {
+    --fold-color: var(--mantine-color-red-7);
+    --fold-hover: var(--mantine-color-red-8);
+  }
+
+  &[data-on-dark] {
+    --fold-color: var(--mantine-color-white);
+    --fold-hover: var(--mantine-color-white);
+  }
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  list-style: none;
+  cursor: pointer;
+  color: var(--fold-color);
+  font-size: var(--mantine-font-size-sm);
+  font-weight: 600;
+  line-height: 1.5;
+  border-radius: 4px;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &:hover {
+    color: var(--fold-hover);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--mantine-color-blue-7);
+    outline-offset: 2px;
+  }
+
+  & [data-hide],
+  .root[open] & [data-show] {
+    display: none;
+  }
+
+  .root[open] & [data-hide] {
+    display: inline;
+  }
+}
+
+.chevron {
+  flex: none;
+  transition: transform 200ms ease;
+
+  .root[open] & {
+    transform: rotate(180deg);
+  }
+}
+

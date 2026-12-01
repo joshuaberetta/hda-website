@@ -1,11 +1,12 @@
 translation:
   status: machine
-  source: 2c47eca3b4ad
+  source: 3b1d4045c846
   model: claude-opus-5-5
   updated: 2026-11-03
 skipToContent: Aller au contenu
 opensAnotherSite: (ouvre un autre site)
 readMore: Lire la suite
+showLess: Afficher moins
 header:
   home: "{name}, accueil"
   mainMenu: Principal
@@ -28,6 +29,9 @@ members:
   brings: Ce qu’apporte {name}
   focalPoint: Point focal
   draft: Brouillon
+commitments:
+  showFull: Lire le texte intégral
+  hideFull: Masquer le texte intégral
 services:
   providedBy: Fourni par
   illustrative: À titre indicatif

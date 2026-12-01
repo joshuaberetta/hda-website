@@ -15,7 +15,7 @@ skills:
   - Responsible data and data protection
   - Training, capacity strengthening and IM strategies
   - Research and sector evolutions
-focalPoint: { name: Martin Noblecourt, role: Development & Partnerships Manager, photo: /images/people/martin-noblecourt.jpg }
+focalPoint: { name: Martin Noblecourt, role: Development & Partnerships Manager, photo: /images/people/martin-noblecourt.webp }
 socials:
   - { network: linkedin, href: "https://www.linkedin.com/company/cartong/" }
   - { network: facebook, href: "https://www.facebook.com/assocCartONG/" }
