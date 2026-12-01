@@ -49,3 +49,8 @@
   vertical-align: middle;
   color: var(--mantine-color-ochre-8);
 }
+
+/* Member names keep their own capitals (iMMAP, CartONG) inside uppercase labels. */
+.name {
+  text-transform: none;
+}

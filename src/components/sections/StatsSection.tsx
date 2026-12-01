@@ -2,7 +2,7 @@ import { SimpleGrid, Text } from '@mantine/core';
 import { useContent } from '../../lib/i18n';
 import type { StatsData } from '../../lib/types';
 import { LinkGroup } from '../SmartLink';
-import { Kicker, Tbc } from '../Typography';
+import { Kicker, MemberName, Tbc } from '../Typography';
 import { SectionHeading, SectionShell } from './SectionShell';
 import classes from './StatsSection.module.css';
 
@@ -20,7 +20,9 @@ export function StatsSection({ section }: { section: StatsData }) {
           const member = getMember(item.member);
           return (
             <div key={`${item.member}-${item.label}`} className={classes.stat} data-colour={member?.colour}>
-              <Kicker>{member?.name ?? item.member}</Kicker>
+              <Kicker>
+                <MemberName>{member?.name ?? item.member}</MemberName>
+              </Kicker>
               <b className={classes.value}>{item.value}</b>
               <Text fz="sm">{item.label}</Text>
             </div>

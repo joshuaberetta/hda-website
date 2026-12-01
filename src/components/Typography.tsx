@@ -38,6 +38,14 @@ export function CardTitle({
   );
 }
 
+/**
+ * A member's name exactly as the member writes it (iMMAP, CartONG), even inside
+ * an uppercase label.
+ */
+export function MemberName({ children }: { children: ReactNode }) {
+  return <span className={classes.name}>{children}</span>;
+}
+
 /** Marks copy that's waiting on the team: visible to reviewers, easy to find later. */
 export function Tbc({ children }: { children?: ReactNode }) {
   const t = useT();

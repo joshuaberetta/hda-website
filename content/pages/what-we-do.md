@@ -33,12 +33,14 @@ sections:
         services:
           - { name: Information management surge, body: "Remote or in-country IM support to coordination hubs and partners.", members: [immap, kobo], phases: [Rapid response] }
           - { name: Dashboards and information products, body: "Situation snapshots, dashboards and analysis that support decisions.", members: [immap, kobo, cartong], phases: [Rapid response, Sustained operations] }
+          - { name: Tools built for the response, body: "Small task-specific tools built within hours when nothing existing fits.", members: [kobo], phases: [Rapid response] }
       - title: Capacity strengthening
         icon: people
         body: Training and accompaniment that builds lasting local expertise, leadership and ownership.
         services:
           - { name: Training and accompaniment, body: "Practical training for responders, local organisations and partners.", members: [kobo, cartong, hot, immap], phases: [Preparedness, Early recovery] }
           - { name: Local mapping communities, body: "Supporting local mappers and hubs to lead their own data work.", members: [hot], phases: [Preparedness, Early recovery] }
+          - { name: Local ambassadors and self-paced training, body: "Local KoboToolbox ambassadors and free self-paced courses that help local organisations run their own data collection.", members: [kobo], phases: [Preparedness, Early recovery] }
           - { name: Responsible data practice, body: "Data protection, ethics and responsible data guidance.", members: [cartong], phases: [Preparedness, Sustained operations] }
 
   - type: lifecycle

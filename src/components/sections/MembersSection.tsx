@@ -7,7 +7,7 @@ import { asset } from '../../lib/url';
 import { CheckList } from '../CheckList';
 import { Markdown } from '../Markdown';
 import { ArrowLink, LinkGroup } from '../SmartLink';
-import { CardTitle, Kicker, Tbc } from '../Typography';
+import { CardTitle, Kicker, MemberName, Tbc } from '../Typography';
 import { SectionHeading, SectionShell } from './SectionShell';
 import classes from './MembersSection.module.css';
 
@@ -52,6 +52,8 @@ export function MembersSection({ section }: { section: MembersData }) {
 function MemberPanel({ member: m, index }: { member: Member; index: number }) {
   const t = useT();
   const fp = m.focalPoint;
+  // "What {name} brings", with the name kept out of the label's uppercase.
+  const [bringsBefore, bringsAfter = ''] = t('members.brings').split('{name}');
   return (
     <article id={m.slug} className={classes.panel} data-colour={m.colour} aria-labelledby={`${m.slug}-h`}>
       <div className={classes.panelMain}>
@@ -62,7 +64,7 @@ function MemberPanel({ member: m, index }: { member: Member; index: number }) {
           {m.name}
         </Title>
         <Text fw={500} c="var(--hda-ink)" mt={4} mb="md">
-          {m.fullName}
+          {m.fullName !== m.name && m.fullName}
           {m.placeholder && (
             <>
               {' '}
@@ -93,7 +95,11 @@ function MemberPanel({ member: m, index }: { member: Member; index: number }) {
       </div>
       <div className={classes.panelSide}>
         <div className={classes.card}>
-          <Kicker mb="sm">{t('members.brings', { name: m.name })}</Kicker>
+          <Kicker mb="sm">
+            {bringsBefore}
+            <MemberName>{m.name}</MemberName>
+            {bringsAfter}
+          </Kicker>
           <CheckList items={m.skills} />
         </div>
         {fp && (

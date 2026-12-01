@@ -31,7 +31,8 @@
   }
 }
 
-/* The members strip: mono names, each with its member colour dot. */
+/* The members strip: mono names, each with its member colour dot. Not
+   uppercased: members write their names their own way (iMMAP, CartONG). */
 .members {
   display: flex;
   flex-wrap: wrap;
@@ -43,7 +44,6 @@
   font-size: 12.5px;
   font-weight: 500;
   letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: var(--hda-ink);
 
   & li {

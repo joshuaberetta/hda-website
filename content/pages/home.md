@@ -29,10 +29,10 @@ sections:
     intro: One recent piece of work from each member, to show what the Alliance can bring to a response.
     items:
       - member: immap
-        place: Country · year
-        title: An example picked by iMMAP
-        body: A short line on the work, the partners involved and what it made possible.
-        placeholder: true
+        place: Lebanon · 2026
+        title: Making local response efforts visible
+        body: Working with the Lebanon Humanitarian and Development Forum and H2H consortium partners, iMMAP supported information management assessments, coordination mapping, and “Who does What, Where” products. This work helped make local organisations’ activities more visible and identify priorities for technical support during the emergency response.
+        href: https://immap.org/country-programs/lebanon
       - member: cartong
         place: Country · year
         title: An example picked by CartONG
@@ -44,10 +44,10 @@ sections:
         body: A short line on the work, the partners involved and what it made possible.
         placeholder: true
       - member: kobo
-        place: Country · year
-        title: An example picked by Kobo
-        body: A short line on the work, the partners involved and what it made possible.
-        placeholder: true
+        place: Jamaica · 2025
+        title: Supporting the Hurricane Melissa response
+        body: Embedded in the coordination system in Kingston and Montego Bay with UNDAC, OCHA and IOM, Kobo built assessment forms and a daily 5W that fed MapAction’s 3W map. More than 20 organisations could collect and share the data they needed.
+        href: https://kobo.ngo/humanitarian/responses/hurricane-melissa-2025
 
   - type: layers
     id: services
@@ -112,11 +112,12 @@ sections:
     eyebrow: Combined reach
     title: Built on decades of work in the field.
     items:
-      - { member: kobo, value: "35,000+", label: organisations rely on Kobo }
+      - { member: kobo, value: "32,000+", label: organisations use KoboToolbox in 220+ countries }
+      - { member: kobo, value: "20M+", label: surveys collected every month }
       - { member: hot, value: "758K+", label: community mappers in the HOT network }
       - { member: immap, value: "80+", label: partners supported with information management }
       - { member: cartong, value: 20 yrs, label: of mapping and data for humanitarian projects }
-    note: Figures from member websites, September 2026. Each member is choosing the figures that matter most to them.
+    note: Each member measures something different, so these figures are not added together. Figures from member websites, September to December 2026; each member is choosing the figures that matter most to them.
     tbc: true
 
   - type: split
@@ -131,7 +132,7 @@ sections:
 
       A short online survey (under 20 minutes) asks people working in or supporting a humanitarian response about five dimensions of the information around them: **availability, accessibility, quality, use and awareness**. It runs every six months, so it tracks change instead of taking a one-off snapshot, and gives leaders, donors and partners comparable evidence to guide investment, coordination and response.
 
-      Open to cluster information managers, analysts, coordinators, programme managers and decision-makers, at UN agencies, international and local NGOs and the Red Cross and Red Crescent. The first results go live on 15 November 2026.
+      Open to cluster information managers, analysts, coordinators, programme managers and decision-makers, at UN agencies, international and local NGOs and the Red Cross and Red Crescent. The first results are now available at hila-survey.org.
     links:
       - { label: Take the survey, href: "https://ee-eu.kobotoolbox.org/x/OUSUPDMY" }
       - { label: Visit hila-survey.org, href: "https://hila-survey.org", variant: arrow }
