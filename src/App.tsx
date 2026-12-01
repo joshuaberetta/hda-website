@@ -3,10 +3,6 @@ import '@fontsource-variable/inter';
 import '@fontsource-variable/plus-jakarta-sans';
 import '@fontsource/ibm-plex-mono/400.css';
 import '@fontsource/ibm-plex-mono/500.css';
-// Arabic glyphs, which Inter and Plus Jakarta Sans don't have. Their
-// unicode-range means they only download on pages with Arabic text.
-import '@fontsource-variable/noto-sans-arabic';
-import '@fontsource-variable/noto-kufi-arabic';
 import './theme/global.css';
 
 import { DirectionProvider, MantineProvider } from '@mantine/core';

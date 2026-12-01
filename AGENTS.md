@@ -12,8 +12,8 @@ The Humanitarian Data Alliance website (hda.kobolabs.dev). It uses React 19, Man
   - Use theme colours (`navy`, `red`, `blue`, `teal`, `ochre`, `gray`), `var(--hda-*)` or the member-colour variables (`data-colour` → `--member-tint/-dot/-strong`), not hex values.
   - Use `Eyebrow`, `Kicker`, `CardTitle` and `Tbc` from `src/components/Typography.tsx`, and `SectionShell`/`SectionHeading` for bands.
   - Keep text at WCAG AA contrast, and add new pairs to the table in `DESIGN.md`.
-- **Localisation** (`LOCALISATION.md`): the site is in en/fr/es/ar, with Arabic right-to-left. It works like kobo.ngo's.
-  - Interface text goes in `content/settings/ui.yml` and is read with `useT()`. Add each new key to `ui.fr/es/ar.yml` too (or run `npm run translate`), and to the *Interface text* file in `public/admin/config.yml`.
+- **Localisation** (`LOCALISATION.md`): the site is in en/fr/es (Arabic was removed in December 2026; right-to-left support is kept). It works like kobo.ngo's.
+  - Interface text goes in `content/settings/ui.yml` and is read with `useT()`. Add each new key to `ui.fr/es.yml` too (or run `npm run translate`), and to the *Interface text* file in `public/admin/config.yml`.
   - Read content with `useContent()` from `src/lib/i18n.tsx`, not module-level imports, so it's in the visitor's language.
   - A new text field must be added to `translatableKeys` in `src/lib/i18n.json`, and get `i18n: true` in the CMS config. Layout fields get `i18n: duplicate`.
   - Use logical CSS properties (`inset-inline-start`, `padding-inline-end`), not `left`/`right`.

@@ -8,5 +8,4 @@ import type { Locale } from '../content';
 export const translationChunks: Record<Exclude<Locale, 'en'>, () => Promise<{ default: Record<string, string> }>> = {
   fr: () => import('./fr'),
   es: () => import('./es'),
-  ar: () => import('./ar'),
 };

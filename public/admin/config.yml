@@ -35,7 +35,7 @@ logo_url: /favicon.svg
 # English. See LOCALISATION.md.
 i18n:
   structure: multiple_files
-  locales: [en, fr, es, ar]
+  locales: [en, fr, es]
   default_locale: en
   omit_default_locale_from_file_path: true
   omit_default_locale_from_preview_path: true
@@ -89,7 +89,7 @@ x-translation: &translation
   collapsed: true
   i18n: true
   hint: >-
-    Only used on the French, Spanish and Arabic versions. "Machine" translations
+    Only used on the French and Spanish versions. "Machine" translations
     are redone by the translation bot when the English changes; set "Reviewed"
     once a person has checked it, so it's never overwritten; choose
     "Retranslate" and save to ask the bot for a fresh translation.
@@ -649,4 +649,3 @@ collections:
             fields:
               - { name: fr, label: French, widget: text }
               - { name: es, label: Spanish, widget: text }
-              - { name: ar, label: Arabic, widget: text }

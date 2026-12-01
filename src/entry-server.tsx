@@ -4,14 +4,12 @@ import { StaticRouter } from 'react-router';
 import { App } from './App';
 import { DEFAULT_LOCALE, LOCALES, allRoutes, metaForPath, registerTranslations, type Locale } from './lib/content';
 import { localeInfo, localePrefix } from './lib/i18n';
-import ar from './lib/translations/ar';
 import es from './lib/translations/es';
 import fr from './lib/translations/fr';
 
 // The prerenderer writes every language, so it needs every translation.
 registerTranslations('fr', fr);
 registerTranslations('es', es);
-registerTranslations('ar', ar);
 
 export { allRoutes, metaForPath };
 export const locales = LOCALES.map((l) => ({ code: l.code, dir: l.dir, prefix: localePrefix(l.code) }));

@@ -256,7 +256,7 @@ for m in members:
         ('Check which services list you as a provider, and suggest missing ones', f'{SITE}/what-we-do'),
         ('Look over the shared Alliance content tab and comment if needed', None),
         ('Email any files (photo, example image) with your organisation name in the file name', None),
-        ('Tell us if you want to check the French, Spanish or Arabic versions yourselves', None),
+        ('Tell us if you want to check the French or Spanish versions yourselves', None),
         ('Sign off: fill in the reviewer and date below', None),
     ]
     band(ws, 4, 'Checklist', 8)
@@ -366,7 +366,7 @@ lines = [
     '6. Photos and images: email them, or paste a link in “Your update”. Only use images you have permission to publish.',
     '7. The “Shared Alliance content” tab is optional: comment there on the copy about the Alliance as a whole.',
     '',
-    'Please review the English only. The French, Spanish and Arabic versions are machine-translated from it and will be redone once the English is final.',
+    'Please review the English only. The French and Spanish versions are machine-translated from it and will be redone once the English is final.',
     'Anything marked as a placeholder on the site (grey “to be confirmed” labels) is waiting on this review.',
     '',
     'Progress',

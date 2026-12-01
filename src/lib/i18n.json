@@ -3,8 +3,7 @@
   "locales": [
     { "code": "en", "name": "English", "dir": "ltr", "intl": "en-GB" },
     { "code": "fr", "name": "Français", "dir": "ltr", "intl": "fr" },
-    { "code": "es", "name": "Español", "dir": "ltr", "intl": "es" },
-    { "code": "ar", "name": "العربية", "dir": "rtl", "intl": "ar-u-nu-latn" }
+    { "code": "es", "name": "Español", "dir": "ltr", "intl": "es" }
   ],
   "translatableKeys": [
     "title", "subtitle", "description", "eyebrow", "body", "intro", "label", "linkLabel", "highlight",

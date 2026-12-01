@@ -21,7 +21,8 @@ const escape = (s = '') =>
 // Links shared before the design review moved to /designs/ (the voting doc is
 // full of them) land on the 404 page. This sends them on, query string and all,
 // before anything else loads. pages.tsx does the same for the dev server.
-const legacyRedirect = `<script>(function(l){if(/^\\/(themes|logos|palettes|results|assets)\\//.test(l.pathname))l.replace('/designs'+l.pathname+l.search+l.hash)})(location)</script>`;
+// The Arabic version was withdrawn (December 2026): /ar/… goes to the English page.
+const legacyRedirect = `<script>(function(l){if(/^\\/(themes|logos|palettes|results|assets)\\//.test(l.pathname))l.replace('/designs'+l.pathname+l.search+l.hash);else if(/^\\/ar(\\/|$)/.test(l.pathname))l.replace((l.pathname.slice(3)||'/')+l.search+l.hash)})(location)</script>`;
 
 function write(route, html) {
   const file = route === '/404' ? path.join(dist, '404.html') : path.join(dist, route, 'index.html');
@@ -29,7 +30,7 @@ function write(route, html) {
   fs.writeFileSync(file, html);
 }
 
-// Every route exists in every language: /members, /fr/members, /es/members, /ar/members.
+// Every route exists in every language: /members, /fr/members, /es/members.
 // A page with no translation yet still renders (in English, with a note), so
 // links never break, but it points search engines at the English original.
 // Each language's text is its own chunk (src/lib/translations/). Preloading it

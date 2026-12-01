@@ -35,6 +35,8 @@ export function NotFound() {
   useEffect(() => {
     const { pathname, search, hash } = window.location;
     if (LEGACY.test(pathname)) window.location.replace(`/designs${pathname}${search}${hash}`);
+    // The Arabic version was withdrawn (December 2026): /ar/… goes to the English page.
+    else if (/^\/ar(\/|$)/.test(pathname)) window.location.replace(`${pathname.slice(3) || '/'}${search}${hash}`);
   }, []);
   return (
     <Container py={120}>
