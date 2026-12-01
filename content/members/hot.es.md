@@ -1,25 +1,22 @@
 ---
 translation:
   status: machine
-  source: 0c64aad0f352
+  source: 0d46afff73bd
   model: claude-opus-5-5
-  updated: 2026-11-03
+  updated: 2026-12-01
 name: HOT
 fullName: Humanitarian OpenStreetMap Team
-focus: Cartografía abierta
-summary: Una comunidad mundial de cartógrafos que utiliza datos cartográficos abiertos para la respuesta a desastres y la resiliencia local.
+focus: Mapeo y datos abiertos
+summary: Una comunidad mundial de personas que crean mapas y datos abiertos para orientar la preparación y la respuesta ante desastres y fortalecer la resiliencia local.
 intro: |
-  El Humanitarian OpenStreetMap Team (HOT) trabaja con una comunidad mundial de cartógrafos para crear datos cartográficos abiertos para la respuesta a desastres, la preparación y la resiliencia local, con las comunidades locales al frente.
-
-  *Texto provisional, que será reemplazado por la presentación propia de HOT.*
+  Humanitarian OpenStreetMap Team (HOT) trabaja con una comunidad mundial de personas que crean mapas y datos abiertos para orientar la preparación y la respuesta ante desastres y fortalecer la resiliencia local.
 skills:
-  - Datos cartográficos abiertos con OpenStreetMap
-  - Cartografía remota y comunitaria
-  - Herramientas de cartografía de código abierto
-  - Comunidades y centros locales de cartografía
-  - Cartografía para la respuesta a desastres
+  - Mapeo participativo y verificación en el terreno
+  - Validación colaborativa de resultados de IA y aprendizaje automático
+  - Mapas abiertos y datos geoespaciales de referencia (OpenStreetMap)
+  - Conjunto de herramientas de código abierto para la recolección de datos geoespaciales
+  - Redes y fortalecimiento de capacidades con comunidades locales de OSM
 focalPoint:
-  name: Punto focal por confirmar
-  role: HOT
-  placeholder: true
+  name: Jessie Pechmann
+  role: Responsable del Programa de Conflictos y Desplazamiento
 ---

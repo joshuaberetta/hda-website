@@ -1,11 +1,11 @@
 ---
 translation:
   status: machine
-  source: 3e309b67ddc8
+  source: 1bea57fe7b2e
   model: claude-opus-5-5
-  updated: 2026-11-03
+  updated: 2026-12-01
 title: Présentation de la Humanitarian Data Alliance
-dateLabel: Octobre 2026
+dateLabel: Novembre 2026
 tag: Annonce
-summary: Quatre organisations, une approche coordonnée des données humanitaires.
+summary: Les quatre membres ont signé un protocole d’accord et s’engagent dans une approche coordonnée des données humanitaires.
 ---

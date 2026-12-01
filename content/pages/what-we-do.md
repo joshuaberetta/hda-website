@@ -18,7 +18,7 @@ sections:
         body: Field-ready digital data collection, cleaning and management, with responsible-data safeguards built in.
         services:
           - { name: Assessment and survey design, body: "Designing and testing forms and methods for rapid and in-depth assessments.", members: [kobo, cartong, immap], phases: [Preparedness, Rapid response] }
-          - { name: Mobile data collection set-up, body: "Offline devices, servers and workflows ready for the field.", members: [kobo, cartong], phases: [Preparedness, Rapid response] }
+          - { name: Mobile data collection set-up, body: "Offline devices, servers and workflows ready for the field.", members: [kobo, cartong, hot], phases: [Preparedness, Rapid response] }
           - { name: Data cleaning and management, body: "Quality checks, cleaning and secure data management.", members: [kobo, cartong, immap], phases: [Rapid response, Sustained operations] }
       - title: Mapping & geospatial
         icon: map
@@ -26,7 +26,7 @@ sections:
         services:
           - { name: Open base maps, body: "Remote and community mapping of buildings, roads and services in OpenStreetMap.", members: [hot], phases: [Preparedness, Rapid response] }
           - { name: GIS analysis and remote sensing, body: "Spatial analysis and imagery to understand where needs and risks are.", members: [immap, cartong, hot], phases: [Rapid response, Sustained operations] }
-          - { name: Cartography and map products, body: "Clear, print- and web-ready maps for coordination and planning.", members: [cartong, immap], phases: [Rapid response, Sustained operations] }
+          - { name: Cartography and map products, body: "Clear, print- and web-ready maps for coordination and planning.", members: [cartong, immap, hot], phases: [Rapid response, Sustained operations] }
       - title: Information management & analysis
         icon: chart
         body: Turning raw data into products, dashboards and analysis that inform timely decisions.
@@ -41,7 +41,7 @@ sections:
           - { name: Training and accompaniment, body: "Practical training for responders, local organisations and partners.", members: [kobo, cartong, hot, immap], phases: [Preparedness, Early recovery] }
           - { name: Local mapping communities, body: "Supporting local mappers and hubs to lead their own data work.", members: [hot], phases: [Preparedness, Early recovery] }
           - { name: Local ambassadors and self-paced training, body: "Local KoboToolbox ambassadors and free self-paced courses that help local organisations run their own data collection.", members: [kobo], phases: [Preparedness, Early recovery] }
-          - { name: Responsible data practice, body: "Data protection, ethics and responsible data guidance.", members: [cartong], phases: [Preparedness, Sustained operations] }
+          - { name: Responsible data practice and strategies, body: "Data protection, ethics, information management needs assessments and strategies.", members: [cartong], phases: [Preparedness, Sustained operations] }
 
   - type: lifecycle
     eyebrow: Across the crisis lifecycle

@@ -1,9 +1,9 @@
 ---
 translation:
   status: machine
-  source: ba8aaadf87e4
+  source: 0dc76113ac35
   model: claude-opus-5-5
-  updated: 2026-11-03
+  updated: 2026-12-01
 title: Accueil
 description: "iMMAP, CartONG, le Humanitarian OpenStreetMap Team et Kobo : relier données, cartes et expertise au service de l’action humanitaire."
 sections:
@@ -27,7 +27,7 @@ sections:
         label: 4.9°S 29.6°E · données de terrain
   - type: members
     id: members
-    eyebrow: Une alliance plus forte
+    eyebrow: Nos réalisations
     title: Quatre membres. Une mission commune.
     links:
       - label: En savoir plus sur nos membres
@@ -36,29 +36,32 @@ sections:
   - type: examples
     id: examples
     eyebrow: Nos réalisations
-    title: Quatre organisations. Un éventail de compétences.
+    title: Quatre membres. Une mission commune.
     intro: Une réalisation récente de chaque membre, pour montrer ce que l’Alliance peut apporter à une intervention.
     items:
       - member: immap
-        place: Pays · année
-        title: Un exemple choisi par iMMAP
-        body: Une courte phrase sur le projet, les partenaires impliqués et ce qu’il a rendu possible.
-        placeholder: true
+        place: Liban · 2026
+        title: Rendre visible le rôle des organisations locales dans la réponse
+        body: Avec le Lebanon Humanitarian and Development Forum et les partenaires du consortium H2H, iMMAP a contribué à évaluer les pratiques de gestion de l’information, à cartographier les mécanismes de coordination et à produire des outils indiquant qui fait quoi et où (3W). Ce travail a rendu plus visibles les activités des organisations locales et permis de cerner les besoins prioritaires en appui technique pendant la réponse d’urgence.
+        image: /images/uploads/immap-lebanon-3w-2026.jpg
+        href: https://immap.org/country-programs/lebanon
       - member: cartong
-        place: Pays · année
-        title: Un exemple choisi par CartONG
-        body: Une courte phrase sur le projet, les partenaires impliqués et ce qu’il a rendu possible.
-        placeholder: true
+        place: RDC · 2025
+        title: Renforcer la localisation de la réponse humanitaire grâce aux données
+        body: CartONG a développé KOLData avec le Conseil national des fora des ONG humanitaires et de développement (CONAFOHD) de la République démocratique du Congo. Cette plateforme numérique présente les activités humanitaires des acteurs locaux. Le projet et la plateforme renforcent leur capacité à utiliser les données et soutiennent leur plaidoyer en faveur de la localisation de la réponse humanitaire.
+        image: /images/uploads/cartong-koldata-drc.jpg
+        href: https://www.cartong.org/en/2025/05/06/cartong-h2h-network-strengthen-response-drc/
       - member: hot
         place: Pays · année
         title: Un exemple choisi par HOT
         body: Une courte phrase sur le projet, les partenaires impliqués et ce qu’il a rendu possible.
         placeholder: true
       - member: kobo
-        place: Pays · année
-        title: Un exemple choisi par Kobo
-        body: Une courte phrase sur le projet, les partenaires impliqués et ce qu’il a rendu possible.
-        placeholder: true
+        place: Jamaïque · 2025
+        title: Soutenir les organisations de première ligne après l’ouragan Melissa
+        body: Après cette tempête de catégorie 5, Kobo s’est déployé à Kingston et à Montego Bay aux côtés du gouvernement jamaïcain, de l’UNDAC, d’OCHA, de l’OIM, de MapAction et d’Atlas Logistique. Des formulaires sur mesure, des tableaux de bord et un serveur de terrain hors ligne ont permis à plus de 20 organisations de partager les données qui guidaient leurs distributions d’aide.
+        image: /images/uploads/kobo-hurricane-melissa-jamaica.jpg
+        href: https://kobo.ngo/humanitarian/responses/hurricane-melissa-2025
   - type: layers
     id: services
     eyebrow: Ce que nous faisons
@@ -140,8 +143,11 @@ sections:
     title: Fruit de décennies de travail sur le terrain.
     items:
       - member: kobo
-        value: 35 000+
-        label: organisations font confiance à Kobo
+        value: 32 000+
+        label: organisations utilisent KoboToolbox dans plus de 220 pays
+      - member: kobo
+        value: 20 M+
+        label: réponses à des enquêtes recueillies chaque mois
       - member: hot
         value: 758 000+
         label: cartographes communautaires dans le réseau HOT
@@ -149,9 +155,15 @@ sections:
         value: 80+
         label: partenaires appuyés en gestion de l’information
       - member: cartong
-        value: 20 ans
-        label: de cartographie et de données pour des projets humanitaires
-    note: Chiffres issus des sites web des membres, septembre 2026. Chaque membre choisit les chiffres qui comptent le plus pour lui.
+        value: 420 cartes
+        label: produites pour MSF et d’autres organisations humanitaires (2025)
+      - member: cartong
+        value: "25"
+        label: formations et webinaires organisés pour les acteurs humanitaires (2025)
+      - member: cartong
+        value: "90"
+        label: bénévoles aident de petites organisations locales de la société civile à utiliser les données
+    note: "Chaque membre mesure quelque chose de différent : ces chiffres ne s’additionnent donc pas. Chiffres issus des sites web et des rapports annuels des membres, de septembre à décembre 2026 ; chaque membre choisit les chiffres qui comptent le plus pour lui."
     tbc: true
   - type: split
     id: hila
@@ -165,7 +177,7 @@ sections:
 
       Une courte enquête en ligne (moins de 20 minutes) interroge les personnes qui travaillent dans une réponse humanitaire, ou qui la soutiennent, sur cinq dimensions de l’information qui les entoure : **disponibilité, accessibilité, qualité, utilisation et connaissance**. Elle est répétée tous les six mois : elle suit donc l’évolution plutôt que de prendre un simple instantané, et fournit aux responsables, aux bailleurs et aux partenaires des données comparables pour orienter les investissements, la coordination et la réponse.
 
-      Elle s’adresse aux gestionnaires de l’information des clusters, aux analystes, aux coordinateurs, aux responsables de programmes et aux décideurs, au sein des agences des Nations Unies, des ONG internationales et locales et du Mouvement de la Croix-Rouge et du Croissant-Rouge. Les premiers résultats seront en ligne le 15 novembre 2026.
+      Elle s’adresse aux gestionnaires de l’information des clusters, aux analystes, aux coordinateurs, aux responsables de programmes et aux décideurs, au sein des agences des Nations Unies, des ONG internationales et locales et du Mouvement de la Croix-Rouge et du Croissant-Rouge. Les premiers résultats sont désormais disponibles sur hila-survey.org.
     links:
       - label: Répondre à l’enquête
         href: https://ee-eu.kobotoolbox.org/x/OUSUPDMY

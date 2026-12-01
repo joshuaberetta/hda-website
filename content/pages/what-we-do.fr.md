@@ -1,9 +1,9 @@
 ---
 translation:
   status: machine
-  source: 6b6db61216cb
+  source: 204052e73d32
   model: claude-opus-5-5
-  updated: 2026-11-03
+  updated: 2026-12-01
 title: Ce que nous faisons
 description: "Les services de la Humanitarian Data Alliance : collecte de données, cartographie et analyse géospatiale, gestion de l’information et renforcement des capacités, tout au long du cycle de crise."
 hero:
@@ -35,6 +35,7 @@ sections:
             members:
               - kobo
               - cartong
+              - hot
             phases:
               - Préparation
               - Réponse rapide
@@ -72,6 +73,7 @@ sections:
             members:
               - cartong
               - immap
+              - hot
             phases:
               - Réponse rapide
               - Opérations dans la durée
@@ -95,6 +97,12 @@ sections:
             phases:
               - Réponse rapide
               - Opérations dans la durée
+          - name: Outils conçus pour la réponse
+            body: De petits outils conçus en quelques heures pour une tâche précise, lorsqu’aucune solution existante ne convient.
+            members:
+              - kobo
+            phases:
+              - Réponse rapide
       - title: Renforcement des capacités
         icon: people
         body: Formation et accompagnement qui développent durablement l’expertise, le leadership et l’appropriation au niveau local.
@@ -116,8 +124,15 @@ sections:
             phases:
               - Préparation
               - Relèvement précoce
-          - name: Pratiques responsables en matière de données
-            body: Conseils en protection des données, en éthique et en responsabilité des données.
+          - name: Ambassadeurs locaux et formation à son rythme
+            body: Un réseau d’ambassadeurs locaux de KoboToolbox et des cours gratuits à suivre à son rythme, qui aident les organisations locales à collecter elles-mêmes leurs données.
+            members:
+              - kobo
+            phases:
+              - Préparation
+              - Relèvement précoce
+          - name: Pratiques et stratégies de gestion responsable des données
+            body: Protection des données, éthique, évaluation des besoins et élaboration de stratégies en matière de gestion de l’information.
             members:
               - cartong
             phases:

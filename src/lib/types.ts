@@ -195,6 +195,8 @@ export interface NewsItem {
   href?: string;
   linkLabel?: string;
   tbc?: boolean;
+  /** Kept out of the site until it's confirmed. */
+  hidden?: boolean;
   translation?: TranslationStatus;
 }
 

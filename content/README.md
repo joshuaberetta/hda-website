@@ -108,6 +108,7 @@ summary: …
 href: …                        # optional
 linkLabel: Event details       # optional
 tbc: true                      # optional: marks the date as unconfirmed
+hidden: true                   # optional: keeps the item off the site until it's confirmed
 ```
 
 ## Changing the model

@@ -120,6 +120,7 @@ for (const file of files('news')) {
   for (const key of ['title', 'date', 'dateLabel', 'tag', 'summary']) if (n[key] === undefined) fail(file, `missing "${key}"`);
   if (n.date && !/^\d{4}-\d{2}-\d{2}$/.test(String(n.date))) fail(file, `date must be YYYY-MM-DD, got "${n.date}"`);
   if (n.tone && !COLOURS.has(n.tone)) fail(file, `unknown tone "${n.tone}"`);
+  if (n.hidden !== undefined && typeof n.hidden !== 'boolean') fail(file, `hidden must be true or false`);
 }
 
 const siteFile = path.join(content, 'settings/site.yml');

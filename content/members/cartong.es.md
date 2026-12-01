@@ -1,25 +1,24 @@
 ---
 translation:
   status: machine
-  source: 14fd7b6a4f6f
+  source: 2c210e392f88
   model: claude-opus-5-5
-  updated: 2026-11-03
+  updated: 2026-12-01
 name: CartONG
 fullName: CartONG
 focus: Cartografía y datos
-summary: Cartografía y gestión de datos para proyectos humanitarios y de desarrollo, basadas en la realidad del terreno y en la ética de los datos.
+summary: Cartografía y gestión de datos para los actores humanitarios y de desarrollo, con un enfoque basado en la realidad del terreno y el uso ético de los datos.
 intro: |
-  CartONG apoya proyectos humanitarios y de desarrollo con cartografía y gestión de la información, con base en la realidad del terreno y un firme compromiso con la ética y el uso responsable de los datos.
-
-  *Texto provisional, que será reemplazado por la presentación propia de CartONG.*
+  CartONG apoya a los actores humanitarios y de desarrollo en cartografía y gestión de la información. Su trabajo parte de la realidad del terreno, fortalece las capacidades de sus socios y se guía por un firme compromiso con el uso ético de los datos.
 skills:
-  - Recopilación móvil de datos y gestión de la información
-  - Cartografía y SIG
-  - Datos responsables y protección de datos
-  - Capacitación y fortalecimiento de capacidades
-  - Investigación y buenas prácticas para el sector
+  - Recolección de datos y gestión de la información
+  - Cartografía, sistemas de información geográfica (SIG) y visualización de datos
+  - Aplicaciones web
+  - Gestión responsable y protección de los datos
+  - Formación, fortalecimiento de capacidades y estrategias de gestión de la información
+  - Investigación y seguimiento de los cambios en el sector
 focalPoint:
-  name: Punto focal por confirmar
-  role: CartONG
-  placeholder: true
+  name: Martin Noblecourt
+  role: Responsable de desarrollo y alianzas
+  photo: /images/people/martin-noblecourt.jpg
 ---

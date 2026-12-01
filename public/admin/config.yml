@@ -434,6 +434,7 @@ collections:
       - { name: href, label: Link, widget: string, required: false, i18n: duplicate }
       - { name: linkLabel, label: Link label, widget: string, required: false, i18n: true }
       - { name: tbc, label: "Date still to be confirmed", widget: boolean, required: false, i18n: duplicate }
+      - { name: hidden, label: "Hide from the site (until it's confirmed)", widget: boolean, required: false, i18n: duplicate }
 
   - name: settings
     i18n: true

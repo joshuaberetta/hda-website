@@ -1,8 +1,10 @@
 ---
 title: Introducing the Humanitarian Data Alliance
-date: 2026-10-01
-dateLabel: October 2026
+# Dated to the MoU signing (mid-November 2026); the exact day is still to confirm.
+date: 2026-11-15
+dateLabel: November 2026
 tag: Announcement
 tone: blue
-summary: Four organisations, one coordinated approach to humanitarian data.
+summary: The four members have signed a memorandum of understanding, committing to one coordinated approach to humanitarian data.
+tbc: true
 ---

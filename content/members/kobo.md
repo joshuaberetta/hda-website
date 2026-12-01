@@ -15,7 +15,7 @@ skills:
   - Emergency information management surge
   - Training for enumerators and partners
   - Offline data collection for low-connectivity settings
-focalPoint: { name: Joshua Beretta, role: Humanitarian Programs Lead }
+focalPoint: { name: Joshua Beretta, role: Humanitarian Programs Lead, photo: /images/people/joshua-beretta.jpg }
 socials:
   - { network: linkedin, href: "https://www.linkedin.com/company/kobotoolbox/" }
   - { network: facebook, href: "https://www.facebook.com/kobotoolbox" }

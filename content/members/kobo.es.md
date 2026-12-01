@@ -1,25 +1,24 @@
 ---
 translation:
   status: machine
-  source: e59a36f662ed
+  source: f2df3b62aff7
   model: claude-opus-5-5
-  updated: 2026-11-03
+  updated: 2026-12-01
 name: Kobo
 fullName: Kobo, Inc. (KoboToolbox)
 focus: Recopilación de datos
 summary: Herramientas intuitivas y adaptables para la recopilación, gestión y visualización de datos, de confianza en los contextos más difíciles.
 intro: |
-  Kobo desarrolla KoboToolbox, herramientas gratuitas y de código abierto para la recopilación, gestión y visualización de datos, en las que se confía en los contextos humanitarios más difíciles. Su equipo humanitario apoya directamente las respuestas y ayuda a las organizaciones a prepararse antes de los desastres.
-
-  *Texto provisional, que será reemplazado por la presentación propia de Kobo.*
+  Kobo es una organización sin fines de lucro que desarrolla KoboToolbox, un conjunto de herramientas de código abierto para la recolección, la gestión y la visualización de datos. Estas herramientas son gratuitas para las organizaciones sin fines de lucro y se utilizan en más de 220 países. Su equipo humanitario se despliega junto con el equipo UNDAC y la OCHA para apoyar las evaluaciones de emergencia, y capacita a los equipos de respuesta antes de que ocurran los desastres.
 skills:
   - Recopilación digital de datos lista para el terreno
   - Diseño de formularios y controles de calidad
   - Limpieza, análisis y visualización de datos
   - Refuerzo de emergencia en gestión de la información
   - Capacitación para encuestadores y socios
+  - Recolección de datos sin conexión en zonas con conectividad limitada
 focalPoint:
-  name: Punto focal por confirmar
-  role: Kobo
-  placeholder: true
+  name: Joshua Beretta
+  role: Responsable de programas humanitarios
+  photo: /images/people/joshua-beretta.jpg
 ---

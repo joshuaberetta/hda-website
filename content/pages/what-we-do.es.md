@@ -1,9 +1,9 @@
 ---
 translation:
   status: machine
-  source: 6b6db61216cb
+  source: 204052e73d32
   model: claude-opus-5-5
-  updated: 2026-11-03
+  updated: 2026-12-01
 title: Qué hacemos
 description: "Los servicios de la Humanitarian Data Alliance: recopilación de datos, cartografía y análisis geoespacial, gestión de la información y fortalecimiento de capacidades, a lo largo del ciclo de la crisis."
 hero:
@@ -35,6 +35,7 @@ sections:
             members:
               - kobo
               - cartong
+              - hot
             phases:
               - Preparación
               - Respuesta rápida
@@ -72,6 +73,7 @@ sections:
             members:
               - cartong
               - immap
+              - hot
             phases:
               - Respuesta rápida
               - Operaciones sostenidas
@@ -95,6 +97,12 @@ sections:
             phases:
               - Respuesta rápida
               - Operaciones sostenidas
+          - name: Herramientas creadas para la respuesta
+            body: Pequeñas herramientas para tareas concretas, desarrolladas en cuestión de horas cuando ninguna solución existente responde a la necesidad.
+            members:
+              - kobo
+            phases:
+              - Respuesta rápida
       - title: Fortalecimiento de capacidades
         icon: people
         body: Capacitación y acompañamiento que desarrollan conocimientos, liderazgo y apropiación locales duraderos.
@@ -116,8 +124,15 @@ sections:
             phases:
               - Preparación
               - Recuperación temprana
-          - name: Prácticas de datos responsables
-            body: Orientación sobre protección de datos, ética y uso responsable de los datos.
+          - name: Embajadores locales y formación al propio ritmo
+            body: Una red de embajadores locales de KoboToolbox y cursos gratuitos que se pueden seguir al propio ritmo, que ayudan a las organizaciones locales a recolectar sus propios datos.
+            members:
+              - kobo
+            phases:
+              - Preparación
+              - Recuperación temprana
+          - name: Prácticas y estrategias de gestión responsable de los datos
+            body: Protección de datos, ética, evaluación de necesidades en gestión de la información y elaboración de estrategias en ese ámbito.
             members:
               - cartong
             phases:

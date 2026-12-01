@@ -31,13 +31,15 @@ sections:
       - member: immap
         place: Lebanon · 2026
         title: Making local response efforts visible
-        body: Working with the Lebanon Humanitarian and Development Forum and H2H consortium partners, iMMAP supported information management assessments, coordination mapping, and “Who does What, Where” products. This work helped make local organisations’ activities more visible and identify priorities for technical support during the emergency response.
+        body: Working with the Lebanon Humanitarian and Development Forum and H2H consortium partners, iMMAP supported information management assessments, coordination mapping, and “Who does What, Where” products. This work helped make local organizations’ activities more visible and identify priorities for technical support during the emergency response.
+        image: /images/uploads/immap-lebanon-3w-2026.jpg
         href: https://immap.org/country-programs/lebanon
       - member: cartong
-        place: Country · year
-        title: An example picked by CartONG
-        body: A short line on the work, the partners involved and what it made possible.
-        placeholder: true
+        place: DRC · 2025
+        title: Strengthening the localization of humanitarian response through data
+        body: "CartONG has developed KOLData with CONAFOHD, the forum of DRC national NGOs: a digital hub displaying information on local actors’ humanitarian activities. The platform and project support their data capacity strengthening, and their advocacy for localization."
+        image: /images/uploads/cartong-koldata-drc.jpg
+        href: https://www.cartong.org/en/2025/05/06/cartong-h2h-network-strengthen-response-drc/
       - member: hot
         place: Country · year
         title: An example picked by HOT
@@ -45,8 +47,9 @@ sections:
         placeholder: true
       - member: kobo
         place: Jamaica · 2025
-        title: Supporting the Hurricane Melissa response
-        body: Embedded in the coordination system in Kingston and Montego Bay with UNDAC, OCHA and IOM, Kobo built assessment forms and a daily 5W that fed MapAction’s 3W map. More than 20 organisations could collect and share the data they needed.
+        title: Supporting frontline organisations after Hurricane Melissa
+        body: After the Category 5 storm, Kobo deployed to Kingston and Montego Bay and worked with the Government of Jamaica, UNDAC, OCHA, IOM, MapAction and Atlas Logistique. Custom forms, dashboards and an offline field server helped more than 20 organisations share the data behind their aid distribution.
+        image: /images/uploads/kobo-hurricane-melissa-jamaica.jpg
         href: https://kobo.ngo/humanitarian/responses/hurricane-melissa-2025
 
   - type: layers
@@ -116,8 +119,10 @@ sections:
       - { member: kobo, value: "20M+", label: surveys collected every month }
       - { member: hot, value: "758K+", label: community mappers in the HOT network }
       - { member: immap, value: "80+", label: partners supported with information management }
-      - { member: cartong, value: 20 yrs, label: of mapping and data for humanitarian projects }
-    note: Each member measures something different, so these figures are not added together. Figures from member websites, September to December 2026; each member is choosing the figures that matter most to them.
+      - { member: cartong, value: 420 maps, label: produced for MSF and other humanitarian organizations (2025) }
+      - { member: cartong, value: "25", label: training sessions and webinars delivered to humanitarians (2025) }
+      - { member: cartong, value: "90", label: volunteers supporting small and local CSOs with data }
+    note: Each member measures something different, so these figures are not added together. Figures from member websites and annual reports, September to December 2026; each member is choosing the figures that matter most to them.
     tbc: true
 
   - type: split

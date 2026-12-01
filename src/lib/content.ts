@@ -145,7 +145,9 @@ function build(locale: Locale) {
   const ui = loadSettings<UiStrings>('ui', locale);
   const pages = load<Page>(pageFiles, locale);
   const members = load<Member>(memberFiles, locale).sort((a, b) => a.order - b.order);
-  const news = load<NewsItem>(newsFiles, locale).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  const news = load<NewsItem>(newsFiles, locale)
+    .filter((n) => !n.hidden)
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)));
   return {
     locale,
     site,

@@ -4,20 +4,20 @@ fullName: CartONG
 order: 2
 colour: teal
 focus: Mapping & data
-url: https://www.cartong.org
-summary: Mapping and data management for humanitarian and development projects, grounded in field realities and data ethics.
+url: https://www.cartong.org/en/
+summary: Mapping and data management for humanitarian and development actors, grounded in field realities and data ethics.
 intro: |
-  CartONG supports humanitarian and development projects with mapping and information management, grounded in field realities and a strong commitment to data ethics and responsible data.
-
-  *Draft text, to be replaced with CartONG's own introduction.*
+  CartONG supports humanitarian and development actors with mapping and information management, grounded in field realities, capacity strengthening and a strong commitment to data ethics.
 skills:
-  - Mobile data collection and information management
-  - Cartography and GIS
+  - Data collection and information management
+  - Mapping, GIS and data visualization
+  - Web applications
   - Responsible data and data protection
-  - Training and capacity strengthening
-  - Research and good practice for the sector
-focalPoint: { name: Martin Noblecourt, role: Development & Partnerships Manager }
+  - Training, capacity strengthening and IM strategies
+  - Research and sector evolutions
+focalPoint: { name: Martin Noblecourt, role: Development & Partnerships Manager, photo: /images/people/martin-noblecourt.jpg }
 socials:
   - { network: linkedin, href: "https://www.linkedin.com/company/cartong/" }
-placeholder: true
+  - { network: facebook, href: "https://www.facebook.com/assocCartONG/" }
+  - { network: youtube, href: "https://www.youtube.com/user/assocCartONG" }
 ---

@@ -8,4 +8,6 @@ summary: An introduction to HILA, also presenting the Alliance and how to work w
 href: https://hila-survey.org
 linkLabel: About HILA
 tbc: true
+# Hidden until the webinar date is confirmed (CartONG and Kobo, content review).
+hidden: true
 ---
