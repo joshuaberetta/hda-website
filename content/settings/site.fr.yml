@@ -1,10 +1,10 @@
 translation:
   status: machine
-  source: bffa097b334d
+  source: ccc07711a8ea
   model: claude-opus-5-5
   updated: 2026-11-03
 name: Humanitarian Data Alliance
-description: "iMMAP, CartONG, le Humanitarian OpenStreetMap Team et Kobo : relier données, cartes et expertise au service de l’action humanitaire."
+description: "iMMAP, CartONG, Humanitarian OpenStreetMap Team et Kobo : relier données, cartes et expertise au service de l’action humanitaire."
 nav:
   - label: À propos
     href: /#about
@@ -24,7 +24,7 @@ cta:
   label: Travailler avec nous
   href: /#contact
 footer:
-  blurb: Une alliance entre iMMAP, CartONG, le Humanitarian OpenStreetMap Team et Kobo, qui œuvre pour un écosystème de données humanitaires plus connecté, plus résilient et plus durable.
+  blurb: Une alliance entre iMMAP, CartONG, Humanitarian OpenStreetMap Team et Kobo, qui œuvre pour un écosystème de données humanitaires plus connecté, plus résilient et plus durable.
   columns:
     - title: Alliance
       links:

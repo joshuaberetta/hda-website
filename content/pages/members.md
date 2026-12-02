@@ -1,6 +1,6 @@
 ---
 title: Members
-description: "Meet the four members of the Humanitarian Data Alliance: iMMAP, CartONG, the Humanitarian OpenStreetMap Team and Kobo."
+description: "Meet the four members of the Humanitarian Data Alliance: iMMAP, CartONG, Humanitarian OpenStreetMap Team and Kobo."
 hero:
   eyebrow: Members
   title: Four members. One shared purpose.

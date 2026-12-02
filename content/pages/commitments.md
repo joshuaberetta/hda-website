@@ -93,7 +93,7 @@ sections:
     body: 'No single solution fits every context: practical, proportionate tools, following the Principles for Digital Development.'
     detail: The HDA recognizes that no single solution is appropriate for every context. Services, tools, methodologies, and products are designed to meet the specific needs, capacities, and realities of each operational environment. This principle promotes flexibility, proportionality, and user-centered design, ensuring that support remains practical, accessible, and effective across diverse humanitarian settings, following the [Principles for Digital Development](https://digitalprinciples.org/), and in particular reusing and improving existing solutions, designing with and for people, and building for sustainability.
 - type: text
-  body: '*Text from the Memorandum of Understanding between iMMAP, CartONG, the Humanitarian OpenStreetMap Team and Kobo. The memorandum describes the members’ shared goals and intentions; it is not a binding contract.*'
+  body: '*Text from the Memorandum of Understanding between iMMAP, CartONG, Humanitarian OpenStreetMap Team and Kobo. The memorandum describes the members’ shared goals and intentions; it is not a binding contract.*'
 - type: cta
   items:
   - title: Work with us

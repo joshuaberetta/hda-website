@@ -1,11 +1,11 @@
 ---
 translation:
   status: machine
-  source: 954d5041e19f
+  source: 9d2168e7c360
   model: claude-opus-5-5
   updated: 2026-12-01
 title: Inicio
-description: "iMMAP, CartONG, el Humanitarian OpenStreetMap Team y Kobo: conectando datos, mapas y conocimientos especializados para la acción humanitaria."
+description: "iMMAP, CartONG, Humanitarian OpenStreetMap Team y Kobo: conectando datos, mapas y conocimientos especializados para la acción humanitaria."
 sections:
   - type: hero
     id: about
@@ -52,9 +52,9 @@ sections:
         image: /images/uploads/cartong-koldata-drc.webp
         href: https://www.cartong.org/en/2025/05/06/cartong-h2h-network-strengthen-response-drc/
       - member: hot
-        place: País · año
-        title: Un ejemplo elegido por HOT
-        body: Una frase breve sobre el trabajo, los socios que participaron y lo que hizo posible.
+        place: Líbano · 2025
+        title: Mapear edificios para evaluar los daños en el sur del Líbano
+        body: Junto con OSM Lebanon, la Cruz Roja Libanesa, UNOSAT y la Universidad Estatal de Oregón, y con financiación de la red H2H, HOT mapeó las huellas de los edificios del sur del Líbano anteriores al conflicto. Estos datos abiertos dieron a los equipos de respuesta una línea de base para evaluar los daños, y OpenStreetMap se convirtió en la principal fuente de datos sobre edificios en cuatro distritos del sur.
         placeholder: true
       - member: kobo
         place: Jamaica · 2025
@@ -149,7 +149,7 @@ sections:
         label: respuestas a encuestas recibidas cada mes
       - member: hot
         value: 758K+
-        label: cartógrafos comunitarios en la red de HOT
+        label: personas contribuyen al mapeo comunitario en la red de HOT
       - member: immap
         value: 80+
         label: socios apoyados en gestión de la información

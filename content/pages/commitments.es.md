@@ -1,7 +1,7 @@
 ---
 translation:
   status: machine
-  source: 01cda306efa5
+  source: 36eba979af68
   model: claude-opus-5-5
   updated: 2026-11-03
 title: Compromisos
@@ -95,7 +95,7 @@ sections:
         body: "Ninguna solución sirve para todos los contextos: herramientas prácticas y proporcionadas, conforme a los Principios para el Desarrollo Digital."
         detail: La HDA reconoce que ninguna solución única es adecuada para todos los contextos. Los servicios, herramientas, metodologías y productos se diseñan para responder a las necesidades, capacidades y realidades específicas de cada entorno operativo. Este principio promueve la flexibilidad, la proporcionalidad y el diseño centrado en las personas usuarias, garantizando que el apoyo siga siendo práctico, accesible y eficaz en diversos contextos humanitarios, conforme a los [Principios para el Desarrollo Digital](https://digitalprinciples.org/), y en particular reutilizando y mejorando las soluciones existentes, diseñando con las personas y para ellas, y construyendo con miras a la sostenibilidad.
   - type: text
-    body: "*Texto del Memorando de Entendimiento entre iMMAP, CartONG, el Humanitarian OpenStreetMap Team y Kobo. El memorando describe los objetivos e intenciones compartidos de los miembros; no es un contrato vinculante.*"
+    body: "*Texto del Memorando de Entendimiento entre iMMAP, CartONG, Humanitarian OpenStreetMap Team y Kobo. El memorando describe los objetivos e intenciones compartidos de los miembros; no es un contrato vinculante.*"
   - type: cta
     items:
       - title: Trabaje con nosotros

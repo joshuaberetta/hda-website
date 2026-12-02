@@ -1,6 +1,6 @@
 ---
 title: Home
-description: "iMMAP, CartONG, the Humanitarian OpenStreetMap Team and Kobo: connecting data, maps and expertise for humanitarian action."
+description: "iMMAP, CartONG, Humanitarian OpenStreetMap Team and Kobo: connecting data, maps and expertise for humanitarian action."
 sections:
   - type: hero
     id: about
@@ -40,10 +40,13 @@ sections:
         body: "CartONG has developed KOLData with CONAFOHD, the forum of DRC national NGOs: a digital hub displaying information on local actors’ humanitarian activities. The platform and project support their data capacity strengthening, and their advocacy for localization."
         image: /images/uploads/cartong-koldata-drc.webp
         href: https://www.cartong.org/en/2025/05/06/cartong-h2h-network-strengthen-response-drc/
+      # Drafted from HOT's project page, one of the examples Jessie Pechmann suggested in the
+      # review (1 Dec 2026). Placeholder until HOT confirms it and sends an image.
       - member: hot
-        place: Country · year
-        title: An example picked by HOT
-        body: A short line on the work, the partners involved and what it made possible.
+        place: Lebanon · 2025
+        title: Mapping buildings to assess damage in southern Lebanon
+        body: With OSM Lebanon, the Lebanese Red Cross, UNOSAT and Oregon State University, and funding from the H2H Network, HOT mapped pre-conflict building footprints in southern Lebanon. The open data gave responders a baseline for damage assessments, and OpenStreetMap became the leading source of building data in four southern districts.
+        href: https://www.hotosm.org/en/projects/collaborative-approaches-to-mapping-damage-in-lebanon/
         placeholder: true
       - member: kobo
         place: Jamaica · 2025

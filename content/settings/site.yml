@@ -1,6 +1,6 @@
 # Site-wide settings: menus, footer and contact address.
 name: Humanitarian Data Alliance
-description: "iMMAP, CartONG, the Humanitarian OpenStreetMap Team and Kobo: connecting data, maps and expertise for humanitarian action."
+description: "iMMAP, CartONG, Humanitarian OpenStreetMap Team and Kobo: connecting data, maps and expertise for humanitarian action."
 # Where "Work with us" messages go.
 email: contact@humanitarian-data-alliance.org
 emailConfirmed: true
@@ -18,7 +18,7 @@ nav:
   - { label: News & events, href: "/#news" }
 cta: { label: Work with us, href: "/#contact" }
 footer:
-  blurb: An alliance of iMMAP, CartONG, the Humanitarian OpenStreetMap Team and Kobo, working toward a more connected, resilient and sustainable humanitarian data ecosystem.
+  blurb: An alliance of iMMAP, CartONG, Humanitarian OpenStreetMap Team and Kobo, working toward a more connected, resilient and sustainable humanitarian data ecosystem.
   columns:
     - title: Alliance
       links:
