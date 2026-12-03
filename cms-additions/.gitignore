@@ -5,3 +5,4 @@ node_modules/
 .env
 editors.csv
 !.env.example
+test-*.csv

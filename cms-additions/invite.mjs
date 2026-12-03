@@ -3,6 +3,7 @@
 //
 //   node --env-file=.env invite.mjs            dry run: who would be invited, and the email
 //   node --env-file=.env invite.mjs --send     create the accounts and send the emails
+//   … --csv other.csv                          use another list than editors.csv
 //
 // Run it from cms-additions/. It reads:
 //   editors.csv  name,email,organisation[,role][,username]   (gitignored: it holds emails)
@@ -21,7 +22,9 @@ import fs from 'node:fs';
 
 const SERVICE = 'https://hda-cms-additions.joshuaberetta.workers.dev';
 const SITE = 'https://hda.kobolabs.dev';
-const send = process.argv.includes('--send');
+const args = process.argv.slice(2);
+const send = args.includes('--send');
+const csv = args.includes('--csv') ? args[args.indexOf('--csv') + 1] : 'editors.csv';
 
 const env = (name, optional = false) => {
   const value = process.env[name]?.trim();
@@ -128,16 +131,9 @@ async function sendEmail(to, { subject, text, html }) {
 }
 
 // ------------------------------------------------------------------ run
-const people = readPeople('editors.csv');
-console.log(`${people.length} people in editors.csv:`);
+const people = readPeople(csv);
+console.log(`${people.length} people in ${csv}:`);
 for (const p of people) console.log(`  ${p.username.padEnd(22)} ${p.role.padEnd(7)} ${p.name} (${p.organisation || '?'}) <${p.email}>`);
-
-if (!send) {
-  const sample = email(people[0], 'xxxx-xxxx-xxxx-xxxx');
-  console.log(`\nEmail to ${people[0].name} (password hidden):\nSubject: ${sample.subject}\n\n${sample.text}`);
-  console.log('Dry run: nothing was created or sent. Add --send to do it.');
-  process.exit(0);
-}
 
 const { site_id: siteId } = await api('/version');
 const admin = env('ADMIN_USERNAME');
@@ -145,7 +141,36 @@ const { session_token: token } = await api('/v1/auth/sign-in', {
   method: 'POST',
   body: { username: admin, prehash: prehash(siteId, admin, env('ADMIN_PASSWORD')) },
 });
-const existing = new Set((await api('/v1/users', { token })).users.map((u) => u.username));
+const users = (await api('/v1/users', { token })).users;
+const existing = new Set(users.map((u) => u.username));
+const knownEmails = new Map(users.filter((u) => u.email).map((u) => [u.email.toLowerCase(), u.username]));
+
+if (!send) {
+  // Check everything a real run needs, without creating or sending anything.
+  console.log(`\nSigned in to the service as ${admin}: OK (${users.length} accounts so far)`);
+  for (const p of people) {
+    const other = knownEmails.get(p.email.toLowerCase());
+    if (existing.has(p.username)) console.log(`  ${p.username}: already has an account, would be skipped`);
+    else if (other) console.log(`  ${p.username}: would be created, but ${p.email} is already on account "${other}"`);
+    else console.log(`  ${p.username}: would be created`);
+  }
+  const from = env('MAIL_FROM');
+  if (!/^(.+<)?[^@\s<>]+@[^@\s<>]+\.[^@\s<>]+>?$/.test(from)) console.log(`MAIL_FROM PROBLEM: "${from}" needs an address, e.g. "HDA website <website@your-domain>"`);
+  const domain = /@([^>\s]+)/.exec(from)?.[1]?.toLowerCase();
+  const res = await fetch('https://api.resend.com/domains', { headers: { authorization: `Bearer ${env('RESEND_API_KEY')}` } });
+  if (res.ok) {
+    const found = (await res.json()).data?.find((d) => d.name.toLowerCase() === domain);
+    console.log(`Resend: key OK; ${domain} is ${found ? found.status : 'NOT one of your Resend domains'}`);
+  } else {
+    // A send-only key can't list domains; that's fine for sending.
+    console.log(`Resend: couldn't list domains (${res.status}${res.status === 401 ? ", normal for a sending-only key" : ''}); the From domain is checked when sending`);
+  }
+  const sample = email(people[0], 'xxxx-xxxx-xxxx-xxxx');
+  console.log(`\nFrom: ${from}${env('REPLY_TO', true) ? `\nReply-To: ${env('REPLY_TO', true)}` : ''}\nTo: ${people[0].email}\nSubject: ${sample.subject}\n\n${sample.text}`);
+  console.log('Dry run: nothing was created or sent. Add --send to do it.');
+  await api('/v1/auth/sign-out', { token, method: 'POST' }).catch(() => {});
+  process.exit(0);
+}
 
 for (const person of people) {
   if (existing.has(person.username)) {
