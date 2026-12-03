@@ -97,6 +97,14 @@
   }
 }
 
+/* With the editor menu (signed-in editors only) the full nav has no room for
+   the button at its narrowest widths, in French. Editors don't need it. */
+.top:has([data-editor-menu]) .cta {
+  @media (min-width: $mantine-breakpoint-xl) and (max-width: 95em) {
+    display: none;
+  }
+}
+
 .drawerLink {
   padding: 10px 0;
   font-size: 19px;
@@ -147,3 +155,4 @@
     background: var(--hda-stone);
   }
 }
+

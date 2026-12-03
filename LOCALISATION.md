@@ -43,7 +43,9 @@ translation:
 | `outdated` | reviewed, but the English has changed since | nothing; a person updates it, then sets `reviewed` |
 | `retranslate` | someone asked for a fresh machine translation | retranslates it on the next push |
 
-When a person edits a translation on GitHub, the bot marks it `reviewed` and records that it matches the current English.
+When a person edits a translation (in the website editor or on GitHub) without changing the English text, the bot marks it `reviewed` and records that it matches the current English. The editor rewrites the layout of every file it saves the first time, so the bot compares the English *text* before and after the push, not just whether the English file changed.
+
+The website editor also has its own translate buttons (文A beside each field), which call a translation service from the editor's browser with a key entered in the editor. They're optional: the bot does the translating. A key entered under *Administration → Credentials* is shared with, and readable by, everyone who can sign in.
 
 ## Reviewing a translation
 

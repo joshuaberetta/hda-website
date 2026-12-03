@@ -530,6 +530,16 @@ collections:
               - { name: mainMenu, label: Main menu name, widget: string, i18n: true }
               - { name: openMenu, label: Open menu button, widget: string, i18n: true }
               - { name: language, label: Language menu, widget: string, i18n: true }
+          - name: editor
+            i18n: true
+            label: Editor menu (only shown to people signed in to the editor)
+            widget: object
+            collapsed: true
+            fields:
+              - { name: menu, label: Menu button, widget: string, i18n: true }
+              - { name: editPage, label: Edit this page, widget: string, i18n: true }
+              - { name: open, label: Open the editor, widget: string, i18n: true }
+              - { name: manual, label: Editor manual, widget: string, i18n: true }
           - name: footer
             i18n: true
             label: Footer

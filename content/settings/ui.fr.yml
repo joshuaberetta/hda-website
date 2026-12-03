@@ -1,8 +1,8 @@
 translation:
   status: machine
-  source: 729e2d9409ae
+  source: 250da25c053a
   model: claude-opus-5-5
-  updated: 2026-11-03
+  updated: 2026-12-03
 skipToContent: Aller au contenu
 opensAnotherSite: (ouvre un autre site)
 readMore: Lire la suite
@@ -12,6 +12,11 @@ header:
   mainMenu: Principal
   openMenu: Ouvrir le menu
   language: Langue
+editor:
+  menu: Édition
+  editPage: Modifier cette page
+  open: Ouvrir l’éditeur
+  manual: Manuel de l’éditeur
 footer:
   followMembers: Suivre les membres
   copyright: © {year} {name}

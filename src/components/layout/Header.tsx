@@ -9,6 +9,7 @@ import { Logo } from '../brand/Logo';
 import { trimSlash } from '../../lib/url';
 import type { NavItem } from '../../lib/types';
 import { isOffsite, linkProps, OffsiteIcon } from '../SmartLink';
+import { EditorMenu } from './EditorMenu';
 import { rememberLanguage } from './LanguageSuggestion';
 import classes from './Header.module.css';
 
@@ -126,6 +127,7 @@ export function Header() {
               )}
             </Group>
             <Group gap="sm" wrap="nowrap">
+              <EditorMenu />
               <LanguageMenu />
               <Button size="sm" {...linkProps(site.cta.href)} className={classes.cta}>
                 {site.cta.label}

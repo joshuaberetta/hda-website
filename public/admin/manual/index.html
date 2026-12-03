@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Website editor manual · Humanitarian Data Alliance</title>
+    <link rel="icon" href="/favicon.svg" />
+    <!--
+      The manual for the website editor (Sveltia CMS at /admin/). It shows its
+      contents only to people signed in to the editor in this browser: the
+      editor keeps the signed-in user in localStorage ("sveltia-cms.user").
+      That only decides what shows; nothing here is secret.
+      Screenshots: images/, taken from the editor on 3 Dec 2026.
+    -->
+    <style>
+      :root {
+        --navy: #0e2a47;
+        --ink: #3b4a5c;
+        --line: #e4ded3;
+        --paper: #fdfbf7;
+        --stone: #f3efe8;
+        --red: #c8333a;
+        --ochre-tint: #f6ebd6;
+        --ochre-strong: #8a5c0e;
+        --blue: #1c64b4;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font: 17px/1.6 system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 12px 24px;
+        border-bottom: 1px solid var(--line);
+        background: rgb(253 251 247 / 95%);
+      }
+      header strong { color: var(--navy); }
+      header nav { display: flex; gap: 18px; font-size: 15px; }
+      a { color: var(--blue); }
+      main { max-width: 860px; margin: 0 auto; padding: 32px 24px 80px; }
+      h1, h2, h3 { color: var(--navy); line-height: 1.25; letter-spacing: -0.01em; }
+      h1 { font-size: 34px; margin: 0 0 8px; }
+      h2 { font-size: 24px; margin: 48px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+      h3 { font-size: 18px; margin: 28px 0 4px; }
+      figure { margin: 16px 0 24px; }
+      figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+      figcaption { margin-top: 6px; font-size: 14px; color: #5b6676; }
+      .lead { font-size: 19px; }
+      .note {
+        margin: 16px 0;
+        padding: 12px 16px;
+        border-inline-start: 4px solid var(--ochre-strong);
+        border-radius: 4px;
+        background: var(--ochre-tint);
+        color: #4a3a17;
+      }
+      .toc { columns: 2; padding-inline-start: 20px; }
+      kbd, .ui {
+        padding: 1px 6px;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        background: #fff;
+        font: 600 15px/1.4 system-ui, sans-serif;
+        white-space: nowrap;
+      }
+      table { width: 100%; border-collapse: collapse; font-size: 16px; }
+      th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: start; vertical-align: top; }
+      th { color: var(--navy); }
+      #signed-out { max-width: 560px; margin: 80px auto; padding: 0 24px; text-align: center; }
+      .button {
+        display: inline-block;
+        margin-top: 12px;
+        padding: 10px 20px;
+        border-radius: 8px;
+        background: var(--red);
+        color: #fff;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      @media (max-width: 640px) {
+        .toc { columns: 1; }
+        header nav { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Shown until the check below finds an editor sign-in. -->
+    <div id="signed-out">
+      <h1>Website editor manual</h1>
+      <p>This manual is for the people who edit the Humanitarian Data Alliance website. Sign in to the editor first, then come back to this page.</p>
+      <a class="button" href="/admin/">Sign in to the editor</a>
+    </div>
+
+    <div id="manual" hidden>
+      <header>
+        <strong>HDA website editor · Manual</strong>
+        <nav>
+          <a href="/admin/">Open the editor</a>
+          <a href="/">View the site</a>
+        </nav>
+      </header>
+      <main>
+        <h1>Editing the website</h1>
+        <p class="lead">
+          Each member keeps its own part of the site up to date: its profile, its example of work and its figures.
+          This guide shows how, in about ten minutes of reading.
+        </p>
+        <ol class="toc">
+          <li><a href="#sign-in">Signing in</a></li>
+          <li><a href="#find">Finding your content</a></li>
+          <li><a href="#edit">Changing text</a></li>
+          <li><a href="#save">Saving, and what happens next</a></li>
+          <li><a href="#images">Photos and images</a></li>
+          <li><a href="#pages">Pages and sections</a></li>
+          <li><a href="#translate">French and Spanish</a></li>
+          <li><a href="#news">News and events</a></li>
+          <li><a href="#rules">Ground rules</a></li>
+          <li><a href="#help">Getting help</a></li>
+        </ol>
+
+        <h2 id="sign-in">1. Signing in</h2>
+        <p>
+          Go to <a href="/admin/">hda.kobolabs.dev/admin</a> and sign in with the username and password you were sent.
+          The first time, you'll be asked to choose your own password. You don't need a GitHub account.
+        </p>
+        <figure>
+          <img src="images/01-sign-in.webp" alt="The sign-in page, with Username and Password fields and a Sign In button" width="1280" height="800" />
+          <figcaption>The sign-in page. Ignore <span class="ui">Use Admin Secret</span>: it's for setting up the editor.</figcaption>
+        </figure>
+        <p>
+          While you're signed in, the website itself shows an <span class="ui">Editor</span> menu next to the language menu.
+          It has <em>Edit this page</em>, which opens the page you're looking at in the editor, and a link back to this manual.
+        </p>
+
+        <h2 id="find">2. Finding your content</h2>
+        <p>The left-hand list has four groups:</p>
+        <table>
+          <tr><th>Pages</th><td>The pages of the site, each made of sections. Your example of work and your figures are on the <em>Home</em> page.</td></tr>
+          <tr><th>Members</th><td>One entry per organisation: introduction, skills, focal point, social links.</td></tr>
+          <tr><th>News &amp; events</th><td>The items in "What's happening" on the home page.</td></tr>
+          <tr><th>Site settings</th><td>Menu, footer, contact address, the draft banner, and the wording of buttons and labels. Leave these to the site admins unless you've agreed a change.</td></tr>
+        </table>
+        <figure>
+          <img src="images/02-collections.webp" alt="The editor's main screen: Pages, Members, News & events and Site settings on the left, the list of pages on the right" width="1280" height="800" />
+          <figcaption>Click a group, then an entry. The search box at the top finds any text on the site.</figcaption>
+        </figure>
+
+        <h2 id="edit">3. Changing text</h2>
+        <p>
+          Open <span class="ui">Members</span> and then your organisation. The form is on the left, and a preview on the right.
+          Change any field by typing in it. Fields marked <span style="color: var(--red)">*</span> can't be left empty.
+        </p>
+        <figure>
+          <img src="images/03-member.webp" alt="A member's entry: the form with name, colour, focus and website fields on the left, the preview on the right" width="1280" height="800" />
+          <figcaption>A member's entry. The tabs at the top left switch between English, French and Spanish.</figcaption>
+        </figure>
+        <h3>Lists, such as your skills</h3>
+        <p>
+          Lists like <em>What they bring</em> have one line per item. Use <span class="ui">+ Add</span> for a new line,
+          <span class="ui">×</span> to remove one, and drag the <span class="ui">⠿</span> handle to reorder. About five items works best.
+        </p>
+        <figure>
+          <img src="images/04-skills.webp" alt="The introduction text box with a formatting toolbar, and the list of skills underneath" width="1280" height="800" />
+          <figcaption>Longer text boxes have a small toolbar for <strong>bold</strong>, <em>italic</em>, links and bullet lists.</figcaption>
+        </figure>
+        <h3>The "Placeholder" switches</h3>
+        <p>
+          Anything not yet confirmed is marked <em>Placeholder</em>, and the site shows a "Placeholder" or "To be confirmed" label on it.
+          Once your organisation has confirmed the text, turn the switch off.
+        </p>
+
+        <h2 id="save">4. Saving, and what happens next</h2>
+        <p>
+          As soon as you change something, the <span class="ui">Save</span> button at the top right turns blue.
+          Nothing is published until you click it. Leaving the page without saving keeps your changes as a draft in this browser only.
+        </p>
+        <figure>
+          <img src="images/07-save.webp" alt="The Save button, blue, at the top right of an entry with an unsaved change shown in the preview" width="1280" height="800" />
+          <figcaption>An unsaved change: the preview on the right already shows it, and <span class="ui">Save</span> is blue.</figcaption>
+        </figure>
+        <p>When you click <span class="ui">Save</span>:</p>
+        <ol>
+          <li>The change is stored straight away, with your name and the time. Every earlier version is kept, so any change can be undone. Ask an admin if you need that.</li>
+          <li>The site checks the change and rebuilds itself. <strong>The live site shows it after about five minutes.</strong> Reload the page to see it.</li>
+          <li>If you changed English text, the French and Spanish versions are re-translated automatically a few minutes later (see <a href="#translate">French and Spanish</a>).</li>
+        </ol>
+        <p class="note">
+          If something you saved breaks a rule (a required field left empty, say), the site isn't rebuilt and the previous version stays online. Nothing breaks for visitors. An admin will see the problem and get in touch.
+        </p>
+        <p>
+          While you have an entry open, other people see that you're editing it and can't change it at the same time.
+          The speech-bubble icon on the right opens the entry's comments, for questions to the other members, such as "HOT, can you confirm this figure?".
+        </p>
+
+        <h2 id="images">5. Photos and images</h2>
+        <p>
+          A photo field shows the current image with <span class="ui">Replace</span> and <span class="ui">Remove</span>.
+          Click <span class="ui">Replace</span> to pick a new file from your computer, or from the images already uploaded.
+        </p>
+        <figure>
+          <img src="images/06-image.webp" alt="A photo field showing the current image, its file name, and Replace and Remove buttons" width="1280" height="800" />
+          <figcaption>An example of work's photo, with <span class="ui">Replace</span> and <span class="ui">Remove</span>.</figcaption>
+        </figure>
+        <p>An empty photo field lets you drop a file on it, or click <span class="ui">Browse</span>.</p>
+        <figure>
+          <img src="images/05-photo-empty.webp" alt="An empty photo field for the focal point, with Drop an image file here, Browse and Paste Image" width="1280" height="800" />
+          <figcaption>Adding a focal point's photo.</figcaption>
+        </figure>
+        <table>
+          <tr><th>Image</th><th>Shape and size</th></tr>
+          <tr><td>Focal point photo</td><td>Square, at least 400 × 400 pixels</td></tr>
+          <tr><td>Example of work</td><td>Landscape, at least 1200 pixels wide</td></tr>
+        </table>
+        <p>
+          JPG is best. Large files are fine: the site shrinks them for visitors.
+          Name the file after what it shows, with your organisation in it, such as <code>hot-mapathon-lebanon.jpg</code>.
+        </p>
+        <p class="note">
+          <strong>Only upload images you have permission to publish</strong>, and photos of people only with their consent.
+        </p>
+        <p>The image icon at the top left of the editor opens the library of every image on the site.</p>
+        <figure>
+          <img src="images/13-images.webp" alt="The image library, showing the uploaded photos as thumbnails, with an Upload button" width="1280" height="800" />
+          <figcaption>The image library.</figcaption>
+        </figure>
+
+        <h2 id="pages">6. Pages and sections</h2>
+        <p>
+          A page is a stack of sections, such as the banner, the members, the examples of work and the figures.
+          Click a section's title bar to open or close it. <span class="ui">Collapse All</span> makes the list easier to scan.
+        </p>
+        <figure>
+          <img src="images/09-sections.webp" alt="The home page entry with its sections collapsed: Home banner, Members, Examples of our work" width="1280" height="800" />
+          <figcaption>The home page's sections, closed. The arrows on a title bar move a section up or down.</figcaption>
+        </figure>
+        <h3>Your example of work</h3>
+        <p>
+          <span class="ui">Pages</span> → <span class="ui">Home</span> → <span class="ui">Examples of our work</span>.
+          There is one item per member: open yours (the <em>Member</em> choice shows whose it is) and change its title, place, text, photo and link.
+        </p>
+        <figure>
+          <img src="images/10-example.webp" alt="An example of work opened: the Member choice, Title, Place and text fields" width="1280" height="800" />
+          <figcaption>One member's example of work.</figcaption>
+        </figure>
+        <h3>Your figures</h3>
+        <p>
+          <span class="ui">Pages</span> → <span class="ui">Home</span> → the <em>Numbers</em> section. Each figure has a number, a label and the member it belongs to.
+          Write numbers short, such as "32,000+" or "20 yrs". Figures are never added up across members.
+        </p>
+        <p class="note">
+          Please don't reorder, add or delete whole sections, or change another member's content, without agreeing it with the team first.
+        </p>
+
+        <h2 id="translate">7. French and Spanish</h2>
+        <p>
+          <strong>Write and edit in English.</strong> When you save English text, a translation service makes new French and Spanish versions a few minutes later.
+          These are marked as machine translations, and the site shows a "translated automatically" note on them.
+        </p>
+        <p>
+          To check or correct a translation, open the entry and click <span class="ui">French</span> or <span class="ui">Spanish</span> at the top left.
+          You only see text fields there: photos, links and layout always come from the English.
+        </p>
+        <figure>
+          <img src="images/08-french.webp" alt="A member's entry in French, with the Translation box at the top showing its status, machine" width="1280" height="800" />
+          <figcaption>The French version. The <em>Translation</em> box at the top shows its status.</figcaption>
+        </figure>
+        <p>Then set <em>Translation → Status</em>:</p>
+        <table>
+          <tr><th>Status</th><th>Meaning</th></tr>
+          <tr><td><span class="ui">machine</span></td><td>Made automatically and not yet checked. Redone automatically whenever the English changes.</td></tr>
+          <tr><td><span class="ui">reviewed</span></td><td>Checked by a person. Choose this after correcting a translation, and it won't be overwritten.</td></tr>
+          <tr><td><span class="ui">outdated</span></td><td>Was reviewed, but the English has changed since. Set automatically: check it again, then mark it <em>reviewed</em>.</td></tr>
+          <tr><td><span class="ui">retranslate</span></td><td>Choose this and save to ask for a fresh machine translation.</td></tr>
+        </table>
+        <p>
+          Leave the other boxes under <em>Translation</em> alone: they're filled in automatically.
+          The <span class="ui">文A</span> buttons beside fields are the editor's own translation tool. You don't need them.
+        </p>
+
+        <h2 id="news">8. News and events</h2>
+        <p>
+          <span class="ui">News &amp; events</span> → <span class="ui">New</span>. Fill in a title, a date for sorting, the date as it should appear (for example "November 2026"), a tag such as <em>Event</em>, and a one- or two-line summary. A link is optional.
+        </p>
+        <figure>
+          <img src="images/11-news.webp" alt="A new news item form with Title, Date, Date as shown, Tag, Colour and Summary fields" width="1280" height="800" />
+          <figcaption>A new news item. The newest items show first on the home page.</figcaption>
+        </figure>
+        <p>
+          Not sure of the date yet? Turn on <em>Date still to be confirmed</em>. Not ready to announce it? Turn on <em>Hide from the site</em>: it's saved, but visitors don't see it.
+        </p>
+
+        <h3>The draft banner</h3>
+        <p>
+          The strip at the top of every page saying the site is a draft is in <span class="ui">Site settings</span> → <em>Menu, footer and contact address</em> → <em>Banner above the header</em>.
+          It will be emptied when the site launches.
+        </p>
+        <figure>
+          <img src="images/12-banner.webp" alt="Site settings, with the Banner above the header field containing the draft-site text" width="1280" height="800" />
+          <figcaption>The banner text.</figcaption>
+        </figure>
+
+        <h2 id="rules">9. Ground rules</h2>
+        <ul>
+          <li><strong>Your organisation's content is yours.</strong> For anything shared, or about another member, ask first, or leave a comment on the entry.</li>
+          <li><strong>Never invent facts.</strong> If a name, figure or link isn't confirmed, leave it marked <em>Placeholder</em> or <em>To be confirmed</em>.</li>
+          <li><strong>Write short and plain.</strong> One-line summaries really are one line. Readers are busy humanitarian staff, many reading in a second language.</li>
+          <li><strong>Check after saving.</strong> Look at the live page about five minutes later.</li>
+        </ul>
+
+        <h2 id="help">10. Getting help</h2>
+        <p>
+          Forgot your password, or need an account for a colleague? Ask a site admin: they manage accounts under <em>Administration → Users</em>.
+          If something looks wrong on the site after a save, tell an admin. Every change can be undone.
+        </p>
+      </main>
+    </div>
+
+    <script>
+      // Show the manual to people signed in to the editor in this browser.
+      (() => {
+        let signedIn = false;
+        try {
+          signedIn = Boolean(JSON.parse(localStorage.getItem('sveltia-cms.user') || 'null')?.token);
+        } catch {}
+        document.getElementById('manual').hidden = !signedIn;
+        document.getElementById('signed-out').hidden = signedIn;
+      })();
+    </script>
+  </body>
+</html>

@@ -10,6 +10,11 @@ header:
   mainMenu: Main
   openMenu: Open menu
   language: Language
+editor:
+  menu: Editor
+  editPage: Edit this page
+  open: Open the editor
+  manual: Editor manual
 footer:
   followMembers: Follow the members
   copyright: "© {year} {name}"

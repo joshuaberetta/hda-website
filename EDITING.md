@@ -4,6 +4,8 @@ You don't need to be a developer to change the site. Every change is published a
 
 ## 1. The website editor (recommended)
 
+The step-by-step manual, with screenshots, is at **https://hda.kobolabs.dev/admin/manual/** (shown to people signed in to the editor). While you're signed in, the site's header also has an *Editor* menu, with *Edit this page* and the manual.
+
 Go to **https://hda.kobolabs.dev/admin/** and sign in with the username and password you were given. You don't need a GitHub account. The first time, you'll be asked to choose your own password. Ask an admin for an account, or for a new password if you forget yours. From there you can edit:
 
 - **Pages**: each page is a stack of sections. Open a section to change its text, swap its photo, reorder it by dragging, or add a new one from the section menu.

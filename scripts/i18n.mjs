@@ -35,7 +35,11 @@ export function sourceFiles() {
 const allText = (file) => file === 'settings/ui.yml';
 
 export function readEntry(file) {
-  const raw = fs.readFileSync(path.join(content, file), 'utf8');
+  return parseEntry(file, fs.readFileSync(path.join(content, file), 'utf8'));
+}
+
+/** An entry from the text of its file: front matter as `data`, Markdown as `body`. */
+export function parseEntry(file, raw) {
   if (file.endsWith('.yml')) return { data: YAML.parse(raw) ?? {}, body: '' };
   const match = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/.exec(raw);
   if (!match) return { data: {}, body: raw.trim() };

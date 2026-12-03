@@ -13,6 +13,7 @@
 //          --force        retranslate machine translations even if current
 //
 // Translation needs ANTHROPIC_API_KEY. TRANSLATE_MODEL overrides the model.
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
@@ -23,6 +24,7 @@ import {
   content,
   localeOf,
   mismatches,
+  parseEntry,
   readEntry,
   sourceFiles,
   sourceHash,
@@ -265,15 +267,32 @@ if (command === 'status') {
   for (const file of sources())
     for (const locale of locales) if (!exists(translationOf(file, locale))) console.log(`created ${scaffold(file, locale)}`);
 } else if (command === 'ci') {
+  /**
+   * Whether this push changed the English text of `file`, not just the file:
+   * the website editor rewrites the layout of a file the first time it saves
+   * it. BEFORE is the commit before the push (set by the workflow).
+   */
+  const englishTextChanged = (file) => {
+    if (!process.env.BEFORE) return true;
+    let raw;
+    try {
+      raw = execFileSync('git', ['show', `${process.env.BEFORE}:content/${file}`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    } catch {
+      return true; // a new file
+    }
+    const before = parseEntry(file, raw);
+    const now = readEntry(file);
+    return sourceHash(file, before.data, before.body) !== sourceHash(file, now.data, now.body);
+  };
   // Paths arrive relative to the repo root.
   const changed = positional.filter((f) => f.startsWith('content/')).map(rel);
   const changedSources = new Set(changed.filter((f) => !localeOf(f)));
-  // A person edited a translation but not its English file. Their wording now
+  // A person edited a translation but not the English text. Their wording now
   // matches today's English, and it's protected from being overwritten.
   // ("retranslate" is a request for the bot, handled by run() below.)
   for (const target of changed.filter((f) => localeOf(f) && exists(f))) {
     const status = readEntry(target).data.translation?.status;
-    if (changedSources.has(sourceOf(target)) || status === 'retranslate') continue;
+    if ((changedSources.has(sourceOf(target)) && englishTextChanged(sourceOf(target))) || status === 'retranslate') continue;
     stamp(target);
     setMeta(target, { status: 'reviewed', updated: today() });
     console.log(`reviewed  ${target} (edited by a person)`);
