@@ -62,7 +62,6 @@ All of this was set up with kobo-mcp, signed in as `joshuaberetta`. To change wh
    doctl serverless deploy contact-form
    doctl serverless functions get contact/submit --url
    ```
-   `doctl` talks to one namespace at a time, so `connect` to `hda-website-cms` before deploying `cms-auth`.
 4. Put the URL in `formEndpoint` in `content/settings/site.yml`, and push.
 
 ## Change the form

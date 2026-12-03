@@ -4,7 +4,7 @@ You don't need to be a developer to change the site. Every change is published a
 
 ## 1. The website editor (recommended)
 
-Go to **https://hda.kobolabs.dev/admin/** and sign in with GitHub. You need write access to the [`joshuaberetta/hda-website`](https://github.com/joshuaberetta/hda-website) repository. From there you can edit:
+Go to **https://hda.kobolabs.dev/admin/** and sign in with the username and password you were given. You don't need a GitHub account. The first time, you'll be asked to choose your own password. Ask an admin for an account, or for a new password if you forget yours. From there you can edit:
 
 - **Pages**: each page is a stack of sections. Open a section to change its text, swap its photo, reorder it by dragging, or add a new one from the section menu.
 - **Members**: each member's introduction, skills, focal point and social links. Untick *Placeholder* once the member has confirmed their text.
@@ -15,7 +15,9 @@ Text boxes accept simple formatting: **bold**, *italic*, links and bullet lists.
 
 Every save is a commit on GitHub, so nothing is lost: any change can be undone from the repository's history.
 
-> **One-time setup (developer):** GitHub sign-in goes through a small DigitalOcean Function. Setup steps are in [`cms-auth/README.md`](cms-auth/README.md). Until it's deployed, use *Sign in with access token* with a GitHub [fine-grained token](https://github.com/settings/personal-access-tokens) that has *Contents: read and write* on this repository.
+While you have an entry open, others see that you're editing it and can't change it at the same time. Each entry also has a comments panel, for questions to the other members (for example, "HOT, can you confirm this figure?").
+
+> **Accounts (admins):** sign-in and accounts are run by a small service on Cloudflare. Add people under **Administration → Users** in the editor: *Editor* to make changes, *Viewer* to only look. Setup and the admin secret are in [`cms-additions/README.md`](cms-additions/README.md).
 
 ## 2. Directly on GitHub
 

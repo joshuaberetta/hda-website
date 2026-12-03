@@ -9,8 +9,11 @@ backend:
   name: github
   repo: joshuaberetta/hda-website
   branch: main
-  # GitHub sign-in runs as a DigitalOcean Function (see cms-auth/README.md).
-  base_url: https://faas-fra1-afec6ce7.doserverless.co/api/v1/web/fn-81cc2b29-d395-4728-9494-2c16f53bf4c0/cms/auth
+  # Editors sign in with a username and password through Sveltia CMS Additions,
+  # a Cloudflare Worker that commits for them with its own GitHub App, so they
+  # don't need a GitHub account (see cms-additions/README.md).
+  auth_type: additions
+  base_url: https://hda-cms-additions.joshuaberetta.workers.dev
   commit_messages:
     create: "Create {{collection}} “{{slug}}” (website editor)"
     update: "Update {{collection}} “{{slug}}” (website editor)"
