@@ -1,7 +1,7 @@
 ---
 translation:
-  status: machine
-  source: 1b13ebae5c20
+  status: reviewed
+  source: d79a931ef8c5
   model: claude-opus-5-5
   updated: 2026-12-03
 name: Kobo
