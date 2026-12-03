@@ -7,7 +7,7 @@ focus: Data collection
 url: https://kobo.ngo
 summary: Intuitive, adaptable tools for data collection, management and visualisation, trusted in the hardest settings.
 intro: |
-  Kobo is a nonprofit that builds KoboToolbox, open-source tools for data collection, management and visualisation, free for nonprofit organisations and used in over 220 countries. Its humanitarian team deploys alongside UNDAC and OCHA to support emergency assessments, and trains responders before disasters strike.
+  Kobo is a nonprofit that builds KoboToolbox, open-source tools for data collection, management and visualisation, free for nonprofit organisations and used in over 220 countries and territories. Its humanitarian team deploys remotely and in-country to support emergency response, and trains responders before disasters strike.
 skills:
   - Field-ready digital data collection
   - Form design and quality checks

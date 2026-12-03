@@ -1,9 +1,9 @@
 ---
 translation:
   status: machine
-  source: 9d2168e7c360
+  source: bedd94276e1e
   model: claude-opus-5-5
-  updated: 2026-12-01
+  updated: 2026-12-03
 title: Accueil
 description: "iMMAP, CartONG, Humanitarian OpenStreetMap Team et Kobo : relier données, cartes et expertise au service de l’action humanitaire."
 sections:
@@ -27,7 +27,7 @@ sections:
         label: 4.9°S 29.6°E · données de terrain
   - type: members
     id: members
-    eyebrow: Nos réalisations
+    eyebrow: Une alliance plus forte
     title: Quatre membres. Une mission commune.
     links:
       - label: En savoir plus sur nos membres
@@ -36,7 +36,7 @@ sections:
   - type: examples
     id: examples
     eyebrow: Nos réalisations
-    title: Quatre membres. Une mission commune.
+    title: Quatre organisations. Un large éventail de compétences.
     intro: Une réalisation récente de chaque membre, pour montrer ce que l’Alliance peut apporter à une intervention.
     items:
       - member: immap
@@ -143,7 +143,7 @@ sections:
     items:
       - member: kobo
         value: 32 000+
-        label: organisations utilisent KoboToolbox dans plus de 220 pays
+        label: organisations utilisent KoboToolbox dans plus de 220 pays et territoires
       - member: kobo
         value: 20 M+
         label: réponses à des enquêtes recueillies chaque mois

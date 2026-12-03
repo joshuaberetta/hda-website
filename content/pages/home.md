@@ -41,11 +41,13 @@ sections:
         image: /images/uploads/cartong-koldata-drc.webp
         href: https://www.cartong.org/en/2025/05/06/cartong-h2h-network-strengthen-response-drc/
       # Drafted from HOT's project page, one of the examples Jessie Pechmann suggested in the
-      # review (1 Dec 2026). Placeholder until HOT confirms it and sends an image.
+      # review (1 Dec 2026). Photo: HOT mapathon in Lebanon (sent 3 Dec 2026). Placeholder
+      # until HOT confirms the text.
       - member: hot
         place: Lebanon · 2025
         title: Mapping buildings to assess damage in southern Lebanon
         body: With OSM Lebanon, the Lebanese Red Cross, UNOSAT and Oregon State University, and funding from the H2H Network, HOT mapped pre-conflict building footprints in southern Lebanon. The open data gave responders a baseline for damage assessments, and OpenStreetMap became the leading source of building data in four southern districts.
+        image: /images/uploads/hot-mapathon-lebanon.webp
         href: https://www.hotosm.org/en/projects/collaborative-approaches-to-mapping-damage-in-lebanon/
         placeholder: true
       - member: kobo
@@ -117,7 +119,7 @@ sections:
     eyebrow: Combined reach
     title: Built on decades of work in the field.
     items:
-      - { member: kobo, value: "32,000+", label: organisations use KoboToolbox in 220+ countries }
+      - { member: kobo, value: "32,000+", label: organisations use KoboToolbox in 220+ countries and territories }
       - { member: kobo, value: "20M+", label: surveys collected every month }
       - { member: hot, value: "758K+", label: community mappers in the HOT network }
       - { member: immap, value: "80+", label: partners supported with information management }

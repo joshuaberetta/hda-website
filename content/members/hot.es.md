@@ -3,7 +3,7 @@ translation:
   status: machine
   source: a0af83913f39
   model: claude-opus-5-5
-  updated: 2026-12-01
+  updated: 2026-12-03
 name: HOT
 fullName: Humanitarian OpenStreetMap Team
 focus: Mapeo y datos abiertos
@@ -13,7 +13,7 @@ intro: |
 skills:
   - Mapeo comunitario y remoto con verificación en el terreno
   - Mapeo colaborativo de daños y huellas de edificios después de un desastre
-  - Mapas y datos abiertos a través de OpenStreetMap
+  - Mapas abiertos y datos geoespaciales de referencia
   - Herramientas de código abierto para todo el ciclo de los datos
   - Mapeo rápido en situaciones de conflicto y desplazamiento
 focalPoint:
