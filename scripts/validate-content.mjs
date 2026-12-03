@@ -126,6 +126,9 @@ for (const file of files('news')) {
 const siteFile = path.join(content, 'settings/site.yml');
 const site = YAML.parse(fs.readFileSync(siteFile, 'utf8'));
 for (const key of ['name', 'description', 'email', 'nav', 'cta', 'footer']) if (site[key] === undefined) fail(siteFile, `missing "${key}"`);
+// The banner is one line, cut short on phones: keep it brief.
+if (site.banner != null && (typeof site.banner !== 'string' || site.banner.includes('\n') || site.banner.length > 100))
+  fail(siteFile, '"banner" must be one line of text, 100 characters at most');
 // Menu entries link somewhere, or open a dropdown of links ("items").
 for (const item of site.nav ?? []) {
   if (item?.items) {

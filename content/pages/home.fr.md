@@ -55,7 +55,6 @@ sections:
         place: Liban · 2025
         title: Cartographier les bâtiments pour évaluer les dégâts au Sud-Liban
         body: Avec OSM Lebanon, la Croix-Rouge libanaise, l’UNOSAT et l’Université d’État de l’Oregon, et grâce au financement du réseau H2H, HOT a cartographié les empreintes des bâtiments du Sud-Liban d’avant le conflit. Ces données ouvertes ont fourni aux acteurs de la réponse une base de référence pour évaluer les dégâts, et OpenStreetMap est devenu la principale source de données sur les bâtiments dans quatre districts du Sud.
-        placeholder: true
       - member: kobo
         place: Jamaïque · 2025
         title: Soutenir les organisations de première ligne après l’ouragan Melissa

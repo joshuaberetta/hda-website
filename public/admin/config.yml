@@ -27,7 +27,8 @@ public_folder: /images/uploads
 
 site_url: https://hda.kobolabs.dev
 display_url: https://hda.kobolabs.dev
-logo_url: /favicon.svg
+logo:
+  src: /favicon.svg
 
 # Languages. Translations sit beside the English file (home.md, home.fr.md…).
 # In the editor, switch language with the menu at the top right of an entry.
@@ -440,6 +441,7 @@ collections:
   - name: settings
     i18n: true
     label: Site settings
+    description: "Interface text: words in {braces} are filled in by the site, so keep them as they are. Translation guide: sent to the translation bot with every request; add a glossary term once reviewers agree on it."
     files:
       - name: site
         i18n: true
@@ -454,6 +456,8 @@ collections:
               hint: "Until it's ticked, the contact form says the address is still to be confirmed", i18n: duplicate }
           - { name: formEndpoint, label: "Contact form endpoint (developers only)", widget: string, required: false,
               hint: "The contact-form function's URL (contact-form/README.md). Empty: the form opens the visitor's email app instead", i18n: duplicate }
+          - { name: banner, label: "Banner above the header (every page)", widget: string, required: false,
+              hint: "One short line, e.g. that the site is a draft. Leave it empty to hide the banner (do this at launch)", i18n: true }
           - name: nav
             i18n: true
             label: Main menu
@@ -506,7 +510,6 @@ collections:
       - name: ui
         i18n: true
         label: Interface text
-        description: "Labels, buttons and messages built into the layout. Words in {braces} are filled in by the site; keep them as they are."
         file: content/settings/ui.{{locale}}.yml
         fields:
           - *translation
@@ -649,7 +652,6 @@ collections:
       - name: translation
         i18n: false
         label: Translation guide (for the bot)
-        description: "Sent to the translation bot with every request. Add a glossary term once reviewers agree on it."
         file: content/settings/translation.yml
         fields:
           - { name: general, label: Style guide, widget: text }

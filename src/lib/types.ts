@@ -215,6 +215,11 @@ export interface SiteSettings {
    * contact form sends messages there; without, it opens an email.
    */
   formEndpoint?: string;
+  /**
+   * A one-line note in a strip above the header on every page, e.g. that the
+   * site is a draft. Leave it out (or empty) to hide the strip.
+   */
+  banner?: string;
   /** An entry with `items` opens a dropdown of those links instead of linking itself. */
   nav: NavItem[];
   cta: LinkItem;

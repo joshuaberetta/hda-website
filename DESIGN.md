@@ -56,6 +56,7 @@ Two bands of the same colour in a row merge: the second loses its top padding.
 | blue.3 and #C3D0DF on navy.8 | 6.7 / 9.3 |
 | #C3D0DF footer text on navy.9 | 10.5 |
 | ochre.8 TBC marker on paper | 5.6 |
+| ochre.8 draft banner text on ochre.1 | 4.9 |
 | Ink 2 on each member tint | 6.8–7.0 |
 | Strong shade on its own tint: red / teal / ochre / blue | 6.1 / 5.7 / 4.9 / 7.0 |
 
@@ -103,6 +104,7 @@ Two bands of the same colour in a row merge: the second loses its top padding.
 - **Tags:** mono pills in the item's tint with a dot (`NewsSection`).
 - **Checklists** (`CheckList`): a plain tick per line in `--check-color`.
 - **TBC marker** (`Tbc`): a dashed ochre pill. Use it for anything waiting on the team.
+- **Draft banner** (`banner` in `site.yml`): a one-line ochre strip with a dashed edge, sticky above the header on every page. Remove the text at launch.
 
 ## Motion
 

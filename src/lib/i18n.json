@@ -8,7 +8,7 @@
   "translatableKeys": [
     "title", "subtitle", "description", "eyebrow", "body", "intro", "label", "linkLabel", "highlight",
     "quote", "role", "summary", "name", "fullName", "focus", "detail", "hint", "place", "phase",
-    "tag", "dateLabel", "note", "blurb", "base", "imageAlt", "value"
+    "tag", "dateLabel", "note", "blurb", "base", "imageAlt", "value", "banner"
   ],
   "translatableLists": ["skills", "phases"],
   "localisableKeys": ["image", "photo"]

@@ -1,17 +1,44 @@
-/* Sticky paper bar with a blur; a soft shadow fades in once the page scrolls. */
-.header {
+/* The draft banner (if any) and the header stick to the top together; a soft
+   shadow fades in once the page scrolls. */
+.top {
   position: sticky;
   top: 0;
   z-index: 100;
-  height: var(--hda-header-height);
-  border-bottom: 1px solid var(--hda-line);
-  background: rgb(253 251 247 / 92%);
-  backdrop-filter: blur(10px);
   transition: box-shadow 0.5s ease;
 
   &[data-scrolled] {
     box-shadow: 0 5px 12px -6px rgb(14 42 71 / 12%);
   }
+}
+
+/* Paper bar with a blur. */
+.header {
+  height: var(--hda-header-height);
+  border-bottom: 1px solid var(--hda-line);
+  background: rgb(253 251 247 / 92%);
+  backdrop-filter: blur(10px);
+}
+
+/* "Draft site" strip: the TBC marker's ochre, so it reads as "not final". One
+   line, cut short with an ellipsis on narrow screens. */
+.banner {
+  height: var(--hda-banner-height);
+  border-bottom: 1px dashed var(--mantine-color-ochre-7);
+  background: var(--mantine-color-ochre-1);
+}
+
+.bannerText {
+  margin: 0;
+  overflow: hidden;
+  font-family: var(--hda-font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: calc(var(--hda-banner-height) - 1px);
+  letter-spacing: 0.04em;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--mantine-color-ochre-8);
 }
 
 .brand {

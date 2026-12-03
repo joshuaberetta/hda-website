@@ -3,7 +3,7 @@
 All the site's copy lives here. Edit a file (or use the website editor at `/admin/`, see [`../EDITING.md`](../EDITING.md)), push to `main`, and the site rebuilds. `npm run lint:content` checks everything against this model. The build runs it too, so a typo fails the build rather than breaking a page.
 
 ```
-content/settings/site.yml   name, contact email, menu, footer
+content/settings/site.yml   name, contact email, draft banner, menu, footer
 content/pages/<slug>.md     one file per page: home.md is /, members.md is /members
 content/members/<slug>.md   one file per member (the slug is used to refer to it)
 content/news/<slug>.md      news and events, shown newest first
@@ -30,6 +30,8 @@ Search for `placeholder`, `tbc` and `TBC` before launch.
 
 - `href` is a page (`/members`), a section of the home page (`/#contact`), or a full URL. Full URLs open in a new tab with ↗.
 - `variant` is `filled` (default, red button), `outline` (navy outline) or `arrow` (text link with →).
+
+`banner` in `site.yml` is a one-line note in a strip above the header on every page (at most 100 characters). It says the site is a draft; remove it at launch.
 
 In the main menu (`nav` in `site.yml`), an entry can have `items` (a list of links) instead of an `href`. It then opens a dropdown of those links, like *Our work*.
 

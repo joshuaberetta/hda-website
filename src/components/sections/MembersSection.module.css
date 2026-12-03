@@ -34,7 +34,7 @@
   padding: 48px;
   border-radius: var(--mantine-radius-xl);
   background: var(--member-tint);
-  scroll-margin-top: calc(var(--hda-header-height) + 24px);
+  scroll-margin-top: calc(var(--hda-banner-height) + var(--hda-header-height) + 24px);
 
   @media (max-width: $mantine-breakpoint-md) {
     grid-template-columns: 1fr;

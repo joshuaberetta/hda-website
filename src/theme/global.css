@@ -1,6 +1,12 @@
 :root {
   /* Sticky header: 76px, 60px below the desktop nav. */
   --hda-header-height: 76px;
+  /* The draft banner above it (site.yml `banner`), when there is one. */
+  --hda-banner-height: 0px;
+}
+
+:root:has([data-draft-banner]) {
+  --hda-banner-height: 30px;
 }
 
 @media (max-width: $mantine-breakpoint-md) {
@@ -10,7 +16,7 @@
 }
 
 html {
-  scroll-padding-top: calc(var(--hda-header-height) + 18px);
+  scroll-padding-top: calc(var(--hda-banner-height) + var(--hda-header-height) + 18px);
 }
 
 body {

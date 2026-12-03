@@ -99,66 +99,76 @@ export function Header() {
   useEffect(close, [pathname, hash, close]);
 
   return (
-    <Box component="header" className={classes.header} data-scrolled={scrolled || undefined}>
-      <Container size={1280} h="100%">
-        <Group h="100%" justify="space-between" wrap="nowrap" gap="xl">
-          <Link to="/" className={classes.brand} aria-label={t('header.home', { name: site.name })}>
-            <Logo />
-          </Link>
-          <Group component="nav" aria-label={t('header.mainMenu')} visibleFrom="xl" className={classes.nav} wrap="nowrap">
+    // The draft banner and the header stick to the top together.
+    <div className={classes.top} data-scrolled={scrolled || undefined}>
+      {site.banner && (
+        <div className={classes.banner} role="note" data-draft-banner>
+          <Container size={1280} h="100%">
+            <p className={classes.bannerText}>{site.banner}</p>
+          </Container>
+        </div>
+      )}
+      <Box component="header" className={classes.header}>
+        <Container size={1280} h="100%">
+          <Group h="100%" justify="space-between" wrap="nowrap" gap="xl">
+            <Link to="/" className={classes.brand} aria-label={t('header.home', { name: site.name })}>
+              <Logo />
+            </Link>
+            <Group component="nav" aria-label={t('header.mainMenu')} visibleFrom="xl" className={classes.nav} wrap="nowrap">
+              {site.nav.map((item) =>
+                item.items ? (
+                  <NavDropdown key={item.label} item={item} isCurrent={isCurrent} />
+                ) : (
+                  <Link key={item.href} to={item.href} className={classes.link} aria-current={isCurrent(item.href) ? 'page' : undefined}>
+                    {item.label}
+                  </Link>
+                ),
+              )}
+            </Group>
+            <Group gap="sm" wrap="nowrap">
+              <LanguageMenu />
+              <Button size="sm" {...linkProps(site.cta.href)} className={classes.cta}>
+                {site.cta.label}
+              </Button>
+              <Burger opened={opened} onClick={toggle} hiddenFrom="xl" size="sm" aria-label={t('header.openMenu')} />
+            </Group>
+          </Group>
+        </Container>
+
+        <Drawer
+          opened={opened}
+          onClose={close}
+          position={dir === 'rtl' ? 'left' : 'right'}
+          size={300}
+          title={<Logo size={14} />}
+          hiddenFrom="xl"
+          overlayProps={{ backgroundOpacity: 0.2, blur: 10, color: '#0e2a47' }}
+        >
+          <Stack component="nav" aria-label={t('header.mainMenu')} gap={4}>
             {site.nav.map((item) =>
               item.items ? (
-                <NavDropdown key={item.label} item={item} isCurrent={isCurrent} />
+                <div key={item.label}>
+                  <div className={classes.drawerGroup}>{item.label}</div>
+                  {item.items.map((l) => (
+                    <UnstyledButton key={l.href} {...linkProps(l.href)} className={classes.drawerSubLink} aria-current={isCurrent(l.href) ? 'page' : undefined}>
+                      {l.label}
+                      {isOffsite(l.href) && <OffsiteIcon />}
+                    </UnstyledButton>
+                  ))}
+                </div>
               ) : (
-                <Link key={item.href} to={item.href} className={classes.link} aria-current={isCurrent(item.href) ? 'page' : undefined}>
+                <UnstyledButton key={item.href} component={Link} to={item.href} className={classes.drawerLink} aria-current={isCurrent(item.href) ? 'page' : undefined}>
                   {item.label}
-                </Link>
+                </UnstyledButton>
               ),
             )}
-          </Group>
-          <Group gap="sm" wrap="nowrap">
-            <LanguageMenu />
-            <Button size="sm" {...linkProps(site.cta.href)} className={classes.cta}>
+            <Button mt="lg" {...linkProps(site.cta.href)}>
               {site.cta.label}
             </Button>
-            <Burger opened={opened} onClick={toggle} hiddenFrom="xl" size="sm" aria-label={t('header.openMenu')} />
-          </Group>
-        </Group>
-      </Container>
-
-      <Drawer
-        opened={opened}
-        onClose={close}
-        position={dir === 'rtl' ? 'left' : 'right'}
-        size={300}
-        title={<Logo size={14} />}
-        hiddenFrom="xl"
-        overlayProps={{ backgroundOpacity: 0.2, blur: 10, color: '#0e2a47' }}
-      >
-        <Stack component="nav" aria-label={t('header.mainMenu')} gap={4}>
-          {site.nav.map((item) =>
-            item.items ? (
-              <div key={item.label}>
-                <div className={classes.drawerGroup}>{item.label}</div>
-                {item.items.map((l) => (
-                  <UnstyledButton key={l.href} {...linkProps(l.href)} className={classes.drawerSubLink} aria-current={isCurrent(l.href) ? 'page' : undefined}>
-                    {l.label}
-                    {isOffsite(l.href) && <OffsiteIcon />}
-                  </UnstyledButton>
-                ))}
-              </div>
-            ) : (
-              <UnstyledButton key={item.href} component={Link} to={item.href} className={classes.drawerLink} aria-current={isCurrent(item.href) ? 'page' : undefined}>
-                {item.label}
-              </UnstyledButton>
-            ),
-          )}
-          <Button mt="lg" {...linkProps(site.cta.href)}>
-            {site.cta.label}
-          </Button>
-        </Stack>
-      </Drawer>
-    </Box>
+          </Stack>
+        </Drawer>
+      </Box>
+    </div>
   );
 }
 

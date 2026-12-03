@@ -55,7 +55,6 @@ sections:
         place: Líbano · 2025
         title: Mapear edificios para evaluar los daños en el sur del Líbano
         body: Junto con OSM Lebanon, la Cruz Roja Libanesa, UNOSAT y la Universidad Estatal de Oregón, y con financiación de la red H2H, HOT mapeó las huellas de los edificios del sur del Líbano anteriores al conflicto. Estos datos abiertos dieron a los equipos de respuesta una línea de base para evaluar los daños, y OpenStreetMap se convirtió en la principal fuente de datos sobre edificios en cuatro distritos del sur.
-        placeholder: true
       - member: kobo
         place: Jamaica · 2025
         title: Apoyo a las organizaciones de primera línea tras el huracán Melissa
