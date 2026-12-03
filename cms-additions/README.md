@@ -42,6 +42,17 @@ Security checklist (from the [setup guide](https://github.com/sveltia/sveltia-cm
 
 ## Adding an editor
 
+**Several at once, by email:** list them in `editors.csv` (copy the header from the comment at its top; the file is gitignored), put an admin's sign-in and a [Resend](https://resend.com) key in `.env` (see `.env.example`), then:
+
+```sh
+node --env-file=.env invite.mjs          # dry run: the list, and the email they'll get
+node --env-file=.env invite.mjs --send   # create the accounts and send the emails
+```
+
+Each person gets an Editor account with a random temporary password, which only exists in their email, and must choose their own at first sign-in. People who already have an account are skipped, so it's safe to run again after adding names.
+
+**One at a time, in the editor:**
+
 Administration → Users → add the person with their name and email, and the **Editor** role. They get a temporary password to change at first sign-in. Send them `EDITING.md`. Use **Viewer** for people who should only look.
 
 If someone forgets their password, an admin resets it under Users. If the admin password is lost, the setup wizard resets it with the admin secret.

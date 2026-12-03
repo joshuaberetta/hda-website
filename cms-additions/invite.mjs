@@ -1,0 +1,168 @@
+#!/usr/bin/env node
+// Create website-editor accounts and email each person their sign-in details.
+//
+//   node --env-file=.env invite.mjs            dry run: who would be invited, and the email
+//   node --env-file=.env invite.mjs --send     create the accounts and send the emails
+//
+// Run it from cms-additions/. It reads:
+//   editors.csv  name,email,organisation[,role][,username]   (gitignored: it holds emails)
+//   .env         ADMIN_USERNAME, ADMIN_PASSWORD   an admin account on the service
+//                RESEND_API_KEY, MAIL_FROM        e.g. "HDA website <website@example.org>",
+//                                                 on a domain verified in Resend
+//                REPLY_TO (optional)              where replies go
+//
+// Each account gets a random temporary password, which the person must change
+// at their first sign-in. The password only exists in memory and in that
+// person's email: it's never printed or written to disk. Someone who already
+// has an account is skipped. If an email can't be sent, reset that person's
+// password in the editor (Administration → Users) and send it yourself.
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+
+const SERVICE = 'https://hda-cms-additions.joshuaberetta.workers.dev';
+const SITE = 'https://hda.kobolabs.dev';
+const send = process.argv.includes('--send');
+
+const env = (name, optional = false) => {
+  const value = process.env[name]?.trim();
+  if (!value && !optional) throw new Error(`${name} is missing from .env`);
+  return value;
+};
+
+// ------------------------------------------------------------------ people
+function readPeople(file) {
+  const [header, ...lines] = fs.readFileSync(file, 'utf8').split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#'));
+  const cols = header.split(',').map((c) => c.trim().toLowerCase());
+  return lines.map((line) => {
+    const values = line.split(',').map((v) => v.trim());
+    const row = Object.fromEntries(cols.map((c, i) => [c, values[i] ?? '']));
+    if (!row.name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(row.email)) throw new Error(`editors.csv: bad row "${line}"`);
+    row.role ||= 'editor';
+    if (!['admin', 'editor', 'viewer'].includes(row.role)) throw new Error(`editors.csv: bad role "${row.role}"`);
+    // firstname.lastname, without accents: 3 to 30 of a-z, 0-9, . _ -
+    row.username ||= row.name
+      .normalize('NFD')
+      .replace(/[̀-ͯ]/g, '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '.')
+      .replace(/^\.|\.$/g, '')
+      .slice(0, 30);
+    if (!/^[a-z0-9._-]{3,30}$/.test(row.username)) throw new Error(`editors.csv: bad username "${row.username}"`);
+    return row;
+  });
+}
+
+// ------------------------------------------------------------------ passwords
+/** Easy to type from an email: four groups of four, no look-alike characters. */
+function temporaryPassword() {
+  const alphabet = 'abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789';
+  const bytes = crypto.randomBytes(16);
+  const chars = [...bytes].map((b) => alphabet[b % alphabet.length]).join('');
+  return chars.match(/.{4}/g).join('-');
+}
+
+/** The service never sees passwords, only this (lib/client/kdf.js in sveltia-cms-additions, v1). */
+function prehash(siteId, username, password) {
+  const salt = crypto.createHash('sha256').update(`sveltia-cms-additions:${siteId}:${username.toLowerCase()}`).digest();
+  return crypto.pbkdf2Sync(password.normalize('NFC'), salt, 600_000, 32, 'sha256').toString('base64url');
+}
+
+// ------------------------------------------------------------------ service
+async function api(path, { token, method = 'GET', body } = {}) {
+  const res = await fetch(`${SERVICE}${path}`, {
+    method,
+    headers: { 'content-type': 'application/json', ...(token ? { authorization: `Bearer ${token}` } : {}) },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw Object.assign(new Error(`${method} ${path}: ${res.status} ${data.error?.message ?? data.message ?? ''}`), { status: res.status, data });
+  return data;
+}
+
+// ------------------------------------------------------------------ email
+function email(person, password) {
+  const first = person.name.split(' ')[0];
+  const org = person.organisation ? ` for ${person.organisation}` : '';
+  const text = `Hello ${first},
+
+You now have an account on the Humanitarian Data Alliance website editor, so you can update ${person.organisation || 'your organisation'}'s content on the site yourself: your profile, your example of work, your figures and news.
+
+Sign in at: ${SITE}/admin/
+Username: ${person.username}
+Temporary password: ${password}
+
+You'll be asked to choose your own password when you first sign in. You don't need a GitHub account.
+
+Once you're signed in, the manual is at ${SITE}/admin/manual/ (about ten minutes of reading). It shows how to change text and photos, what happens when you save, and how the French and Spanish versions work.
+
+The site is still a draft and not public yet, so this is a good time to look around and check your organisation's content.
+
+If anything doesn't work, just reply to this email.
+`;
+  const html = `<p>Hello ${first},</p>
+<p>You now have an account on the <strong>Humanitarian Data Alliance website editor</strong>, so you can update ${escape(person.organisation || 'your organisation')}'s content on the site yourself: your profile, your example of work, your figures and news.</p>
+<table style="border-collapse:collapse;margin:16px 0">
+<tr><td style="padding:4px 16px 4px 0;color:#5b6676">Sign in at</td><td><a href="${SITE}/admin/">${SITE.replace('https://', '')}/admin</a></td></tr>
+<tr><td style="padding:4px 16px 4px 0;color:#5b6676">Username</td><td><code style="font-size:15px">${person.username}</code></td></tr>
+<tr><td style="padding:4px 16px 4px 0;color:#5b6676">Temporary password</td><td><code style="font-size:15px">${password}</code></td></tr>
+</table>
+<p>You'll be asked to choose your own password when you first sign in. You don't need a GitHub account.</p>
+<p>Once you're signed in, <a href="${SITE}/admin/manual/">the manual</a> (about ten minutes of reading) shows how to change text and photos, what happens when you save, and how the French and Spanish versions work.</p>
+<p>The site is still a draft and not public yet, so this is a good time to look around and check your organisation's content.</p>
+<p>If anything doesn't work, just reply to this email.</p>`;
+  return { subject: `Your account${org} on the HDA website editor`, text, html };
+}
+
+function escape(s) {
+  return s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+}
+
+async function sendEmail(to, { subject, text, html }) {
+  const res = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: { authorization: `Bearer ${env('RESEND_API_KEY')}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ from: env('MAIL_FROM'), to: [to], reply_to: env('REPLY_TO', true), subject, text, html }),
+  });
+  if (!res.ok) throw new Error(`Resend: ${res.status} ${await res.text()}`);
+  return (await res.json()).id;
+}
+
+// ------------------------------------------------------------------ run
+const people = readPeople('editors.csv');
+console.log(`${people.length} people in editors.csv:`);
+for (const p of people) console.log(`  ${p.username.padEnd(22)} ${p.role.padEnd(7)} ${p.name} (${p.organisation || '?'}) <${p.email}>`);
+
+if (!send) {
+  const sample = email(people[0], 'xxxx-xxxx-xxxx-xxxx');
+  console.log(`\nEmail to ${people[0].name} (password hidden):\nSubject: ${sample.subject}\n\n${sample.text}`);
+  console.log('Dry run: nothing was created or sent. Add --send to do it.');
+  process.exit(0);
+}
+
+const { site_id: siteId } = await api('/version');
+const admin = env('ADMIN_USERNAME');
+const { session_token: token } = await api('/v1/auth/sign-in', {
+  method: 'POST',
+  body: { username: admin, prehash: prehash(siteId, admin, env('ADMIN_PASSWORD')) },
+});
+const existing = new Set((await api('/v1/users', { token })).users.map((u) => u.username));
+
+for (const person of people) {
+  if (existing.has(person.username)) {
+    console.log(`skipped  ${person.username}: already has an account`);
+    continue;
+  }
+  const password = temporaryPassword();
+  await api('/v1/users', {
+    token,
+    method: 'POST',
+    body: { username: person.username, name: person.name, email: person.email, role: person.role, prehash: prehash(siteId, person.username, password) },
+  });
+  try {
+    const id = await sendEmail(person.email, email(person, password));
+    console.log(`invited  ${person.username} <${person.email}> (Resend ${id})`);
+  } catch (error) {
+    console.log(`CREATED BUT NOT EMAILED  ${person.username}: ${error.message}. Reset their password in Administration → Users and send it yourself.`);
+  }
+}
+await api('/v1/auth/sign-out', { token, method: 'POST' }).catch(() => {});
