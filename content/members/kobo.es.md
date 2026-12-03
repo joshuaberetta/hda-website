@@ -21,7 +21,7 @@ skills:
   - Recolección de datos sin conexión en zonas con conectividad limitada
 focalPoint:
   name: Joshua Beretta
-  role: Responsable de programas humanitarios
+  role: Líder de Respuesta Humanitaria
   photo: /images/people/joshua-beretta.webp
   placeholder: false
 socials:
