@@ -96,7 +96,7 @@ Temporary password: ${password}
 
 You'll be asked to choose your own password when you first sign in. You don't need a GitHub account.
 
-Once you're signed in, the manual is at ${SITE}/admin/manual/ (about ten minutes of reading). It shows how to change text and photos, what happens when you save, and how the French and Spanish versions work.
+Once you're signed in, the manual is at ${SITE}/admin/manual/ (about ten minutes of reading). It shows how to change text and photos, what happens when you save, and how the French, Spanish and Arabic versions work.
 
 The site is still a draft and not public yet, so this is a good time to look around and check your organisation's content.
 
@@ -110,7 +110,7 @@ If anything doesn't work, just reply to this email.
 <tr><td style="padding:4px 16px 4px 0;color:#5b6676">Temporary password</td><td><code style="font-size:15px">${password}</code></td></tr>
 </table>
 <p>You'll be asked to choose your own password when you first sign in. You don't need a GitHub account.</p>
-<p>Once you're signed in, <a href="${SITE}/admin/manual/">the manual</a> (about ten minutes of reading) shows how to change text and photos, what happens when you save, and how the French and Spanish versions work.</p>
+<p>Once you're signed in, <a href="${SITE}/admin/manual/">the manual</a> (about ten minutes of reading) shows how to change text and photos, what happens when you save, and how the French, Spanish and Arabic versions work.</p>
 <p>The site is still a draft and not public yet, so this is a good time to look around and check your organisation's content.</p>
 <p>If anything doesn't work, just reply to this email.</p>`;
   return { subject: `Your account${org} on the HDA website editor`, text, html };

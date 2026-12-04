@@ -41,6 +41,7 @@ CHOICES = [
     {'list_name': 'language', 'name': 'en', 'label': 'English'},
     {'list_name': 'language', 'name': 'fr', 'label': 'French'},
     {'list_name': 'language', 'name': 'es', 'label': 'Spanish'},
+    {'list_name': 'language', 'name': 'ar', 'label': 'Arabic'},
 ]
 
 SURVEY_COLS = ['type', 'name', 'label', 'hint', 'required', 'appearance', 'constraint', 'constraint_message']

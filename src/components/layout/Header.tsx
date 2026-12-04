@@ -21,7 +21,7 @@ function useIsCurrent() {
 
 /**
  * Switches language on the same page. A full page load, not a client-side
- * route: each language is its own router basename (/fr, /es) and its own
+ * route: each language is its own router basename (/fr, /ar) and its own
  * prerendered HTML.
  */
 function LanguageMenu() {

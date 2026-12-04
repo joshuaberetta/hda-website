@@ -4,7 +4,7 @@ import type { Member, NewsItem, Page, SiteSettings, TranslationStatus } from './
 // Every file under /content is bundled at build time, so editing a file and
 // pushing is all it takes to publish a change. The format is in
 // content/README.md, and how translations work is in LOCALISATION.md.
-// Translations sit beside the English file (home.md, home.fr.md, home.es.md…)
+// Translations sit beside the English file (home.md, home.fr.md, home.ar.md…)
 // and are loaded separately, per language: see registerTranslations below.
 // English file names never contain a dot, so `!**/*.*.md` skips translations.
 // `?data` files arrive parsed (the contentData plugin in vite.config.ts): a
@@ -30,7 +30,7 @@ const settingsFiles = import.meta.glob<Record<string, unknown>>('/content/settin
   eager: true,
 });
 
-export type Locale = 'en' | 'fr' | 'es';
+export type Locale = 'en' | 'fr' | 'es' | 'ar';
 export const DEFAULT_LOCALE = i18n.defaultLocale as Locale;
 export const LOCALES = i18n.locales as { code: Locale; name: string; dir: 'ltr' | 'rtl'; intl: string }[];
 

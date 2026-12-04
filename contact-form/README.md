@@ -38,7 +38,7 @@ All of this was set up with kobo-mcp, signed in as `joshuaberetta`. To change wh
 1. The site sends `{ name, organisation, email, message, page, language, website }` as JSON. It uses `text/plain`, so the browser sends it straight away, without a CORS preflight. **CORS is the platform's**: DigitalOcean adds `Access-Control-Allow-Origin: *` and answers preflights. The function must not add its own, because browsers reject a response with two values.
 2. The function only accepts requests from `ALLOWED_ORIGINS`. That stops other sites' pages using it, but it isn't authentication.
    - If the hidden `website` field (a honeypot) has anything in it, the function answers "ok" and stores nothing.
-3. It keeps only the fields in `form.json`. Name, email and message are required, the email must look like one, and `language` must be `en`, `fr` or `es`. Values are trimmed and capped at 5,000 characters.
+3. It keeps only the fields in `form.json`. Name, email and message are required, the email must look like one, and `language` must be `en`, `fr`, `es` or `ar`. Values are trimmed and capped at 5,000 characters.
 4. It builds the submission XML as Enketo does and posts it to the owner's anonymous OpenRosa URL, with no credentials. 201 means stored; 202 means a retry of a message Kobo already has.
 
 **What anonymous submissions mean.** Anyone who knows the form's uid can submit to it directly, without the site. That exposes no data: viewing still needs the owner's account. If spam arrives that way, turn anonymous submissions off and give the function a submit-only account's token instead.

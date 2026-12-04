@@ -1,6 +1,6 @@
 name: Translate
 
-# Keeps the French and Spanish versions in step with the English
+# Keeps the French, Spanish and Arabic versions in step with the English
 # (LOCALISATION.md). After every push that changes content/, it:
 #   - redoes "machine" translations whose English has changed,
 #   - translates anything new, or marked "Retranslate" in the CMS,
@@ -21,7 +21,7 @@ on:
       locale:
         description: Language
         type: choice
-        options: [all, fr, es]
+        options: [all, fr, es, ar]
         default: all
       only:
         description: "Only this English file (e.g. pages/about.md); blank for all"

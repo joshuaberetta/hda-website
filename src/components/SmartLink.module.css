@@ -39,7 +39,7 @@
     transform: translate(3px, -3px);
   }
 
-  /* Right-to-left: the arrow points and slides the other way. */
+  /* Right-to-left (Arabic): the arrow points and slides the other way. */
   [dir='rtl'] &:not([data-offsite]) {
     transform: scaleX(-1);
   }

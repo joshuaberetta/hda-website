@@ -14,7 +14,7 @@ general: |
   commitments page) is a formal agreement: translate it faithfully and completely, in a
   formal register, without summarising.
 glossary:
-  - { term: Humanitarian Data Alliance, note: "The alliance's name, as in its logo. Never translate. In running text 'the Alliance' may be translated (fr: l'Alliance, es: la Alianza)." }
+  - { term: Humanitarian Data Alliance, note: "The alliance's name, as in its logo. Never translate. In running text 'the Alliance' may be translated (fr: l'Alliance, es: la Alianza, ar: التحالف)." }
   - { term: HDA, note: "Acronym. Never translate." }
   - { term: iMMAP, note: "Organisation name. Never translate." }
   - { term: CartONG, note: "Organisation name. Never translate." }
@@ -25,11 +25,11 @@ glossary:
   - { term: OpenStreetMap, note: "Product name. Never translate." }
   - { term: HILA, note: "Acronym. Never translate." }
   - { term: HNPW, note: "Humanitarian Networks and Partnerships Weeks. Keep the acronym; translate the full name if it appears." }
-  - { term: memorandum of understanding, note: "fr: protocole d'accord, es: memorando de entendimiento." }
-  - { term: information management, note: "fr: gestion de l'information, es: gestión de la información." }
-  - { term: focal point, note: "fr: point focal, es: punto focal." }
-  - { term: open mapping, note: "fr: cartographie ouverte, es: cartografía abierta." }
-  - { term: To be confirmed / TBC / Placeholder / Draft, note: "Markers on unconfirmed content. Keep them short. fr: À confirmer / À CONF. / Provisoire / Brouillon; es: Por confirmar / POR CONF. / Provisional / Borrador." }
+  - { term: memorandum of understanding, note: "fr: protocole d'accord, es: memorando de entendimiento, ar: مذكرة التفاهم." }
+  - { term: information management, note: "fr: gestion de l'information, es: gestión de la información, ar: إدارة المعلومات." }
+  - { term: focal point, note: "fr: point focal, es: punto focal, ar: جهة الاتصال." }
+  - { term: open mapping, note: "fr: cartographie ouverte, es: cartografía abierta, ar: الخرائط المفتوحة." }
+  - { term: To be confirmed / TBC / Placeholder / Draft, note: "Markers on unconfirmed content. Keep them short. fr: À confirmer / À CONF. / Provisoire / Brouillon; es: Por confirmar / POR CONF. / Provisional / Borrador; ar: قيد التأكيد / للتأكيد / مؤقت / مسودة." }
 locales:
   fr: |
     International French suitable for West and Central Africa, Haiti and Europe. Use "vous".
@@ -38,3 +38,7 @@ locales:
   es: |
     Neutral Latin American Spanish. Use "usted"/"ustedes", never "vosotros". Use inclusive
     phrasing where natural, without slashes or "@".
+  ar: |
+    Modern Standard Arabic suitable for the whole Arab region. Formal but readable. Keep
+    Western (Latin) digits as in the source. Keep product and organisation names in Latin
+    script (iMMAP, KoboToolbox). Use Arabic punctuation (، ؛ ؟).

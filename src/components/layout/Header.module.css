@@ -52,7 +52,7 @@
   }
 }
 
-/* Shown from xl, the narrowest width the French and Spanish labels fit at;
+/* Shown from xl, the narrowest width the French, Spanish and Arabic labels fit at;
    the burger takes over below. */
 .nav {
   align-self: stretch;

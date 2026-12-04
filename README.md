@@ -6,7 +6,7 @@ The website of the Humanitarian Data Alliance (iMMAP, CartONG, HOT and Kobo), li
 - **Design:** Theme G, Unified, with logo 1, Convergence. See [`DESIGN.md`](DESIGN.md).
 - **Copy:** lives in [`content/`](content/). See [`content/README.md`](content/README.md).
 - **Editing:** non-developers use the website editor at [/admin/](https://hda.kobolabs.dev/admin/) (Sveltia CMS). See [`EDITING.md`](EDITING.md).
-- **Languages:** English, French and Spanish, as on kobo.ngo. See [`LOCALISATION.md`](LOCALISATION.md).
+- **Languages:** English, French, Spanish and Arabic (right-to-left), as on kobo.ngo. See [`LOCALISATION.md`](LOCALISATION.md).
 - **The plan, and what's still to come:** [`plans/website-build.md`](plans/website-build.md).
 
 ## Develop

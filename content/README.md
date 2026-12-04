@@ -11,7 +11,7 @@ content/news/<slug>.md      news and events, shown newest first
 
 Every `.md` file is YAML front matter between `---` lines. The body under the second `---` isn't used.
 
-Files named `*.fr.md` and `*.es.md` (and `ui.fr.yml`…) are translations. They hold only text, and the layout always comes from the English file. See [`../LOCALISATION.md`](../LOCALISATION.md).
+Files named `*.fr.md`, `*.es.md` and `*.ar.md` (and `ui.fr.yml`…) are translations. They hold only text, and the layout always comes from the English file. See [`../LOCALISATION.md`](../LOCALISATION.md).
 
 ## Placeholders
 

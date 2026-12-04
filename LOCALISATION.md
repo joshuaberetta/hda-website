@@ -1,6 +1,6 @@
-# Localisation: French and Spanish
+# Localisation: French, Spanish and Arabic
 
-The site is published in English (`/members`), French (`/fr/members`) and Spanish (`/es/members`). These are languages the members offered to cover in the content feedback (French and Spanish at CartONG). An Arabic version (`/ar/…`) was removed in December 2026; old `/ar/` links forward to the English page (`scripts/prerender.mjs`, `NotFound` in `src/pages/pages.tsx`), and its files are in the git history. English is the source of truth. Translations start as machine drafts and are reviewed by people.
+The site is published in English (`/members`), French (`/fr/members`), Spanish (`/es/members`) and Arabic (`/ar/members`, right-to-left). These are the languages the members offered to cover in the content feedback: French and Spanish at CartONG, Arabic at iMMAP. English is the source of truth. Translations start as machine drafts and are reviewed by people.
 
 It works the same way as kobo.ngo (`../kobo.ngo/docs/LOCALISATION.md`), and the code was ported from there.
 
@@ -10,6 +10,7 @@ It works the same way as kobo.ngo (`../kobo.ngo/docs/LOCALISATION.md`), and the 
 content/pages/home.md          English: text, layout, links, images
 content/pages/home.fr.md       French text only, plus a `translation:` status block
 content/pages/home.es.md
+content/pages/home.ar.md
 content/settings/ui.yml        interface text (buttons, labels, messages), + ui.fr.yml…
 content/settings/site.yml      menu and footer labels are translated in site.fr.yml…
 content/settings/translation.yml   style guide and glossary for the translation bot
@@ -84,18 +85,19 @@ npm run translate -- stamp content/pages/home.fr.md   # "this matches today's En
 npm run lint:content                   # also checks translations
 ```
 
-## Right-to-left
+## Arabic and right-to-left
 
-No current language is right-to-left, but the support is kept so Arabic can come back: add the locale to `src/lib/i18n.json` (with `"dir": "rtl"`), a chunk in `src/lib/translations/`, the CMS `locales` list and the workflow options. Restore the Arabic fonts and the `:root[lang='ar']` letter-spacing rule from the git history (commit that removed Arabic).
-
-- A `rtl` locale's pages render with `<html dir="rtl">`, and Mantine's `DirectionProvider` mirrors its components.
+- `/ar/…` pages render with `<html lang="ar" dir="rtl">`, and Mantine's `DirectionProvider` mirrors its components.
 - CSS uses logical properties (`padding-inline-start`, `inset-inline-end`, `border-inline-start`), so layouts mirror automatically. Use them in new CSS, not `left`/`right`.
 - Arrows that point "forward" get the `rtl-flip` class, or are flipped in `SmartLink.module.css`. The hero and page-hero contour fades, the hero map's origin and the lifecycle line have `[dir='rtl']` overrides.
+- Noto Kufi Arabic (headings) and Noto Sans Arabic (text and mono labels) supply the Arabic glyphs that Plus Jakarta Sans, Inter and IBM Plex Mono lack. They only download on pages with Arabic text.
+- Letter-spacing is turned off in Arabic, because it breaks joined letters.
+- Digits stay Western, matching the figures in content.
 
 ## Language menu and suggestion
 
 - **The menu** (globe icon in the header) switches to the same page in another language. That's a full page load, since each language has its own prerendered HTML, and it remembers the choice (`localStorage`, key `hda-language`).
-- **The suggestion bar:** on English pages, a visitor whose browser prefers French or Spanish, and who hasn't chosen yet, sees a bar in that language offering the same page there. That language's text only downloads when the bar is shown. Choosing either option hides the bar from then on. Visitors are never redirected.
+- **The suggestion bar:** on English pages, a visitor whose browser prefers French, Spanish or Arabic, and who hasn't chosen yet, sees a bar in that language offering the same page there. That language's text only downloads when the bar is shown. Choosing either option hides the bar from then on. Visitors are never redirected.
 
 ## SEO
 
@@ -106,6 +108,7 @@ No current language is right-to-left, but the support is kept so Arabic can come
 
 ## Before launch
 
-- [ ] Native-speaker review of every page, at least home and commitments: CartONG for French and Spanish. Set each file to `reviewed`.
+- [ ] Native-speaker review of every page, at least home and commitments: CartONG for French and Spanish, iMMAP for Arabic. Set each file to `reviewed`.
 - [ ] Agree terminology in `translation.yml`, including whether the alliance's name stays in English (the current rule, because the logo's wordmark is English).
 - [ ] Add the `ANTHROPIC_API_KEY` secret so the bot keeps translations in step.
+- [ ] Visual check of every page in Arabic (right-to-left).
