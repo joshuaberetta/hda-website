@@ -1,15 +1,12 @@
 ---
 translation:
   status: machine
-  source: a0af83913f39
+  source: fc7e5b123141
   model: claude-opus-5-5
-  updated: 2026-12-03
+  updated: 2026-12-04
 name: HOT
 fullName: Humanitarian OpenStreetMap Team
-order: 3
-colour: ochre
-focus: Mapeo y datos abiertos
-url: https://www.hotosm.org
+focus: Cartografía y datos abiertos
 summary: Una comunidad mundial de personas que crean mapas y datos abiertos para orientar la preparación y la respuesta ante desastres y fortalecer la resiliencia local.
 intro: Humanitarian OpenStreetMap Team (HOT) trabaja con una comunidad mundial de personas que crean mapas y datos abiertos para orientar la preparación y la respuesta ante desastres y fortalecer la resiliencia local.
 skills:
@@ -23,14 +20,4 @@ focalPoint:
   role: Responsable del Programa de Conflictos y Desplazamiento
   photo: /images/uploads/jessie-pechmann-profile-pic.jpg
   placeholder: false
-socials:
-  - network: linkedin
-    href: https://www.linkedin.com/company/humanitarian-openstreetmap-team/
-  - network: facebook
-    href: https://www.facebook.com/hotosm
-  - network: youtube
-    href: https://www.youtube.com/user/hotosm
-  - network: instagram
-    href: https://www.instagram.com/_hotosm/
-placeholder: false
 ---
