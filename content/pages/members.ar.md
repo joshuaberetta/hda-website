@@ -1,6 +1,6 @@
 ---
 translation:
-  status: machine
+  status: reviewed
   source: af27bd632834
   model: claude-opus-5-5
   updated: 2026-12-04
