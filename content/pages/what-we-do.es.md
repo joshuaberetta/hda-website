@@ -5,17 +5,18 @@ translation:
   model: claude-opus-5-5
   updated: 2026-12-01
 title: Qué hacemos
-description: "Los servicios de la Humanitarian Data Alliance: recopilación de datos, cartografía y análisis geoespacial, gestión de la información y fortalecimiento de capacidades, a lo largo del ciclo de la crisis."
+description: 'Los servicios de la Alianza de Datos Humanitarios (HDA): recolección de datos, mapeo y análisis geoespacial, gestión de información y fortalecimiento de capacidades en todas las fases de una crisis.'
 hero:
   eyebrow: Qué hacemos
   title: Conocimientos complementarios, prestados como uno solo.
   subtitle: La Alianza articula los servicios de sus miembros para que los actores humanitarios accedan a los conocimientos adecuados a través de un punto de entrada único y coordinado, en cada etapa de una crisis.
 sections:
   - type: services
-    eyebrow: Nuestros servicios
     title: Catálogo de servicios
-    intro: Los servicios están agrupados por área. Cada uno indica qué miembros lo prestan y en qué momento de una crisis resulta más útil.
-    placeholder: true
+    eyebrow: Nuestros servicios
+    intro: Los servicios están agrupados por área. Cada uno indica qué miembros lo prestan y en qué fase de una crisis resulta más útil.
+    background: paper
+    align: left
     groups:
       - title: Recopilación y gestión de datos
         icon: form
@@ -50,7 +51,7 @@ sections:
               - Operaciones sostenidas
       - title: Cartografía y análisis geoespacial
         icon: map
-        body: Mapas base abiertos generados por la comunidad, teledetección y análisis SIG que muestran dónde están las necesidades.
+        body: Mapas base abiertos elaborados por las comunidades, percepción remota y análisis SIG que muestran dónde están las necesidades.
         services:
           - name: Mapas base abiertos
             body: Cartografía remota y comunitaria de edificios, caminos y servicios en OpenStreetMap.
@@ -77,12 +78,12 @@ sections:
             phases:
               - Respuesta rápida
               - Operaciones sostenidas
-      - title: Gestión de la información y análisis
+      - title: Gestión de información y análisis
         icon: chart
-        body: Convertimos datos sin procesar en productos, tableros y análisis que orientan decisiones oportunas.
+        body: Convertimos datos crudos en productos, tableros y análisis que permiten tomar decisiones a tiempo.
         services:
-          - name: Refuerzo en gestión de la información
-            body: Apoyo en gestión de la información, remoto o en el país, para centros de coordinación y socios.
+          - name: Refuerzo en gestión de información
+            body: Apoyo en gestión de información, remoto o en el país, para centros de coordinación y socios.
             members:
               - immap
               - kobo
@@ -138,26 +139,30 @@ sections:
             phases:
               - Preparación
               - Operaciones sostenidas
+    placeholder: true
   - type: lifecycle
+    title: Desde la preparación hasta la recuperación, pasando por cada una de sus fases.
     eyebrow: A lo largo del ciclo de la crisis
-    title: De la preparación a la recuperación, y en cada etapa intermedia.
+    align: left
     items:
-      - phase: Antes
-        title: Preparación
+      - title: Preparación
         body: Datos de referencia, mapas y equipos locales capacitados, listos antes de que llegue una crisis.
-      - phase: Inicio
-        title: Respuesta rápida
+        phase: Antes
+      - title: Respuesta rápida
         body: Refuerzo coordinado para que quienes responden obtengan los datos correctos, rápidamente.
-      - phase: Prolongada
-        title: Operaciones sostenidas
-        body: Gestión de la información confiable para crisis prolongadas y olvidadas.
-      - phase: Después
-        title: Recuperación temprana
+        phase: Inicio
+      - title: Operaciones sostenidas
+        body: Gestión de información confiable para crisis prolongadas y olvidadas.
+        phase: Prolongada
+      - title: Recuperación temprana
         body: Traspaso a los actores locales, con herramientas y competencias que perduran.
+        phase: Después
   - type: cta
+    background: paper
+    align: left
     items:
       - title: ¿Está planificando una respuesta?
-        body: Cuéntenos qué necesita y lo pondremos en contacto con los conocimientos adecuados en toda la Alianza.
+        body: Cuéntenos qué necesita y buscaremos en toda la alianza el conocimiento especializado que mejor responda a su solicitud.
         links:
           - label: Trabaje con nosotros
             href: /#contact

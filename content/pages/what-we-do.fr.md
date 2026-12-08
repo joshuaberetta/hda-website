@@ -5,17 +5,18 @@ translation:
   model: claude-opus-5-5
   updated: 2026-12-01
 title: Ce que nous faisons
-description: "Les services de la Humanitarian Data Alliance : collecte de données, cartographie et analyse géospatiale, gestion de l’information et renforcement des capacités, tout au long du cycle de crise."
+description: 'Les services de la Humanitarian Data Alliance : collecte de données, cartographie et analyse géospatiale, gestion de l’information et renforcement des capacités, tout au long du cycle de crise.'
 hero:
   eyebrow: Ce que nous faisons
   title: Des expertises complémentaires, au service d’une seule offre.
   subtitle: L’Alliance harmonise les services de ses membres pour que les acteurs humanitaires accèdent à la bonne expertise par un point d’entrée unique et coordonné, à chaque étape d’une crise.
 sections:
   - type: services
-    eyebrow: Nos services
     title: Catalogue de services
+    eyebrow: Nos services
     intro: Les services sont regroupés par domaine. Pour chacun, vous verrez quels membres le fournissent et à quel moment d’une crise il est le plus utile.
-    placeholder: true
+    background: paper
+    align: left
     groups:
       - title: Collecte et gestion des données
         icon: form
@@ -138,23 +139,27 @@ sections:
             phases:
               - Préparation
               - Opérations dans la durée
+    placeholder: true
   - type: lifecycle
-    eyebrow: Tout au long du cycle de crise
     title: De la préparation au relèvement, et à chaque étape intermédiaire.
+    eyebrow: Tout au long du cycle de crise
+    align: left
     items:
-      - phase: Avant
-        title: Préparation
+      - title: Préparation
         body: Données de référence, cartes et équipes locales formées, en place avant qu’une crise ne survienne.
-      - phase: Déclenchement
-        title: Réponse rapide
+        phase: Avant
+      - title: Réponse rapide
         body: Un renfort coordonné pour que les intervenants obtiennent rapidement les bonnes données.
-      - phase: Crise prolongée
-        title: Opérations dans la durée
+        phase: Déclenchement
+      - title: Opérations dans la durée
         body: Une gestion de l’information fiable pour les crises prolongées et oubliées.
-      - phase: Après
-        title: Relèvement précoce
+        phase: Crise prolongée
+      - title: Relèvement précoce
         body: Un transfert aux acteurs locaux, avec des outils et des compétences qui restent.
+        phase: Après
   - type: cta
+    background: paper
+    align: left
     items:
       - title: Vous préparez une intervention ?
         body: Dites-nous ce dont vous avez besoin, et nous vous mettrons en relation avec la bonne expertise au sein de l’Alliance.
