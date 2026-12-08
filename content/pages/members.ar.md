@@ -3,9 +3,9 @@ translation:
   status: reviewed
   source: af27bd632834
   model: claude-opus-5-5
-  updated: 2026-12-04
+  updated: 2026-12-08
 title: الأعضاء
-description: 'تعرّف على الأعضاء الأربعة في Humanitarian Data Alliance: iMMAP وCartONG وHumanitarian OpenStreetMap Team وKobo.'
+description: "تعرّف على الأعضاء الأربعة في Humanitarian Data Alliance: iMMAP وCartONG وHumanitarian OpenStreetMap Team وKobo."
 hero:
   eyebrow: الأعضاء
   title: أربعة أعضاء. غاية واحدة مشتركة.
