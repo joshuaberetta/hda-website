@@ -124,7 +124,7 @@ done
 
 # Deployment
 
-The site is hosted on GitHub Pages. The custom domain is `hda.kobolabs.dev`. The workflow is [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml): it runs `npm run lint:content` and `npm run build` with `SITE_URL` and `NOINDEX` set, and publishes `dist/`. Pages serves `404.html` for any missing path, which is also what forwards old review links. Pages adds a trailing slash to page URLs (`/about` → `/about/`).
+The site is hosted on GitHub Pages. The custom domain is `hda.kobolabs.dev`. The workflow is [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml): it runs `npm run lint:content` and `npm run build`, and publishes `dist/`. It takes `SITE_URL` and `BASE_PATH` from the Pages settings, so the build works both at `joshuaberetta.github.io/hda-website` (before the custom domain is set) and at the domain root; `NOINDEX` is set in the workflow. The editor (`/admin/`) only works at `hda.kobolabs.dev`. Pages serves `404.html` for any missing path, which is also what forwards old review links. Pages adds a trailing slash to page URLs (`/about` → `/about/`).
 
 The deploy also runs after the Translate workflow, because commits pushed by a workflow don't start other workflows. It can be run by hand from the Actions tab.
 

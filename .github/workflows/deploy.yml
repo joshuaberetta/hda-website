@@ -31,7 +31,6 @@ jobs:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     env:
-      SITE_URL: https://hda.kobolabs.dev
       # Draft: keep it out of search engines until launch.
       NOINDEX: "true"
     steps:
@@ -45,7 +44,15 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run lint:content
+      # Where Pages serves the site: https://joshuaberetta.github.io/hda-website
+      # until the custom domain is set, then https://hda.kobolabs.dev. The build
+      # follows it, so links and styles work at either.
+      - id: pages
+        uses: actions/configure-pages@v5
       - run: npm run build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -40,6 +40,9 @@ const vendorChunks = [
 ];
 
 export default defineConfig(({ isSsrBuild }) => ({
+  // BASE_PATH serves the site from a sub-path, e.g. /hda-website on
+  // username.github.io before the custom domain is set. Leave it unset for a domain root.
+  base: `${(process.env.BASE_PATH ?? '').replace(/\/$/, '')}/`,
   plugins: [contentData(), react()],
   // The footer's copyright year, fixed at build time so the prerendered HTML
   // and the browser always agree.

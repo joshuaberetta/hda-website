@@ -14,6 +14,8 @@ const { render, allRoutes, metaForPath, locales, defaultLocale, siteName } = awa
 const siteUrl = (process.env.SITE_URL ?? 'https://hda.kobolabs.dev').replace(/\/$/, '');
 // NOINDEX=true keeps search engines out while the site is a draft.
 const noindex = process.env.NOINDEX === 'true';
+// The sub-path the site is served from (vite.config.ts), '' at a domain root.
+const base = (process.env.BASE_PATH ?? '').replace(/\/$/, '');
 
 const escape = (s = '') =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -21,7 +23,7 @@ const escape = (s = '') =>
 // Links shared before the design review moved to /designs/ (the voting doc is
 // full of them) land on the 404 page. This sends them on, query string and all,
 // before anything else loads. pages.tsx does the same for the dev server.
-const legacyRedirect = `<script>(function(l){if(/^\\/(themes|logos|palettes|results|assets)\\//.test(l.pathname))l.replace('/designs'+l.pathname+l.search+l.hash)})(location)</script>`;
+const legacyRedirect = `<script>(function(l,b){var p=l.pathname.slice(b.length);if(/^\\/(themes|logos|palettes|results|assets)\\//.test(p))l.replace(b+'/designs'+p+l.search+l.hash)})(location,${JSON.stringify(base)})</script>`;
 
 function write(route, html) {
   const file = route === '/404' ? path.join(dist, '404.html') : path.join(dist, route, 'index.html');
@@ -39,7 +41,7 @@ const chunkFor = (code) => manifest[`src/lib/translations/${code}.ts`]?.file;
 // The Latin text fonts, preloaded so the first paint doesn't wait for the CSS
 // to ask for them (and the hero doesn't jump when they arrive).
 const fontFiles = fs.readdirSync(path.join(dist, 'assets')).filter((f) => /^(inter|plus-jakarta-sans)-latin-wght-normal-.*\.woff2$/.test(f));
-const fontPreloads = fontFiles.map((f) => `<link rel="preload" href="/assets/${f}" as="font" type="font/woff2" crossorigin />`);
+const fontPreloads = fontFiles.map((f) => `<link rel="preload" href="${base}/assets/${f}" as="font" type="font/woff2" crossorigin />`);
 const localised = (prefix, route) => (prefix && route === '/' ? prefix : `${prefix}${route}`);
 const translatedIn = (route) =>
   locales.filter((l) => l.code === defaultLocale || metaForPath(route, l.code).translation !== 'missing');
@@ -70,7 +72,7 @@ for (const route of [...routes, '/404']) {
       `<meta property="og:image:alt" content="${escape(siteName)}: connecting data, maps and expertise for humanitarian action." />`,
       '<meta name="twitter:card" content="summary_large_image" />',
       ...fontPreloads,
-      chunkFor(locale.code) && `<link rel="modulepreload" href="/${chunkFor(locale.code)}" />`,
+      chunkFor(locale.code) && `<link rel="modulepreload" href="${base}/${chunkFor(locale.code)}" />`,
       route !== '/404' && `<link rel="canonical" href="${siteUrl}${canonical}" />`,
       ...alternates.map(
         (l) => `<link rel="alternate" hreflang="${l.code}" href="${siteUrl}${localised(l.prefix, route)}" />`,
