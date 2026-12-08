@@ -1,6 +1,6 @@
 # AGENTS.md
 
-The Humanitarian Data Alliance website (hda.kobolabs.dev). It uses React 19, Mantine 9, React Router 8 and Vite 8, prerenders to static HTML, and deploys to DigitalOcean App Platform (`.do/app.yaml`). The structure follows `../kobo.ngo`. The design review site lives unchanged in `public/designs/` (plain HTML/JS, no build) and is served at `/designs/`.
+The Humanitarian Data Alliance website (hda.kobolabs.dev). It uses React 19, Mantine 9, React Router 8 and Vite 8, prerenders to static HTML, and deploys to GitHub Pages (`.github/workflows/deploy.yml`). The structure follows `../kobo.ngo`. The design review site lives unchanged in `public/designs/` (plain HTML/JS, no build) and is served at `/designs/`.
 
 - **Copy lives only in `content/`**, never in components. The format is in `content/README.md`. Non-developers edit it through Sveltia CMS at `/admin/` (`EDITING.md`). Any content-shape change must update all of these:
   - `src/lib/types.ts`
@@ -23,7 +23,7 @@ The Humanitarian Data Alliance website (hda.kobolabs.dev). It uses React 19, Man
 - **Icons:** content refers to icons by name through `src/lib/icons.tsx`. Register new ones there, and add them to the `&icon` options in `public/admin/config.yml`.
 - **Don't edit `public/designs/`** for website work: it's the record of the design review. Old review links (`/themes/…` etc.) are forwarded by the 404 page (`scripts/prerender.mjs`) and `NotFound` (`src/pages/pages.tsx`).
 - **Contact form:** with `formEndpoint` set in `site.yml`, "Work with us" messages go through a DigitalOcean Function (`contact-form/`) into a KoboToolbox form, whose REST services email them on. See `contact-form/README.md`; run `npm run test:contact` after changing it.
-- **Website editor sign-in:** editors sign in to `/admin/` with a username and password through Sveltia CMS Additions, a Cloudflare Worker in `cms-additions/` (the one part not on DigitalOcean). Accounts are managed in the editor's Administration page. See `cms-additions/README.md`.
-- **Deploys:** every push to `main` deploys. Work on a branch. Changing `.do/app.yaml` does nothing until it's applied with `doctl`, and applying it replaces the live spec.
+- **Website editor sign-in:** editors sign in to `/admin/` with a username and password through Sveltia CMS Additions, a Cloudflare Worker in `cms-additions/`. Accounts are managed in the editor's Administration page. See `cms-additions/README.md`.
+- **Deploys:** every push to `main` deploys to GitHub Pages, and so does every Translate run (its commits don't trigger workflows themselves). Work on a branch. Pages has no server config: no custom headers or redirects, so redirects go through the 404 page.
 - **Before finishing:** run `npm run lint:content` and `npm run build`.
 - **Mantine 9 API notes:** `Grid` uses `gap`, not `gutter`. Polymorphic `component` props are spread via `linkProps()` from `SmartLink.tsx`.

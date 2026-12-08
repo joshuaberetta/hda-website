@@ -124,7 +124,13 @@ done
 
 # Deployment
 
-The site is hosted on DigitalOcean App Platform as a static site (app `hda-website`). The custom domain is `hda.kobolabs.dev`. The app spec is in [`.do/app.yaml`](.do/app.yaml): it runs `npm run lint:content && npm run build`, serves `dist/` and uses `404.html` as the error page (which is also what forwards old review links).
+The site is hosted on GitHub Pages. The custom domain is `hda.kobolabs.dev`. The workflow is [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml): it runs `npm run lint:content` and `npm run build` with `SITE_URL` and `NOINDEX` set, and publishes `dist/`. Pages serves `404.html` for any missing path, which is also what forwards old review links. Pages adds a trailing slash to page URLs (`/about` → `/about/`).
+
+The deploy also runs after the Translate workflow, because commits pushed by a workflow don't start other workflows. It can be run by hand from the Actions tab.
+
+One-time setup: in the repository's Settings → Pages, set the source to *GitHub Actions* and the custom domain to `hda.kobolabs.dev`, with a `CNAME` record for `hda` pointing at `joshuaberetta.github.io`.
+
+The contact form's function (`contact-form/`) is still on DigitalOcean Functions, and accepts messages only from the origins in its `ALLOWED_ORIGINS`.
 
 **Every push to `main` deploys automatically.**
 

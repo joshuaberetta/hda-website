@@ -2,7 +2,7 @@
 
 The website editor (`/admin/`, Sveltia CMS) signs people in through [Sveltia CMS Additions](https://github.com/sveltia/sveltia-cms-additions), so editors don't need a GitHub account. They get a username and password from an admin, with a role (admin, editor or viewer). Edits are committed to GitHub by the service's GitHub App, with the editor's name as the author. Additions also gives the editor entry locks (two people can't edit the same entry at once), a live view of who has an entry open, and comments on entries.
 
-It's the only part of the site that isn't on DigitalOcean: Additions only runs on Cloudflare Workers. It runs on the Workers Free plan. The site, its content and its deploys stay on DigitalOcean and GitHub.
+Additions only runs on Cloudflare Workers, on the Workers Free plan. The site, its content and its deploys are on GitHub (Pages), and the contact form on DigitalOcean Functions.
 
 | | |
 |---|---|

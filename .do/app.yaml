@@ -1,3 +1,6 @@
+# RETIRING: the site is moving to GitHub Pages (.github/workflows/deploy.yml).
+# Once hda.kobolabs.dev points at Pages, delete this app and this file.
+#
 # DigitalOcean App Platform spec for the HDA website (static site).
 #
 # Applying a spec replaces the whole app spec, so keep this file in step with
