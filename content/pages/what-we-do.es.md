@@ -1,14 +1,14 @@
 ---
 translation:
   status: machine
-  source: 204052e73d32
+  source: 0d62d85639cf
   model: claude-opus-5-5
-  updated: 2026-12-01
+  updated: 2026-12-08
 title: Qué hacemos
-description: 'Los servicios de la Alianza de Datos Humanitarios (HDA): recolección de datos, mapeo y análisis geoespacial, gestión de información y fortalecimiento de capacidades en todas las fases de una crisis.'
+description: "Los servicios de la Humanitarian Data Alliance: recopilación de datos, cartografía y análisis geoespacial, gestión de la información y fortalecimiento de capacidades en todas las fases de una crisis."
 hero:
   eyebrow: Qué hacemos
-  title: Conocimientos complementarios, prestados como uno solo.
+  title: Conocimientos complementarios, prestados de forma conjunta.
   subtitle: La Alianza articula los servicios de sus miembros para que los actores humanitarios accedan a los conocimientos adecuados a través de un punto de entrada único y coordinado, en cada etapa de una crisis.
 sections:
   - type: services
@@ -20,7 +20,7 @@ sections:
     groups:
       - title: Recopilación y gestión de datos
         icon: form
-        body: Recopilación, limpieza y gestión de datos digitales listas para el terreno, con salvaguardas de uso responsable de datos integradas.
+        body: Recopilación, limpieza y gestión de datos digitales, adaptadas al terreno y con salvaguardas integradas para un uso responsable de los datos.
         services:
           - name: Diseño de evaluaciones y encuestas
             body: Diseño y prueba de formularios y métodos para evaluaciones rápidas y en profundidad.
@@ -51,7 +51,7 @@ sections:
               - Operaciones sostenidas
       - title: Cartografía y análisis geoespacial
         icon: map
-        body: Mapas base abiertos elaborados por las comunidades, percepción remota y análisis SIG que muestran dónde están las necesidades.
+        body: Mapas base abiertos elaborados por las comunidades, teledetección y análisis SIG que muestran dónde están las necesidades.
         services:
           - name: Mapas base abiertos
             body: Cartografía remota y comunitaria de edificios, caminos y servicios en OpenStreetMap.
@@ -78,12 +78,12 @@ sections:
             phases:
               - Respuesta rápida
               - Operaciones sostenidas
-      - title: Gestión de información y análisis
+      - title: Gestión de la información y análisis
         icon: chart
         body: Convertimos datos crudos en productos, tableros y análisis que permiten tomar decisiones a tiempo.
         services:
-          - name: Refuerzo en gestión de información
-            body: Apoyo en gestión de información, remoto o en el país, para centros de coordinación y socios.
+          - name: Refuerzo en gestión de la información
+            body: Apoyo en gestión de la información, remoto o en el país, para centros de coordinación y socios.
             members:
               - immap
               - kobo
@@ -119,14 +119,14 @@ sections:
               - Preparación
               - Recuperación temprana
           - name: Comunidades locales de cartografía
-            body: Apoyo a cartógrafos y centros locales para que lideren su propio trabajo con datos.
+            body: Apoyo a personas y centros locales de cartografía para que lideren su propio trabajo con datos.
             members:
               - hot
             phases:
               - Preparación
               - Recuperación temprana
           - name: Embajadores locales y formación al propio ritmo
-            body: Una red de embajadores locales de KoboToolbox y cursos gratuitos que se pueden seguir al propio ritmo, que ayudan a las organizaciones locales a recolectar sus propios datos.
+            body: Una red de embajadores locales de KoboToolbox y cursos gratuitos que se pueden seguir al propio ritmo, para que las organizaciones locales gestionen su propia recopilación de datos.
             members:
               - kobo
             phases:
@@ -152,7 +152,7 @@ sections:
         body: Refuerzo coordinado para que quienes responden obtengan los datos correctos, rápidamente.
         phase: Inicio
       - title: Operaciones sostenidas
-        body: Gestión de información confiable para crisis prolongadas y olvidadas.
+        body: Gestión de la información confiable para crisis prolongadas y olvidadas.
         phase: Prolongada
       - title: Recuperación temprana
         body: Traspaso a los actores locales, con herramientas y competencias que perduran.
@@ -162,7 +162,7 @@ sections:
     align: left
     items:
       - title: ¿Está planificando una respuesta?
-        body: Cuéntenos qué necesita y buscaremos en toda la alianza el conocimiento especializado que mejor responda a su solicitud.
+        body: Cuéntenos qué necesita y le pondremos en contacto con los conocimientos especializados adecuados dentro de la Alianza.
         links:
           - label: Trabaje con nosotros
             href: /#contact

@@ -1,11 +1,11 @@
 ---
 translation:
-  status: reviewed
+  status: outdated
   source: 204052e73d32
   model: claude-opus-5-5
   updated: 2026-12-04
 title: ما نقوم به
-description: 'خدمات Humanitarian Data Alliance: جمع البيانات، ورسم الخرائط والتحليل الجيومكاني، وإدارة المعلومات، وتعزيز القدرات، عبر دورة الأزمة.'
+description: "خدمات Humanitarian Data Alliance: جمع البيانات، ورسم الخرائط والتحليل الجيومكاني، وإدارة المعلومات، وتعزيز القدرات، عبر دورة الأزمة."
 hero:
   eyebrow: ما نقوم به
   title: خبرات متكاملة، تُقدَّم ككيان واحد.
