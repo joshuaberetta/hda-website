@@ -1,11 +1,11 @@
 ---
 translation:
   status: machine
-  source: bedd94276e1e
+  source: 645658cc4397
   model: claude-opus-5-5
-  updated: 2026-12-03
+  updated: 2026-12-08
 title: Accueil
-description: 'iMMAP, CartONG, Humanitarian OpenStreetMap Team et Kobo : relier données, cartes et expertise au service de l’action humanitaire.'
+description: "iMMAP, CartONG, Humanitarian OpenStreetMap Team et Kobo : relier données, cartes et expertise au service de l’action humanitaire."
 sections:
   - type: hero
     id: about
@@ -152,7 +152,7 @@ sections:
   - type: quote
     background: paper
     quote: Les personnes passeront toujours avant les données.
-    body: 'Chaque jeu de données, chaque carte, chaque analyse et chaque outil doit en fin de compte servir un objectif plus large : permettre des décisions plus rapides, mieux éclairées et plus redevables envers les communautés touchées par les crises.'
+    body: "Chaque jeu de données, chaque carte, chaque analyse et chaque outil doit en fin de compte servir un objectif plus large : permettre des décisions plus rapides, mieux éclairées et plus redevables envers les communautés touchées par les crises."
   - type: stats
     id: reach
     title: Fruit de décennies de travail sur le terrain.
@@ -162,10 +162,10 @@ sections:
     items:
       - member: kobo
         label: organisations utilisent KoboToolbox dans plus de 220 pays et territoires
-        value: 32 000+
+        value: 32 000+
       - member: kobo
         label: réponses à des enquêtes recueillies chaque mois
-        value: 20 M+
+        value: 20 M+
       - member: hot
         label: personnes contribuent à la cartographie communautaire au sein du réseau HOT
         value: 758 000+
@@ -177,15 +177,15 @@ sections:
         value: 420 cartes
       - member: cartong
         label: formations et webinaires organisés pour les acteurs humanitaires (2025)
-        value: '25'
+        value: "25"
       - member: cartong
         label: bénévoles aident de petites organisations locales de la société civile à utiliser les données
-        value: '90'
-    note: 'Chaque membre mesure quelque chose de différent : ces chiffres ne s’additionnent donc pas. Chiffres issus des sites web et des rapports annuels des membres, de septembre à décembre 2026 ; chaque membre choisit les chiffres qui comptent le plus pour lui.'
+        value: "90"
+    note: "Chaque membre mesure quelque chose de différent : ces chiffres ne s’additionnent donc pas. Chiffres issus des sites web et des rapports annuels des membres, de septembre à décembre 2026 ; chaque membre choisit les chiffres qui comptent le plus pour lui."
     tbc: true
   - type: split
     id: hila
-    title: 'HILA : mesurer les écosystèmes d’information humanitaires'
+    title: "HILA : mesurer les écosystèmes d’information humanitaires"
     links:
       - label: Visiter hila-survey.org
         href: https://hila-survey.org
@@ -195,7 +195,7 @@ sections:
     body: |-
       La **Humanitarian Information Landscape Assessment (HILA)** est la première mesure mondiale, standardisée et mise à jour en continu des écosystèmes d’information humanitaires. Elle a été développée par iMMAP, CartONG, HOT et Kobo, avec le soutien et l’approbation d’ICVA, d’InterAction, du H2H Network et de Sphere.
 
-      Une courte enquête en ligne (moins de 20 minutes) interroge les personnes qui travaillent dans une réponse humanitaire, ou qui la soutiennent, sur cinq dimensions de l’information qui les entoure : **disponibilité, accessibilité, qualité, utilisation et connaissance**. Elle est répétée tous les six mois : elle suit donc l’évolution plutôt que de prendre un simple instantané, et fournit aux responsables, aux bailleurs et aux partenaires des données comparables pour orienter les investissements, la coordination et la réponse.
+      Une courte enquête en ligne (moins de 20 minutes) interroge les personnes qui travaillent dans une réponse humanitaire, ou qui la soutiennent, sur cinq dimensions de l’information qui les entoure : **disponibilité, accessibilité, qualité, utilisation et connaissance**. Elle est répétée tous les six mois : elle suit donc l’évolution plutôt que de prendre un simple instantané, et fournit aux responsables, aux bailleurs et aux partenaires des données comparables pour orienter les investissements, la coordination et la réponse.
 
       Elle s’adresse aux gestionnaires de l’information des clusters, aux analystes, aux coordinateurs, aux responsables de programmes et aux décideurs, au sein des agences des Nations Unies, des ONG internationales et locales et du Mouvement de la Croix-Rouge et du Croissant-Rouge. Les premiers résultats sont désormais disponibles sur hila-survey.org.
     fold: true

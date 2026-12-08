@@ -1,22 +1,22 @@
 ---
 translation:
   status: machine
-  source: bedd94276e1e
+  source: 645658cc4397
   model: claude-opus-5-5
-  updated: 2026-12-03
+  updated: 2026-12-08
 title: Inicio
-description: 'iMMAP, CartONG, Humanitarian OpenStreetMap Team y Kobo: datos, mapas y conocimiento especializado al servicio de la acción humanitaria.'
+description: "iMMAP, CartONG, Humanitarian OpenStreetMap Team y Kobo: datos, mapas y conocimiento especializado al servicio de la acción humanitaria."
 sections:
   - type: hero
     id: about
     title: Conectamos datos, mapas y conocimiento especializado al servicio de la acción humanitaria.
     highlight: acción humanitaria.
-    subtitle: La Alianza de Datos Humanitarios (HDA) reúne a cuatro organizaciones con fortalezas complementarias en recolección de datos, mapeo abierto, análisis geoespacial y gestión de información. Juntas, brindamos a los actores humanitarios un apoyo más coordinado, ágil y eficaz.
+    subtitle: La Humanitarian Data Alliance reúne a cuatro organizaciones con fortalezas complementarias en recopilación de datos, cartografía abierta, análisis geoespacial y gestión de la información. Juntas, brindamos a los actores humanitarios un apoyo más coordinado, ágil y eficaz.
     links:
-      - label: Conoce lo que hacemos
+      - label: Descubra lo que hacemos
         href: /what-we-do
         variant: filled
-      - label: Conoce a nuestros miembros
+      - label: Conozca a nuestros miembros
         href: /members
         variant: outline
     pins:
@@ -39,23 +39,23 @@ sections:
     variant: grid
   - type: examples
     id: examples
-    title: Cuatro organizaciones. Capacidades complementarias.
+    title: Cuatro organizaciones. Un solo abanico de capacidades.
     eyebrow: Nuestro trabajo
-    intro: Un proyecto reciente de cada miembro que muestra lo que la alianza puede aportar a una respuesta humanitaria.
+    intro: Un proyecto reciente de cada miembro que muestra lo que la Alianza puede aportar a una respuesta humanitaria.
     background: paper
     align: left
     items:
       - member: immap
         title: Visibilizar la labor de las organizaciones locales en la respuesta
         place: Líbano · 2026
-        body: En colaboración con el Lebanon Humanitarian and Development Forum y los socios del consorcio H2H, iMMAP apoyó la evaluación de las prácticas de gestión de la información, el mapeo de los mecanismos de coordinación y la elaboración de productos sobre quién hace qué y dónde (3W). Este trabajo dio mayor visibilidad a las actividades de las organizaciones locales y ayudó a definir las prioridades de apoyo técnico durante la respuesta de emergencia.
+        body: En colaboración con el Lebanon Humanitarian and Development Forum y los socios del consorcio H2H, iMMAP apoyó evaluaciones de gestión de la información, el mapeo de la coordinación y la elaboración de productos sobre quién hace qué y dónde (3W). Este trabajo dio mayor visibilidad a las actividades de las organizaciones locales y ayudó a definir las prioridades de apoyo técnico durante la respuesta de emergencia.
         image: /images/uploads/immap-lebanon-3w-2026.webp
         href: https://immap.org/country-programs/lebanon
         placeholder: false
       - member: cartong
         title: Reforzar la localización de la respuesta humanitaria mediante el uso de datos
         place: RDC · 2025
-        body: CartONG y el Consejo Nacional de Foros de ONG Humanitarias y de Desarrollo (CONAFOHD) de la República Democrática del Congo desarrollaron KOLData, una plataforma digital que muestra las actividades humanitarias de los actores locales. El proyecto y la plataforma refuerzan la capacidad de estas organizaciones para utilizar datos y apoyan su labor de incidencia en favor de la localización de la respuesta humanitaria.
+        body: "CartONG desarrolló KOLData junto con el CONAFOHD, el foro de ONG nacionales de la RDC: una plataforma digital que muestra información sobre las actividades humanitarias de los actores locales. La plataforma y el proyecto apoyan el fortalecimiento de sus capacidades en materia de datos y su labor de incidencia en favor de la localización."
         image: /images/uploads/cartong-koldata-drc.webp
         href: https://www.cartong.org/en/2025/05/06/cartong-h2h-network-strengthen-response-drc/
         placeholder: false
@@ -69,7 +69,7 @@ sections:
       - member: kobo
         title: Apoyo a las organizaciones de primera línea tras el huracán Melissa
         place: Jamaica · 2025
-        body: Tras esta tormenta de categoría 5, Kobo se desplegó en Kingston y Montego Bay y trabajó con el Gobierno de Jamaica, el equipo UNDAC, la OCHA, la OIM, MapAction y Atlas Logistique. Formularios a medida, tableros de control y un servidor de campo sin conexión permitieron a más de 20 organizaciones compartir los datos en los que se basaba la distribución de la ayuda.
+        body: Tras esta tormenta de categoría 5, Kobo se desplegó en Kingston y Montego Bay y trabajó con el Gobierno de Jamaica, el equipo UNDAC, OCHA, IOM, MapAction y Atlas Logistique. Formularios a medida, tableros de control y un servidor de campo sin conexión permitieron a más de 20 organizaciones compartir los datos en los que se basaba la distribución de la ayuda.
         image: /images/uploads/kobo-hurricane-melissa-jamaica.webp
         placeholder: false
   - type: layers
@@ -80,16 +80,16 @@ sections:
         href: /what-we-do
         variant: arrow
     eyebrow: Qué hacemos
-    intro: Los sistemas desconectados y la duplicación de esfuerzos limitan el impacto colectivo. La alianza articula nuestros servicios para que los actores humanitarios puedan acceder al conocimiento especializado que necesitan a través de una sola puerta de entrada, coordinada entre todos.
+    intro: Los sistemas desconectados y la duplicación de esfuerzos limitan el impacto colectivo. La Alianza articula nuestros servicios para que los actores humanitarios puedan acceder al conocimiento especializado que necesitan a través de una sola puerta de entrada, coordinada entre todos.
     background: stone
     align: left
     items:
-      - title: Gestión de información y análisis
+      - title: Gestión de la información y análisis
         body: Convertimos datos crudos en productos, tableros y análisis que permiten tomar decisiones a tiempo.
         label: Capa 04
         icon: chart
       - title: Recopilación y gestión de datos
-        body: Recolección, depuración y gestión de datos digitales pensadas para el trabajo en terreno, con salvaguardas de uso responsable incorporadas desde el inicio.
+        body: Recopilación, depuración y gestión de datos digitales pensadas para el trabajo en terreno, con salvaguardas de uso responsable incorporadas desde el inicio.
         label: Capa 03
         icon: form
       - title: Cartografía y análisis geoespacial
@@ -110,10 +110,10 @@ sections:
         body: Datos de referencia, mapas y equipos locales capacitados, listos antes de que llegue una crisis.
         phase: Antes
       - title: Respuesta rápida
-        body: Apoyo de refuerzo coordinado para que los equipos de respuesta cuenten con los datos que necesitan, cuando los necesitan.
+        body: Apoyo de refuerzo coordinado para que los equipos de respuesta cuenten rápidamente con los datos que necesitan.
         phase: Inicio
       - title: Operaciones sostenidas
-        body: Gestión de información confiable para crisis prolongadas y olvidadas.
+        body: Gestión de la información confiable para crisis prolongadas y olvidadas.
         phase: Prolongada
       - title: Recuperación temprana
         body: Traspaso a los actores locales, con herramientas y competencias que perduran.
@@ -137,7 +137,7 @@ sections:
         body: La cooperación, el intercambio de conocimientos y la búsqueda conjunta de soluciones priman sobre la competencia por visibilidad o recursos.
         icon: link
       - title: Equidad
-        body: Datos y servicios al servicio de las personas que con más frecuencia quedan excluidas, con actores locales que puedan participar, liderar y beneficiarse.
+        body: Datos y servicios al servicio de las personas que con más frecuencia quedan excluidas, y que permitan a los actores locales participar, liderar y beneficiarse.
         icon: scale
       - title: Datos abiertos y responsables
         body: Datos tan abiertos como sea posible, tan resguardados como sea necesario.
@@ -146,13 +146,13 @@ sections:
         body: Toma de decisiones, asignación de recursos y rendición de informes abiertas, para que socios y partes interesadas puedan confiar en nosotros.
         icon: eye
       - title: Causa común
-        body: Los resultados, los aprendizajes y los desafíos pertenecen a la alianza en su conjunto, no a un miembro en particular.
+        body: Los resultados, los aprendizajes y los desafíos pertenecen a la Alianza en su conjunto, no a un miembro en particular.
         icon: heart-handshake
     variant: grid
   - type: quote
     background: paper
     quote: Las personas siempre estarán por encima de los datos.
-    body: 'Cada conjunto de datos, mapa, análisis y herramienta debe, en última instancia, servir a un propósito mayor: permitir decisiones más rápidas, mejor informadas y con mayor rendición de cuentas para las comunidades afectadas por crisis.'
+    body: "Cada conjunto de datos, mapa, análisis y herramienta debe, en última instancia, servir a un propósito mayor: permitir decisiones más rápidas, mejor informadas y con mayor rendición de cuentas para las comunidades afectadas por crisis."
   - type: stats
     id: reach
     title: Construida sobre décadas de trabajo en el terreno.
@@ -162,13 +162,13 @@ sections:
     items:
       - member: kobo
         label: organizaciones utilizan KoboToolbox en más de 220 países y territorios
-        value: 32 000+
+        value: 32,000+
       - member: kobo
-        label: respuestas a encuestas recibidas cada mes
-        value: 20 M+
+        label: encuestas recopiladas cada mes
+        value: 20M+
       - member: hot
         label: personas contribuyen al mapeo comunitario en la red de HOT
-        value: 758 000+
+        value: 758K+
       - member: immap
         label: socios apoyados en gestión de la información
         value: 80+
@@ -177,15 +177,15 @@ sections:
         value: 420 mapas
       - member: cartong
         label: sesiones de formación y seminarios web para personal humanitario (2025)
-        value: '25'
+        value: "25"
       - member: cartong
         label: personas voluntarias ayudan a pequeñas organizaciones locales de la sociedad civil a trabajar con datos
-        value: '90'
+        value: "90"
     note: Cada miembro mide algo distinto, por lo que estas cifras no se suman. Cifras procedentes de los sitios web y los informes anuales de los miembros, de septiembre a diciembre de 2026; cada miembro elige las cifras que más le importan.
     tbc: true
   - type: split
     id: hila
-    title: 'HILA: medir los ecosistemas de información humanitaria'
+    title: "HILA: medir los ecosistemas de información humanitaria"
     links:
       - label: Visitar hila-survey.org
         href: https://hila-survey.org
@@ -193,11 +193,11 @@ sections:
     eyebrow: Una colaboración de la Alianza
     background: mist
     body: |-
-      La **Humanitarian Information Landscape Assessment (HILA)** es la primera medición global, estandarizada y actualizada de forma continua de los ecosistemas de información humanitaria. La desarrollaron iMMAP, CartONG, HOT y Kobo, con el apoyo y el respaldo de ICVA, InterAction, la H2H Network y Sphere.
+      La **Humanitarian Information Landscape Assessment (HILA)** es la primera medición global, estandarizada y actualizada de forma continua de los ecosistemas de información humanitaria. La desarrollaron iMMAP, CartONG, HOT y Kobo, con el apoyo y el respaldo de ICVA, InterAction, la red H2H y Sphere.
 
       Una breve encuesta en línea (menos de 20 minutos) pregunta a las personas que trabajan en una respuesta humanitaria, o que la apoyan, sobre cinco dimensiones de la información que las rodea: **disponibilidad, accesibilidad, calidad, uso y conocimiento**. Se repite cada seis meses, de modo que sigue los cambios en lugar de tomar una instantánea puntual, y ofrece a líderes, donantes y socios evidencia comparable para orientar la inversión, la coordinación y la respuesta.
 
-      Está dirigida a responsables de gestión de la información de los clústeres, analistas, coordinadores, gerentes de programas y personas que toman decisiones, en agencias de las Naciones Unidas, ONG internacionales y locales y el Movimiento de la Cruz Roja y la Media Luna Roja. Los primeros resultados ya están disponibles en hila-survey.org.
+      Está abierta a responsables de gestión de la información de los clústeres, analistas, personal de coordinación, gerentes de programas y personas que toman decisiones, en agencias de las Naciones Unidas, ONG internacionales y locales, y la Cruz Roja y la Media Luna Roja. Los primeros resultados ya están disponibles en hila-survey.org.
     fold: true
     graphic: worldmap
     imagePosition: left
@@ -211,8 +211,8 @@ sections:
   - type: contact
     id: contact
     title: ¿Está planificando una respuesta o enfrenta un desafío de datos?
-    eyebrow: Trabajemos Juntos
+    eyebrow: Trabajemos juntos
     background: paper
     align: left
-    body: Cuéntenos qué necesita. Buscaremos en toda la alianza el conocimiento especializado que mejor responda a su solicitud.
+    body: Cuéntenos qué necesita. Buscaremos en toda la Alianza el conocimiento especializado adecuado para usted.
 ---
