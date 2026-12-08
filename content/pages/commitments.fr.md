@@ -1,9 +1,9 @@
 ---
 translation:
   status: machine
-  source: 36eba979af68
+  source: c4ce134b3065
   model: claude-opus-5-5
-  updated: 2026-11-03
+  updated: 2026-12-08
 title: Engagements
 description: Les valeurs communes et les principes de fonctionnement de la Humanitarian Data Alliance, tirés du protocole d’accord de ses membres.
 hero:
@@ -14,7 +14,7 @@ sections:
   - type: quote
     background: paper
     quote: Les personnes passeront toujours avant les données.
-    body: 'Chaque jeu de données, chaque carte, chaque analyse et chaque outil doit en fin de compte servir un objectif plus large : permettre des décisions plus rapides, mieux éclairées et plus redevables envers les communautés touchées par les crises.'
+    body: "Chaque jeu de données, chaque carte, chaque analyse et chaque outil doit en fin de compte servir un objectif plus large : permettre des décisions plus rapides, mieux éclairées et plus redevables envers les communautés touchées par les crises."
   - type: commitments
     id: values
     title: Ce que nous défendons
@@ -91,18 +91,18 @@ sections:
 
           Dans la mesure du possible, les activités sont menées en collaboration avec des personnes, des communautés et des organisations locales (par exemple, forums d’ONG, ONG nationales, autorités locales ou nationales) et toujours de manière respectueuse, afin de favoriser l’appropriation durable des données dans tous les contextes. Cela inclut la collaboration avec les spécialistes techniques locaux et nationaux et leur écosystème, ainsi que la promotion et le soutien des innovations locales.
 
-          Les activités renforceront des capacités locales durables et autonomes, garantiront l’accès à des outils et technologies ouverts et donneront accès à des formations aux personnes et aux communautés avec lesquelles elles sont menées. Les membres reconnaissent qu’une véritable approche de localisation peut impliquer de réduire notre empreinte de pouvoir et, à terme, nos activités, dans le but de rendre à terme notre appui superflu.
+          Les activités renforceront des capacités locales durables et autonomes, garantiront l’accès à des outils et technologies ouverts et donneront accès à des formations aux personnes et aux communautés avec lesquelles elles sont menées. Les membres reconnaissent qu’une véritable approche de localisation peut impliquer de réduire notre empreinte de pouvoir et, à terme, nos activités, dans le but de rendre finalement notre appui superflu.
 
           Les membres s’engagent à fournir des services de grande qualité, à mesurer leurs performances et à s’améliorer en permanence sur la base de données probantes et de retours d’expérience. Les mécanismes de redevabilité garantissent que les ressources sont utilisées efficacement, que les engagements sont honorés et que les services contribuent de manière significative à la prise de décision et aux résultats humanitaires. Cela comprendra l’anticipation et l’atténuation des préjudices que pourraient engendrer les activités, par la mise en place de garde-fous efficaces et adaptés au contexte.
       - title: Adapté à l’usage
-        body: 'Aucune solution unique ne convient à tous les contextes : des outils pratiques et proportionnés, conformes aux Principes pour le développement numérique.'
+        body: "Aucune solution unique ne convient à tous les contextes : des outils pratiques et proportionnés, conformes aux Principes pour le développement numérique."
         icon: tool
         detail: La HDA reconnaît qu’aucune solution unique n’est adaptée à tous les contextes. Les services, outils, méthodologies et produits sont conçus pour répondre aux besoins, aux capacités et aux réalités propres à chaque environnement opérationnel. Ce principe favorise la flexibilité, la proportionnalité et une conception centrée sur l’utilisateur, afin que l’appui reste pratique, accessible et efficace dans des contextes humanitaires variés, conformément aux [Principes pour le développement numérique](https://digitalprinciples.org/), et en particulier en réutilisant et en améliorant les solutions existantes, en concevant avec et pour les personnes, et en visant la pérennité.
     variant: detail
   - type: text
     background: paper
     align: left
-    body: '*Texte du protocole d’accord entre iMMAP, CartONG, Humanitarian OpenStreetMap Team et Kobo. Le protocole décrit les objectifs et intentions communs des membres ; il ne constitue pas un contrat juridiquement contraignant.*'
+    body: "*Texte du protocole d’accord entre iMMAP, CartONG, Humanitarian OpenStreetMap Team et Kobo. Le protocole décrit les objectifs et intentions communs des membres ; il ne constitue pas un contrat juridiquement contraignant.*"
   - type: cta
     background: paper
     align: left

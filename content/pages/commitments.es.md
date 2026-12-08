@@ -1,11 +1,11 @@
 ---
 translation:
   status: machine
-  source: 36eba979af68
+  source: c4ce134b3065
   model: claude-opus-5-5
-  updated: 2026-11-03
+  updated: 2026-12-08
 title: Compromisos
-description: Los valores y principios que orientan el trabajo de la Alianza de Datos Humanitarios (HDA), establecidos en el memorando de entendimiento suscrito por sus miembros sus miembros.
+description: Los valores compartidos y los principios de funcionamiento de la Humanitarian Data Alliance, establecidos en el memorando de entendimiento suscrito por sus miembros.
 hero:
   eyebrow: Nuestros compromisos
   title: Trabajando juntos generamos más valor del que cualquiera de nosotros podría generar por su cuenta.
@@ -14,7 +14,7 @@ sections:
   - type: quote
     background: paper
     quote: Las personas siempre estarán antes que los datos.
-    body: 'Cada conjunto de datos, mapa, análisis y herramienta debe, en última instancia, servir a un propósito mayor: permitir decisiones más rápidas, mejor informadas y con mayor rendición de cuentas para las comunidades afectadas por crisis.'
+    body: "Cada conjunto de datos, mapa, análisis y herramienta debe, en última instancia, servir a un propósito mayor: permitir decisiones más rápidas, mejor informadas y con mayor rendición de cuentas para las comunidades afectadas por crisis."
   - type: commitments
     id: values
     title: Lo que defendemos
@@ -87,22 +87,22 @@ sections:
         body: Las personas siempre están antes que los datos. Trabajamos con actores locales y desarrollamos capacidades que perduran sin nosotros.
         icon: people
         detail: |-
-          Cada una de nuestras organizaciones rinde cuentas ante sus usuarios finales, socios, donantes y poblaciones afectadas. Las personas siempre están antes que los datos. Las actividades de la HDA respetarán los derechos de las personas y las comunidades. Tendrán en cuenta el interés superior de la comunidad y de las personas antes de incorporar soluciones de datos.
+          Cada una de nuestras organizaciones rinde cuentas ante sus personas usuarias finales, socios, donantes y poblaciones afectadas. Las personas siempre están antes que los datos. Las actividades de la HDA respetarán los derechos de las personas y las comunidades. Tendrán en cuenta el interés superior de la comunidad y de las personas antes de incorporar soluciones de datos.
 
-          Siempre que sea posible, las actividades se llevan a cabo en colaboración con personas, comunidades y organizaciones locales (por ejemplo, foros de ONG, ONG nacionales, gobiernos locales o nacionales) y de manera respetuosa en todo momento, a fin de apoyar la apropiación de los datos a largo plazo en todos los contextos. Esto incluye la colaboración con especialistas técnicos locales y nacionales y su ecosistema, así como la promoción y el apoyo de las innovaciones locales.
+          Siempre que sea posible, las actividades se llevan a cabo en colaboración con personas, comunidades y organizaciones locales (es decir, foros de ONG, ONG nacionales, gobiernos locales o nacionales) y de manera respetuosa en todo momento, a fin de apoyar la apropiación de los datos a largo plazo en todos los contextos. Esto incluye la colaboración con especialistas técnicos locales y nacionales y su ecosistema, así como la promoción y el apoyo de las innovaciones locales.
 
           Las actividades desarrollarán capacidades locales sostenibles y autónomas, garantizarán el acceso a herramientas y tecnologías abiertas y facilitarán el acceso a capacitación para las personas y comunidades con las que se trabaja. Los miembros reconocen que un verdadero enfoque de localización puede implicar reducir nuestra huella de poder y, con el tiempo, nuestras actividades, con el objetivo de que nuestro apoyo llegue a ser innecesario.
 
           Los miembros se comprometen a prestar servicios de alta calidad, medir su desempeño y mejorar continuamente con base en la evidencia y la retroalimentación. Los mecanismos de rendición de cuentas garantizan que los recursos se utilicen de manera eficaz, que se cumplan los compromisos y que los servicios contribuyan de manera significativa a la toma de decisiones y a los resultados humanitarios. Esto incluirá anticipar y mitigar los posibles daños generados por las actividades mediante el establecimiento de salvaguardas eficaces y adaptadas a cada contexto.
       - title: Adecuación al propósito
-        body: 'Ninguna solución sirve para todos los contextos: herramientas prácticas y proporcionadas, conforme a los Principios para el Desarrollo Digital.'
+        body: "Ninguna solución sirve para todos los contextos: herramientas prácticas y proporcionadas, conforme a los Principios para el Desarrollo Digital."
         icon: tool
         detail: La HDA reconoce que ninguna solución única es adecuada para todos los contextos. Los servicios, herramientas, metodologías y productos se diseñan para responder a las necesidades, capacidades y realidades específicas de cada entorno operativo. Este principio promueve la flexibilidad, la proporcionalidad y el diseño centrado en las personas usuarias, garantizando que el apoyo siga siendo práctico, accesible y eficaz en diversos contextos humanitarios, conforme a los [Principios para el Desarrollo Digital](https://digitalprinciples.org/), y en particular reutilizando y mejorando las soluciones existentes, diseñando con las personas y para ellas, y construyendo con miras a la sostenibilidad.
     variant: detail
   - type: text
     background: paper
     align: left
-    body: '*Texto del Memorando de Entendimiento entre iMMAP, CartONG, Humanitarian OpenStreetMap Team y Kobo. El memorando describe los objetivos e intenciones compartidos de los miembros; no es un contrato vinculante.*'
+    body: "*Texto del Memorando de Entendimiento entre iMMAP, CartONG, Humanitarian OpenStreetMap Team y Kobo. El memorando describe los objetivos e intenciones compartidos de los miembros; no es un contrato vinculante.*"
   - type: cta
     background: paper
     align: left
