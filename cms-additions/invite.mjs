@@ -6,7 +6,8 @@
 //   … --csv other.csv                          use another list than editors.csv
 //
 // Run it from cms-additions/. It reads:
-//   editors.csv  name,email,organisation[,role][,username]   (gitignored: it holds emails)
+//   editors.csv  name,email,organisation[,role][,username][,language]   (gitignored: it holds emails)
+//                language (fr, es or ar) makes it a translation reviewer's invitation
 //   .env         ADMIN_USERNAME, ADMIN_PASSWORD   an admin account on the service
 //                RESEND_API_KEY, MAIL_FROM        e.g. "HDA website <website@example.org>",
 //                                                 on a domain verified in Resend
@@ -32,6 +33,8 @@ const env = (name, optional = false) => {
   return value;
 };
 
+const LANGUAGES = { fr: 'French', es: 'Spanish', ar: 'Arabic' };
+
 // ------------------------------------------------------------------ people
 function readPeople(file) {
   const [header, ...lines] = fs.readFileSync(file, 'utf8').split(/\r?\n/).filter((l) => l.trim() && !l.startsWith('#'));
@@ -41,6 +44,7 @@ function readPeople(file) {
     const row = Object.fromEntries(cols.map((c, i) => [c, values[i] ?? '']));
     if (!row.name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(row.email)) throw new Error(`editors.csv: bad row "${line}"`);
     row.role ||= 'editor';
+    if (row.language && !LANGUAGES[row.language]) throw new Error(`editors.csv: bad language "${row.language}" (fr, es or ar)`);
     if (!['admin', 'editor', 'viewer'].includes(row.role)) throw new Error(`editors.csv: bad role "${row.role}"`);
     // firstname.lastname, without accents: 3 to 30 of a-z, 0-9, . _ -
     row.username ||= row.name
@@ -86,9 +90,20 @@ async function api(path, { token, method = 'GET', body } = {}) {
 function email(person, password) {
   const first = person.name.split(' ')[0];
   const org = person.organisation ? ` for ${person.organisation}` : '';
+  const language = LANGUAGES[person.language];
+  // What the account is for: a member's own content, or reviewing one language's translations.
+  const purpose = language
+    ? `so you can review and edit the ${language} version of the site. The ${language} text started as a machine translation from the English`
+    : `so you can update ${person.organisation || 'your organisation'}'s content on the site yourself: your profile, your example of work, your figures and news`;
+  const howTo = language
+    ? `To review a page: open it in the editor, switch to ${language} at the top right, correct the text, and set Translation → Status to "reviewed" before saving. Reviewed text is never overwritten by the machine translation; if the English changes later, it's marked "outdated" for you to check. Section 7 of the manual, "French, Spanish and Arabic", explains this.`
+    : '';
+  const closing = language
+    ? `The site is still a draft and not public yet, so there's time to get the ${language} right before launch.`
+    : `The site is still a draft and not public yet, so this is a good time to look around and check your organisation's content.`;
   const text = `Hello ${first},
 
-You now have an account on the Humanitarian Data Alliance website editor, so you can update ${person.organisation || 'your organisation'}'s content on the site yourself: your profile, your example of work, your figures and news.
+You now have an account on the Humanitarian Data Alliance website editor, ${purpose}.
 
 Sign in at: ${SITE}/admin/
 Username: ${person.username}
@@ -97,13 +112,13 @@ Temporary password: ${password}
 You'll be asked to choose your own password when you first sign in. You don't need a GitHub account.
 
 Once you're signed in, the manual is at ${SITE}/admin/manual/ (about ten minutes of reading). It shows how to change text and photos, what happens when you save, and how the French, Spanish and Arabic versions work.
-
-The site is still a draft and not public yet, so this is a good time to look around and check your organisation's content.
+${howTo ? `\n${howTo}\n` : ''}
+${closing}
 
 If anything doesn't work, just reply to this email.
 `;
   const html = `<p>Hello ${first},</p>
-<p>You now have an account on the <strong>Humanitarian Data Alliance website editor</strong>, so you can update ${escape(person.organisation || 'your organisation')}'s content on the site yourself: your profile, your example of work, your figures and news.</p>
+<p>You now have an account on the <strong>Humanitarian Data Alliance website editor</strong>, ${escape(purpose)}.</p>
 <table style="border-collapse:collapse;margin:16px 0">
 <tr><td style="padding:4px 16px 4px 0;color:#5b6676">Sign in at</td><td><a href="${SITE}/admin/">${SITE.replace('https://', '')}/admin</a></td></tr>
 <tr><td style="padding:4px 16px 4px 0;color:#5b6676">Username</td><td><code style="font-size:15px">${person.username}</code></td></tr>
@@ -111,7 +126,8 @@ If anything doesn't work, just reply to this email.
 </table>
 <p>You'll be asked to choose your own password when you first sign in. You don't need a GitHub account.</p>
 <p>Once you're signed in, <a href="${SITE}/admin/manual/">the manual</a> (about ten minutes of reading) shows how to change text and photos, what happens when you save, and how the French, Spanish and Arabic versions work.</p>
-<p>The site is still a draft and not public yet, so this is a good time to look around and check your organisation's content.</p>
+${howTo ? `<p>${escape(howTo)}</p>` : ''}
+<p>${escape(closing)}</p>
 <p>If anything doesn't work, just reply to this email.</p>`;
   return { subject: `Your account${org} on the HDA website editor`, text, html };
 }
