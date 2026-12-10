@@ -1,48 +1,29 @@
-# RETIRING: the site is moving to GitHub Pages (.github/workflows/deploy.yml).
-# Once hda.kobolabs.dev points at Pages, delete this app and this file.
+# DigitalOcean App Platform spec for hda.kobolabs.dev, the site's old address.
 #
-# DigitalOcean App Platform spec for the HDA website (static site).
+# The site itself is on GitHub Pages at humanitarian-data-alliance.org
+# (.github/workflows/deploy.yml). This app has no components, so it builds
+# nothing and costs nothing: its only job is a 301 from every hda.kobolabs.dev
+# URL to the same path on the new domain (old review and editor links included).
+# DNS alone can't redirect, which is why the app stays.
 #
 # Applying a spec replaces the whole app spec, so keep this file in step with
 # the live one (doctl apps spec get <app-id>). Apply with:
-#   doctl apps update <app-id> --spec .do/app.yaml
-#
-# Moving from the review site: the old spec served `source_dir: site` with no
-# build. That folder is now public/designs/, so this spec must be applied when
-# the website branch merges to main, or the deploy breaks.
+#   doctl apps update 5796283e-d7c4-4797-8a11-2ab53ba2a9ae --spec .do/app.yaml
 name: hda-website
 region: fra
 alerts:
   - rule: DEPLOYMENT_FAILED
   - rule: DOMAIN_FAILED
-features:
-  - buildpack-stack=ubuntu-22
 domains:
   - domain: hda.kobolabs.dev
     type: PRIMARY
     zone: kobolabs.dev
 ingress:
   rules:
-    - component:
-        name: site
-      match:
+    - match:
         path:
           prefix: /
-static_sites:
-  - name: site
-    github:
-      repo: joshuaberetta/hda-website
-      branch: main
-      deploy_on_push: true
-    environment_slug: node-js
-    build_command: npm run lint:content && npm run build
-    output_dir: dist
-    error_document: 404.html
-    envs:
-      - key: SITE_URL
-        value: https://hda.kobolabs.dev
-        scope: BUILD_TIME
-      # Draft: keep it out of search engines until launch.
-      - key: NOINDEX
-        value: "true"
-        scope: BUILD_TIME
+      redirect:
+        authority: humanitarian-data-alliance.org
+        scheme: https
+        redirect_code: 301

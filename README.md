@@ -126,6 +126,8 @@ done
 
 The site is hosted on GitHub Pages. The custom domain is `humanitarian-data-alliance.org`. The workflow is [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml): it runs `npm run lint:content` and `npm run build`, and publishes `dist/`. It takes `SITE_URL` and `BASE_PATH` from the Pages settings, so the build works both at `joshuaberetta.github.io/hda-website` (before the custom domain is set) and at the domain root; The editor (`/admin/`) only works at `humanitarian-data-alliance.org`. Pages serves `404.html` for any missing path, which is also what forwards old review links. Pages adds a trailing slash to page URLs (`/about` → `/about/`).
 
+The site's old address, `hda.kobolabs.dev`, is a DigitalOcean app with no components ([`.do/app.yaml`](.do/app.yaml)): it builds nothing and costs nothing, and sends every URL on to the same path on `humanitarian-data-alliance.org` with a 301.
+
 The deploy also runs after the Translate workflow, because commits pushed by a workflow don't start other workflows. It can be run by hand from the Actions tab.
 
 One-time setup: in the repository's Settings → Pages, set the source to *GitHub Actions* and the custom domain to `humanitarian-data-alliance.org`, and tick *Enforce HTTPS* once the certificate is issued. The domain's DNS is on DigitalOcean: `A` records for the apex pointing at GitHub Pages (185.199.108.153, .109, .110 and .111) and a `CNAME` for `www` pointing at `joshuaberetta.github.io` (Pages redirects `www` to the apex).
