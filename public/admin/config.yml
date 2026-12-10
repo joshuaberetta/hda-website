@@ -1,5 +1,5 @@
 # Sveltia CMS configuration (Decap/Netlify CMS compatible).
-# Editors sign in at https://hda.kobolabs.dev/admin/ and every save becomes a
+# Editors sign in at https://humanitarian-data-alliance.org/admin/ and every save becomes a
 # commit on GitHub, which redeploys the site in a couple of minutes.
 # Setup notes and editing guide: EDITING.md
 #
@@ -28,8 +28,8 @@ output:
 media_folder: public/images/uploads
 public_folder: /images/uploads
 
-site_url: https://hda.kobolabs.dev
-display_url: https://hda.kobolabs.dev
+site_url: https://humanitarian-data-alliance.org
+display_url: https://humanitarian-data-alliance.org
 logo:
   src: /favicon.svg
 

@@ -53,7 +53,7 @@ All of this was set up with kobo-mcp, signed in as `joshuaberetta`. To change wh
    ```sh
    KOBO_SUBMISSION_URL=https://kc-eu.kobotoolbox.org/joshuaberetta/submission
    KOBO_ASSET_UID=a…            # the form's uid
-   ALLOWED_ORIGINS=https://hda.kobolabs.dev,http://localhost:5173,http://localhost:4173
+   ALLOWED_ORIGINS=https://humanitarian-data-alliance.org,http://localhost:5173,http://localhost:4173
    ```
 3. **The function**:
    ```sh

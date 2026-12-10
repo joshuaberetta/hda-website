@@ -22,7 +22,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 
 const SERVICE = 'https://hda-cms-additions.joshuaberetta.workers.dev';
-const SITE = 'https://hda.kobolabs.dev';
+const SITE = 'https://humanitarian-data-alliance.org';
 const args = process.argv.slice(2);
 const send = args.includes('--send');
 const csv = args.includes('--csv') ? args[args.indexOf('--csv') + 1] : 'editors.csv';

@@ -15,7 +15,7 @@
 //                        submissions: https://kc-eu.kobotoolbox.org/<owner>/submission
 //                        (global server: https://kc.kobotoolbox.org/<owner>/submission)
 //   KOBO_ASSET_UID       the form's uid (aXXXXXXXXXXXXXXXXXXXXX)
-//   ALLOWED_ORIGINS      comma-separated: https://hda.kobolabs.dev,http://localhost:5173
+//   ALLOWED_ORIGINS      comma-separated: https://humanitarian-data-alliance.org,http://localhost:5173
 
 const crypto = require('node:crypto');
 const FORM = require('./form.json');

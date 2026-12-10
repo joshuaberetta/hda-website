@@ -31,10 +31,10 @@ await new Promise((r) => mock.listen(0, r));
 Object.assign(process.env, {
   KOBO_SUBMISSION_URL: `http://localhost:${mock.address().port}/owner/submission`,
   KOBO_ASSET_UID: UID,
-  ALLOWED_ORIGINS: 'https://hda.kobolabs.dev,http://localhost:5173',
+  ALLOWED_ORIGINS: 'https://humanitarian-data-alliance.org,http://localhost:5173',
 });
 
-const call = (body, origin = 'https://hda.kobolabs.dev', method = 'post') =>
+const call = (body, origin = 'https://humanitarian-data-alliance.org', method = 'post') =>
   fn.main({ __ow_method: method, __ow_headers: origin ? { origin } : {}, __ow_body: JSON.stringify(body) });
 const good = { name: ' Ana <b> ', organisation: 'NGO & co', email: 'ana@example.org', message: 'We need a 3W', page: '/fr/', language: 'fr', website: '' };
 
@@ -64,7 +64,7 @@ assert.equal((await call({ ...good, language: 'de' })).statusCode, 400);
 assert.equal((await call({ ...good, message: ' ' })).statusCode, 400);
 assert.equal((await call({ ...good, email: 'not-an-email' })).statusCode, 400);
 assert.equal((await call({ page: '/' })).statusCode, 400);
-assert.equal((await call({}, 'https://hda.kobolabs.dev', 'get')).statusCode, 405);
+assert.equal((await call({}, 'https://humanitarian-data-alliance.org', 'get')).statusCode, 405);
 
 // A bot that fills the honeypot is thanked, and nothing is stored.
 const before = received.length;

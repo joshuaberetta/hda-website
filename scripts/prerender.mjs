@@ -11,7 +11,7 @@ const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 const { render, allRoutes, metaForPath, locales, defaultLocale, siteName } = await import(
   pathToFileURL(path.join(root, 'dist-ssr', 'entry-server.js')).href
 );
-const siteUrl = (process.env.SITE_URL ?? 'https://hda.kobolabs.dev').replace(/\/$/, '');
+const siteUrl = (process.env.SITE_URL ?? 'https://humanitarian-data-alliance.org').replace(/\/$/, '');
 // NOINDEX=true keeps search engines out while the site is a draft.
 const noindex = process.env.NOINDEX === 'true';
 // The sub-path the site is served from (vite.config.ts), '' at a domain root.

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-The Humanitarian Data Alliance website (hda.kobolabs.dev). It uses React 19, Mantine 9, React Router 8 and Vite 8, prerenders to static HTML, and deploys to GitHub Pages (`.github/workflows/deploy.yml`). The structure follows `../kobo.ngo`. The design review site lives unchanged in `public/designs/` (plain HTML/JS, no build) and is served at `/designs/`.
+The Humanitarian Data Alliance website (humanitarian-data-alliance.org). It uses React 19, Mantine 9, React Router 8 and Vite 8, prerenders to static HTML, and deploys to GitHub Pages (`.github/workflows/deploy.yml`). The structure follows `../kobo.ngo`. The design review site lives unchanged in `public/designs/` (plain HTML/JS, no build) and is served at `/designs/`.
 
 - **Copy lives only in `content/`**, never in components. The format is in `content/README.md`. Non-developers edit it through Sveltia CMS at `/admin/` (`EDITING.md`). Any content-shape change must update all of these:
   - `src/lib/types.ts`

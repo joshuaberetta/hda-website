@@ -21,7 +21,7 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.worksheet.datavalidation import DataValidation
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SITE = 'https://hda.kobolabs.dev'
+SITE = 'https://humanitarian-data-alliance.org'
 TODAY = datetime.date.today().isoformat()
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'review' / f'hda-content-review-{TODAY}.xlsx'
 

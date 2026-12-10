@@ -1,11 +1,11 @@
 # Humanitarian Data Alliance website
 
-The website of the Humanitarian Data Alliance (iMMAP, CartONG, HOT and Kobo), live at **https://hda.kobolabs.dev**. The design review it was chosen from is at **[/designs/](https://hda.kobolabs.dev/designs/)**.
+The website of the Humanitarian Data Alliance (iMMAP, CartONG, HOT and Kobo), live at **https://humanitarian-data-alliance.org**. The design review it was chosen from is at **[/designs/](https://humanitarian-data-alliance.org/designs/)**.
 
 - **Site:** React 19, Mantine 9, React Router 8 and Vite 8, prerendered to static HTML. It's the same stack and structure as `../kobo.ngo`.
 - **Design:** Theme G, Unified, with logo 1, Convergence. See [`DESIGN.md`](DESIGN.md).
 - **Copy:** lives in [`content/`](content/). See [`content/README.md`](content/README.md).
-- **Editing:** non-developers use the website editor at [/admin/](https://hda.kobolabs.dev/admin/) (Sveltia CMS). See [`EDITING.md`](EDITING.md).
+- **Editing:** non-developers use the website editor at [/admin/](https://humanitarian-data-alliance.org/admin/) (Sveltia CMS). See [`EDITING.md`](EDITING.md).
 - **Languages:** English, French, Spanish and Arabic (right-to-left), as on kobo.ngo. See [`LOCALISATION.md`](LOCALISATION.md).
 - **The plan, and what's still to come:** [`plans/website-build.md`](plans/website-build.md).
 
@@ -89,7 +89,7 @@ The Contour studio saves only the settings that differ from the original, in `lo
 1. Share a Google Doc where each reviewer adds their name and organisation, then pastes their **top three** links from **Copy link**, best first:
    ```
    Name — Organisation
-   1. https://hda.kobolabs.dev/designs/themes/relief/index.html?logo=summits
+   1. https://humanitarian-data-alliance.org/designs/themes/relief/index.html?logo=summits
    2. …
    3. …
    Comments: optional, can run over several lines
@@ -124,11 +124,11 @@ done
 
 # Deployment
 
-The site is hosted on GitHub Pages. The custom domain is `hda.kobolabs.dev`. The workflow is [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml): it runs `npm run lint:content` and `npm run build`, and publishes `dist/`. It takes `SITE_URL` and `BASE_PATH` from the Pages settings, so the build works both at `joshuaberetta.github.io/hda-website` (before the custom domain is set) and at the domain root; `NOINDEX` is set in the workflow. The editor (`/admin/`) only works at `hda.kobolabs.dev`. Pages serves `404.html` for any missing path, which is also what forwards old review links. Pages adds a trailing slash to page URLs (`/about` → `/about/`).
+The site is hosted on GitHub Pages. The custom domain is `humanitarian-data-alliance.org`. The workflow is [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml): it runs `npm run lint:content` and `npm run build`, and publishes `dist/`. It takes `SITE_URL` and `BASE_PATH` from the Pages settings, so the build works both at `joshuaberetta.github.io/hda-website` (before the custom domain is set) and at the domain root; `NOINDEX` is set in the workflow. The editor (`/admin/`) only works at `humanitarian-data-alliance.org`. Pages serves `404.html` for any missing path, which is also what forwards old review links. Pages adds a trailing slash to page URLs (`/about` → `/about/`).
 
 The deploy also runs after the Translate workflow, because commits pushed by a workflow don't start other workflows. It can be run by hand from the Actions tab.
 
-One-time setup: in the repository's Settings → Pages, set the source to *GitHub Actions* and the custom domain to `hda.kobolabs.dev`, with a `CNAME` record for `hda` pointing at `joshuaberetta.github.io`.
+One-time setup: in the repository's Settings → Pages, set the source to *GitHub Actions* and the custom domain to `humanitarian-data-alliance.org`, and tick *Enforce HTTPS* once the certificate is issued. The domain's DNS is on DigitalOcean: `A` records for the apex pointing at GitHub Pages (185.199.108.153, .109, .110 and .111) and a `CNAME` for `www` pointing at `joshuaberetta.github.io` (Pages redirects `www` to the apex).
 
 The contact form's function (`contact-form/`) is still on DigitalOcean Functions, and accepts messages only from the origins in its `ALLOWED_ORIGINS`.
 

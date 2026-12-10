@@ -29,8 +29,8 @@ Then, in the Cloudflare dashboard, check that the Worker's `workers.dev` URL is 
 ## First-run setup
 
 1. Set `base_url` in `public/admin/config.yml` to the Worker's URL, with `auth_type: additions`, and deploy the site.
-2. Open https://hda.kobolabs.dev/admin/, choose **Use Admin Secret** and enter the admin secret. The wizard creates the first admin account and a GitHub App for the site. Install the app on **Only select repositories**, with just `hda-website`.
-3. Sign in as the admin. **Administration** (in the toolbar) is where you add people (**Users**), choose who may also sign in with GitHub (**Sign-In**) and check the allowed domains (**Domains**: only `hda.kobolabs.dev`, and `localhost` if you edit locally).
+2. Open https://humanitarian-data-alliance.org/admin/, choose **Use Admin Secret** and enter the admin secret. The wizard creates the first admin account and a GitHub App for the site. Install the app on **Only select repositories**, with just `hda-website`.
+3. Sign in as the admin. **Administration** (in the toolbar) is where you add people (**Users**), choose who may also sign in with GitHub (**Sign-In**) and check the allowed domains (**Domains**: only `humanitarian-data-alliance.org`, and `localhost` if you edit locally).
 
 Security checklist (from the [setup guide](https://github.com/sveltia/sveltia-cms-additions/blob/main/docs/setup.md#4-check-your-setup)):
 

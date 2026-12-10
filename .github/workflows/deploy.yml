@@ -6,7 +6,7 @@ name: Deploy
 # workflow_run trigger new translations would never go live.
 #
 # One-time setup: Settings → Pages → Source: "GitHub Actions", and the custom
-# domain hda.kobolabs.dev (with a CNAME to joshuaberetta.github.io in DNS).
+# domain humanitarian-data-alliance.org, with Enforce HTTPS (DNS: README.md, "Deployment").
 on:
   push:
     branches: [main]
@@ -45,7 +45,7 @@ jobs:
       - run: npm ci
       - run: npm run lint:content
       # Where Pages serves the site: https://joshuaberetta.github.io/hda-website
-      # until the custom domain is set, then https://hda.kobolabs.dev. The build
+      # until the custom domain is set, then https://humanitarian-data-alliance.org. The build
       # follows it, so links and styles work at either.
       - id: pages
         uses: actions/configure-pages@v5
