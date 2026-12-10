@@ -7,13 +7,17 @@ import { asset, trimSlash } from '../lib/url';
 import classes from './TranslationNotice.module.css';
 
 /**
- * A slim note under the hero on pages whose text a person hasn't checked yet:
- * machine translations, and pages with no translation (shown in English).
+ * A slim note under the hero on pages with no translation, shown in English.
+ * Machine translations carry no notice since launch; set SHOW_MACHINE_NOTICE
+ * to bring back "translated automatically" on machine and outdated pages.
  */
+const SHOW_MACHINE_NOTICE = false;
+
 export function TranslationNotice({ status }: { status?: TranslationStatus }) {
   const t = useT();
   const { pathname } = useLocation();
-  if (status !== 'machine' && status !== 'outdated' && status !== 'retranslate' && status !== 'missing') return null;
+  const machine = status === 'machine' || status === 'outdated' || status === 'retranslate';
+  if (status !== 'missing' && !(SHOW_MACHINE_NOTICE && machine)) return null;
   return (
     <div className={classes.bar} role="note">
       <Container size={1280}>

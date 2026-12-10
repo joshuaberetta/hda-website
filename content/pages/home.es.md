@@ -1,7 +1,7 @@
 ---
 translation:
   status: reviewed
-  source: 645658cc4397
+  source: b045a475944b
   model: claude-opus-5-5
   updated: 2026-12-10
 title: Inicio
@@ -181,7 +181,7 @@ sections:
       - member: cartong
         label: personas voluntarias ayudan a pequeñas organizaciones locales de la sociedad civil a trabajar con datos
         value: "90"
-    note: Cada miembro mide algo distinto, por lo que estas cifras no se suman. Cifras procedentes de los sitios web y los informes anuales de los miembros, de septiembre a diciembre de 2026; cada miembro elige las cifras que más le importan.
+    note: Cada miembro mide algo distinto, por lo que estas cifras no se suman. Cifras procedentes de los sitios web y los informes anuales de los miembros, de septiembre a diciembre de 2026.
   - type: split
     id: hila
     title: "HILA: medir los ecosistemas de información humanitaria"

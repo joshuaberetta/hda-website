@@ -39,7 +39,7 @@ translation:
 
 | status | meaning | what the bot does when the English changes |
 |---|---|---|
-| `machine` | an unchecked machine translation. Pages show a "translated automatically" note. | retranslates it |
+| `machine` | an unchecked machine translation. Visitors see no note about it (`SHOW_MACHINE_NOTICE` in `TranslationNotice.tsx` brings one back). | retranslates it |
 | `reviewed` | a person has checked it | never overwrites it; marks it `outdated` |
 | `outdated` | reviewed, but the English has changed since | nothing; a person updates it, then sets `reviewed` |
 | `retranslate` | someone asked for a fresh machine translation | retranslates it on the next push |
