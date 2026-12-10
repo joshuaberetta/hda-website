@@ -460,7 +460,7 @@ collections:
           - { name: formEndpoint, label: "Contact form endpoint (developers only)", widget: string, required: false,
               hint: "The contact-form function's URL (contact-form/README.md). Empty: the form opens the visitor's email app instead", i18n: duplicate }
           - { name: banner, label: "Banner above the header (every page)", widget: string, required: false,
-              hint: "One short line, e.g. that the site is a draft. Leave it empty to hide the banner (do this at launch)", i18n: true }
+              hint: "One short line, e.g. an announcement. Leave it empty to hide the banner", i18n: true }
           - name: nav
             i18n: true
             label: Main menu

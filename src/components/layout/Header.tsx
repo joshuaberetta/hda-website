@@ -100,7 +100,7 @@ export function Header() {
   useEffect(close, [pathname, hash, close]);
 
   return (
-    // The draft banner and the header stick to the top together.
+    // The banner and the header stick to the top together.
     <div className={classes.top} data-scrolled={scrolled || undefined}>
       {site.banner && (
         <div className={classes.banner} role="note" data-draft-banner>

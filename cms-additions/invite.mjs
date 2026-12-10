@@ -99,8 +99,8 @@ function email(person, password) {
     ? `To review a page: open it in the editor, switch to ${language} at the top right, correct the text, and set Translation → Status to "reviewed" before saving. Reviewed text is never overwritten by the machine translation; if the English changes later, it's marked "outdated" for you to check. Section 7 of the manual, "French, Spanish and Arabic", explains this.`
     : '';
   const closing = language
-    ? `The site is still a draft and not public yet, so there's time to get the ${language} right before launch.`
-    : `The site is still a draft and not public yet, so this is a good time to look around and check your organisation's content.`;
+    ? `The site is public, so your corrections reach visitors a few minutes after you save.`
+    : `The site is public, so this is a good time to look around and check your organisation's content.`;
   const text = `Hello ${first},
 
 You now have an account on the Humanitarian Data Alliance website editor, ${purpose}.

@@ -1,4 +1,4 @@
-/* The draft banner (if any) and the header stick to the top together; a soft
+/* The banner (if any) and the header stick to the top together; a soft
    shadow fades in once the page scrolls. */
 .top {
   position: sticky;

@@ -1,7 +1,7 @@
 :root {
   /* Sticky header: 76px, 60px below the desktop nav. */
   --hda-header-height: 76px;
-  /* The draft banner above it (site.yml `banner`), when there is one. */
+  /* The banner above it (site.yml `banner`), when there is one. */
   --hda-banner-height: 0px;
 }
 

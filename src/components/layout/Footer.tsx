@@ -71,7 +71,7 @@ export function Footer() {
         <Container size={1280}>
           <Group justify="space-between" gap="sm">
             <span>{t('footer.copyright', { year: import.meta.env.VITE_BUILD_YEAR, name: site.name })}</span>
-            <span>{footer.base}</span>
+            {footer.base && <span>{footer.base}</span>}
           </Group>
         </Container>
       </div>

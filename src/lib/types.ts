@@ -216,8 +216,8 @@ export interface SiteSettings {
    */
   formEndpoint?: string;
   /**
-   * A one-line note in a strip above the header on every page, e.g. that the
-   * site is a draft. Leave it out (or empty) to hide the strip.
+   * An optional one-line note in a strip above the header on every page, e.g.
+   * an announcement. Leave it out (or empty) to hide the strip.
    */
   banner?: string;
   /** An entry with `items` opens a dropdown of those links instead of linking itself. */
@@ -226,6 +226,7 @@ export interface SiteSettings {
   footer: {
     blurb: string;
     columns: { title: string; links: { label: string; href: string }[] }[];
-    base: string;
+    /** An optional line on the right of the bottom strip. */
+    base?: string;
   };
 }
