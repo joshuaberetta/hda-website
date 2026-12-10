@@ -1,9 +1,9 @@
 ---
 translation:
-  status: machine
+  status: reviewed
   source: 645658cc4397
   model: claude-opus-5-5
-  updated: 2026-12-08
+  updated: 2026-12-10
 title: Accueil
 description: "iMMAP, CartONG, Humanitarian OpenStreetMap Team et Kobo : relier données, cartes et expertise au service de l’action humanitaire."
 sections:

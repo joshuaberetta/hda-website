@@ -1,9 +1,9 @@
 ---
 translation:
-  status: outdated
-  source: bedd94276e1e
+  status: reviewed
+  source: 645658cc4397
   model: claude-opus-5-5
-  updated: 2026-12-04
+  updated: 2026-12-10
 title: الرئيسية
 description: "iMMAP وCartONG وHumanitarian OpenStreetMap Team وKobo: نربط البيانات والخرائط والخبرات من أجل العمل الإنساني."
 sections:
