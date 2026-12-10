@@ -139,7 +139,6 @@ sections:
             phases:
               - Préparation
               - Opérations dans la durée
-    placeholder: true
   - type: lifecycle
     title: De la préparation au relèvement, et à chaque étape intermédiaire.
     eyebrow: Tout au long du cycle de crise

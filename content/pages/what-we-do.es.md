@@ -139,7 +139,6 @@ sections:
             phases:
               - Preparación
               - Operaciones sostenidas
-    placeholder: true
   - type: lifecycle
     title: Desde la preparación hasta la recuperación, pasando por cada una de sus fases.
     eyebrow: A lo largo del ciclo de la crisis

@@ -134,7 +134,6 @@ sections:
             phases:
               - Preparedness
               - Sustained operations
-    placeholder: true
   - type: lifecycle
     title: From preparedness to recovery, and every stage between.
     eyebrow: Across the crisis lifecycle

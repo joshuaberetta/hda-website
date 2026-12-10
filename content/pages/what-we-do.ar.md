@@ -139,7 +139,6 @@ sections:
             phases:
               - التأهب
               - العمليات المستمرة
-    placeholder: true
   - type: lifecycle
     title: من التأهب إلى التعافي، وفي كل مرحلة بينهما.
     eyebrow: عبر دورة الأزمة
