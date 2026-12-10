@@ -182,7 +182,6 @@ sections:
         label: personas voluntarias ayudan a pequeñas organizaciones locales de la sociedad civil a trabajar con datos
         value: "90"
     note: Cada miembro mide algo distinto, por lo que estas cifras no se suman. Cifras procedentes de los sitios web y los informes anuales de los miembros, de septiembre a diciembre de 2026; cada miembro elige las cifras que más le importan.
-    tbc: true
   - type: split
     id: hila
     title: "HILA: medir los ecosistemas de información humanitaria"

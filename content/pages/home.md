@@ -177,7 +177,6 @@ sections:
         label: volunteers supporting small and local CSOs with data
         value: '90'
     note: Each member measures something different, so these figures are not added together. Figures from member websites and annual reports, September to December 2026; each member is choosing the figures that matter most to them.
-    tbc: true
   - type: split
     id: hila
     title: 'HILA: measuring humanitarian information ecosystems'
