@@ -30,9 +30,6 @@ jobs:
     # After Translate, only if it succeeded (a failed run committed nothing).
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    env:
-      # Draft: keep it out of search engines until launch.
-      NOINDEX: "true"
     steps:
       # workflow_run runs build the latest main, which includes the translations.
       - uses: actions/checkout@v4
