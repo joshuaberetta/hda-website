@@ -5,7 +5,7 @@ translation:
   model: claude-opus-5-5
   updated: 2026-12-10
 title: Accueil
-description: "iMMAP, CartONG, Humanitarian OpenStreetMap Team et Kobo : relier données, cartes et expertise au service de l’action humanitaire."
+description: 'iMMAP, CartONG, Humanitarian OpenStreetMap Team et Kobo : relier données, cartes et expertise au service de l’action humanitaire.'
 sections:
   - type: hero
     id: about
@@ -152,7 +152,7 @@ sections:
   - type: quote
     background: paper
     quote: Les personnes passeront toujours avant les données.
-    body: "Chaque jeu de données, chaque carte, chaque analyse et chaque outil doit en fin de compte servir un objectif plus large : permettre des décisions plus rapides, mieux éclairées et plus redevables envers les communautés touchées par les crises."
+    body: 'Chaque jeu de données, chaque carte, chaque analyse et chaque outil doit en fin de compte servir un objectif plus large : permettre des décisions plus rapides, mieux éclairées et plus redevables envers les communautés touchées par les crises.'
   - type: stats
     id: reach
     title: Fruit de décennies de travail sur le terrain.
@@ -177,14 +177,15 @@ sections:
         value: 420 cartes
       - member: cartong
         label: formations et webinaires organisés pour les acteurs humanitaires (2025)
-        value: "25"
+        value: '25'
       - member: cartong
         label: bénévoles aident de petites organisations locales de la société civile à utiliser les données
-        value: "90"
-    note: "Chaque membre mesure quelque chose de différent : ces chiffres ne s’additionnent donc pas. Chiffres issus des sites web et des rapports annuels des membres, de septembre à décembre 2026."
+        value: '90'
+    note: 'Chaque membre mesure quelque chose de différent : ces chiffres ne s’additionnent donc pas. Chiffres issus des sites web et des rapports annuels des membres, de septembre à décembre 2026.'
+    tbc: false
   - type: split
     id: hila
-    title: "HILA : mesurer les écosystèmes d’information humanitaires"
+    title: 'HILA : mesurer les écosystèmes d’information humanitaires'
     links:
       - label: Visiter hila-survey.org
         href: https://hila-survey.org
