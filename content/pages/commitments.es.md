@@ -14,7 +14,7 @@ sections:
   - type: quote
     background: paper
     quote: Las personas siempre estarán por encima de los datos.
-    body: "Cada conjunto de datos, mapa, análisis y herramienta debe responder, en última instancia, a un propósito mayor: facilitar decisiones más ágiles, mejor informadas y con mayor rendición de cuentas en favor de las comunidades afectadas por crisis."
+    body: 'Cada conjunto de datos, mapa, análisis y herramienta debe responder, en última instancia, a un propósito mayor: facilitar decisiones más ágiles, mejor informadas y con mayor rendición de cuentas en favor de las comunidades afectadas por crisis.'
   - type: commitments
     id: values
     title: Lo que nos define
@@ -95,14 +95,14 @@ sections:
 
           Los miembros se comprometen a prestar servicios de alta calidad, medir su desempeño y mejorar continuamente con base en la evidencia y la retroalimentación. Los mecanismos de rendición de cuentas aseguran que los recursos se usen con eficacia, que se cumplan los compromisos y que los servicios aporten realmente a la toma de decisiones y a los resultados humanitarios. Esto incluye anticipar y mitigar los posibles daños derivados de las actividades, mediante salvaguardas eficaces y adaptadas a cada contexto.
       - title: Adecuación al propósito
-        body: "Ninguna solución sirve para todos los contextos: herramientas prácticas y proporcionadas, conforme a los Principios para el Desarrollo Digital."
+        body: 'Ninguna solución sirve para todos los contextos: herramientas prácticas y proporcionadas, conforme a los Principios para el Desarrollo Digital.'
         icon: tool
         detail: La HDA reconoce que no existe una solución única que sirva para todos los contextos. Los servicios, herramientas, metodologías y productos se diseñan para responder a las necesidades, capacidades y realidades de cada entorno operativo. Este principio promueve la flexibilidad, la proporcionalidad y el diseño centrado en las personas usuarias, de modo que el apoyo siga siendo práctico, accesible y eficaz en escenarios humanitarios diversos. Además, se alinea con los [Principios para el Desarrollo Digital](https://digitalprinciples.org/), en particular los de reutilizar y mejorar las soluciones existentes, diseñar con las personas y para ellas, y construir pensando en la sostenibilidad.
     variant: detail
   - type: text
     background: paper
     align: left
-    body: "*Texto del Memorando de Entendimiento entre iMMAP, CartONG, Humanitarian OpenStreetMap Team y Kobo. El memorando describe los objetivos e intenciones compartidos de los miembros; no es un contrato vinculante.*"
+    body: '*Texto del Memorando de Entendimiento entre iMMAP, CartONG, Humanitarian OpenStreetMap Team y Kobo. El memorando describe los objetivos e intenciones compartidos de los miembros; no es un contrato vinculante.*'
   - type: cta
     background: paper
     align: left
