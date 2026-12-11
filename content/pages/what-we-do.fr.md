@@ -5,7 +5,7 @@ translation:
   model: claude-opus-5-5
   updated: 2026-12-10
 title: Ce que nous faisons
-description: "Les services de la Humanitarian Data Alliance : collecte de données, cartographie et analyse géospatiale, gestion de l’information et renforcement des capacités, tout au long du cycle de crise."
+description: 'Les services de la Humanitarian Data Alliance : collecte de données, cartographie et analyse géospatiale, gestion de l’information et renforcement des capacités, tout au long du cycle de crise.'
 hero:
   eyebrow: Ce que nous faisons
   title: Des expertises complémentaires, au service d’une seule offre.
@@ -139,6 +139,7 @@ sections:
             phases:
               - Préparation
               - Opérations dans la durée
+    placeholder: false
   - type: lifecycle
     title: De la préparation au relèvement, et à chaque étape intermédiaire.
     eyebrow: Tout au long du cycle de crise
