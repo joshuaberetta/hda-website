@@ -3,9 +3,9 @@ translation:
   status: reviewed
   source: 0d62d85639cf
   model: claude-opus-5-5
-  updated: 2026-12-10
+  updated: 2026-12-11
 title: Qué hacemos
-description: 'Los servicios de la Humanitarian Data Alliance: recopilación de datos, cartografía y análisis geoespacial, gestión de la información y fortalecimiento de capacidades en todas las fases de una crisis.'
+description: "Los servicios de la Humanitarian Data Alliance: recopilación de datos, cartografía y análisis geoespacial, gestión de la información y fortalecimiento de capacidades en todas las fases de una crisis."
 hero:
   eyebrow: Qué hacemos
   title: Conocimientos complementarios, prestados de forma conjunta.
