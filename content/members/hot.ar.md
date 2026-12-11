@@ -3,7 +3,7 @@ translation:
   status: reviewed
   source: fc7e5b123141
   model: claude-opus-5-5
-  updated: 2026-12-04
+  updated: 2026-12-11
 name: HOT
 fullName: Humanitarian OpenStreetMap Team
 order: 3
