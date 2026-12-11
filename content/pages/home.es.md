@@ -5,7 +5,7 @@ translation:
   model: claude-opus-5-5
   updated: 2026-12-11
 title: Inicio
-description: "iMMAP, CartONG, Humanitarian OpenStreetMap Team y Kobo: datos, mapas y conocimiento especializado al servicio de la acción humanitaria."
+description: 'iMMAP, CartONG, Humanitarian OpenStreetMap Team y Kobo: datos, mapas y conocimiento especializado al servicio de la acción humanitaria.'
 sections:
   - type: hero
     id: about
@@ -55,7 +55,7 @@ sections:
       - member: cartong
         title: Reforzar la localización de la respuesta humanitaria mediante el uso de datos
         place: RDC · 2025
-        body: "CartONG desarrolló KOLData junto con el CONAFOHD, el foro de ONG nacionales de la RDC: una plataforma digital que muestra información sobre las actividades humanitarias de los actores locales. La plataforma y el proyecto apoyan el fortalecimiento de sus capacidades en materia de datos y su labor de incidencia en favor de la localización."
+        body: 'CartONG desarrolló KOLData junto con el CONAFOHD, el foro de ONG nacionales de la RDC: una plataforma digital que muestra información sobre las actividades humanitarias de los actores locales. La plataforma y el proyecto apoyan el fortalecimiento de sus capacidades en materia de datos y su labor de incidencia en favor de la localización.'
         image: /images/uploads/cartong-koldata-drc.webp
         href: https://www.cartong.org/en/2025/05/06/cartong-h2h-network-strengthen-response-drc/
         placeholder: false
@@ -152,7 +152,7 @@ sections:
   - type: quote
     background: paper
     quote: Las personas siempre estarán por encima de los datos.
-    body: "Cada conjunto de datos, mapa, análisis y herramienta debe, en última instancia, servir a un propósito mayor: permitir decisiones más rápidas, mejor informadas y con mayor rendición de cuentas para las comunidades afectadas por crisis."
+    body: 'Cada conjunto de datos, mapa, análisis y herramienta debe, en última instancia, servir a un propósito mayor: permitir decisiones más rápidas, mejor informadas y con mayor rendición de cuentas para las comunidades afectadas por crisis.'
   - type: stats
     id: reach
     title: Construida sobre décadas de trabajo en el terreno.
@@ -177,15 +177,15 @@ sections:
         value: 420 mapas
       - member: cartong
         label: sesiones de formación y seminarios web para personal humanitario (2025)
-        value: "25"
+        value: '25'
       - member: cartong
         label: personas voluntarias ayudan a pequeñas organizaciones locales de la sociedad civil a trabajar con datos
-        value: "90"
+        value: '90'
     note: Cada miembro mide algo distinto, por lo que estas cifras no se suman. Cifras procedentes de los sitios web y los informes anuales de los miembros, de septiembre a diciembre de 2026.
     tbc: false
   - type: split
     id: hila
-    title: "HILA: medir los ecosistemas de información humanitaria"
+    title: 'HILA: medir los ecosistemas de información humanitaria'
     links:
       - label: Visitar hila-survey.org
         href: https://hila-survey.org
